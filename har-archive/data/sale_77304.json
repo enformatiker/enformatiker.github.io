@@ -1,7 +1,7 @@
 {
   "mode": "sale",
   "zip": "77304",
-  "updated_at": "2026-12-25T09:09:08-06:00",
+  "updated_at": "2026-12-27T09:02:45-06:00",
   "source": "git state gecmisi",
   "listings": {
     "11370244": {
@@ -4935,7 +4935,7 @@
       "first_change_at": "2026-12-22T07:04:48-06:00",
       "address": "Lot 19 Sgt Ed Holcomb Blvd S, Conroe, TX 77304",
       "url": "https://www.har.com/homedetail/lot-19-sgt-ed-holcomb-blvd-s-conroe-tx-77304/17733632",
-      "image": "https://mediahar.harstatic.com/823472493/hr/823562759.jpeg",
+      "image": "https://mediahar.harstatic.com/823472493/lr/823562759.jpeg",
       "mls": "56093270",
       "harid": "17733632",
       "category": "Lot / Land",
@@ -5016,9 +5016,17 @@
           "new_price": "",
           "old_status": "Active",
           "new_status": "Active"
+        },
+        {
+          "at": "2026-12-27T09:02:45-06:00",
+          "type": "removed",
+          "old_price": "$50,000",
+          "new_price": "$50,000",
+          "old_status": "Active",
+          "new_status": "Active"
         }
       ],
-      "last_change_at": "2026-12-22T07:04:48-06:00",
+      "last_change_at": "2026-12-27T09:02:45-06:00",
       "price": "$50,000",
       "status": "Active",
       "status_raw": "Active",

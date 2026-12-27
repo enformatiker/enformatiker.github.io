@@ -1,7 +1,7 @@
 {
   "mode": "sale",
   "zip": "78626",
-  "updated_at": "2026-12-25T09:10:27-06:00",
+  "updated_at": "2026-12-27T09:03:10-06:00",
   "source": "git state gecmisi",
   "listings": {
     "11335050": {
@@ -3872,6 +3872,130 @@
       "price": "$279,000",
       "status": "Under Contract",
       "status_raw": "Under Contract - OP"
+    },
+    "11443927": {
+      "listing_id": "11443927",
+      "first_change_at": "2026-12-27T09:03:10-06:00",
+      "address": "2224 McCombs St, Georgetown, TX 78626",
+      "url": "https://www.har.com/homedetail/2224-mccombs-st-georgetown-tx-78626/9739319",
+      "image": "https://pics.harstatic.com/ABORTX/253382293/lr/1.jpeg",
+      "mls": "ABORTX-3903731",
+      "harid": "9739319",
+      "category": "Single Family",
+      "features": "3 bedrooms | 2,803 Sqft. ($142/Sqft.) | 2 full & 1 half baths | 6,037 lot Sqft. | 2 stories | 2013 year built",
+      "days_on_market": "31 Day(s) on HAR.com",
+      "details": {
+        "MLS#": "ABORTX-3903731",
+        "List Price": "$399,000 ($142/Sqft.)",
+        "Listing Status": "Under Contract - OP",
+        "Address": "2224 McCombs St",
+        "City": "Georgetown",
+        "State": "TX",
+        "Zip Code": "78626",
+        "County": "Williamson County",
+        "Subdivision": "University Park Unit 2 Sec 1 Ph D",
+        "Legal Description": "S9636 - UNIVERSITY PARK UNIT 2 SEC 1 PH D, BLOCK C, LOT 18",
+        "Property Type": "Residential Single Family",
+        "Bedroom": "3 Bedroom(s)",
+        "Bath": "2 Full  & 1 Half Bath(s)",
+        "Garages": "2 / Attached",
+        "Stories": "2",
+        "Building Size": "2,803 Sqft /Public Records",
+        "Year Built": "2013 /Public Records",
+        "Lot Size": "6,037 Sqft /Appraisal District",
+        "Maintenance Fee": "$24 / Monthly | $24.00/Monthly",
+        "Number Of  Living Area": "2",
+        "Number Of Dining Area": "1",
+        "Floors": "Laminate, Tile",
+        "Cooling": "Central Air",
+        "Heating": "Central",
+        "Appliances": "Cooktop, Dishwasher, Electric Oven",
+        "Security System": "None",
+        "Interior": "Counter-Granite, Double Vanity, Multiple Living Areas, Open Floorplan, Pantry",
+        "Roof": "Shingle",
+        "Foundation": "Slab",
+        "Private Pool": "No",
+        "Exterior Type": "Brick, HardiPlank Type",
+        "Parking": "Attached, Garage",
+        "Parking Space": "Garage 2 / Parking 4",
+        "Utility": "Electricity Connected,Other,Sewer Connected,Water Connected",
+        "Front Door Face": "East"
+      },
+      "json_ld": {
+        "description": "Updated 2-story home in Georgetown's University Park neighborhood, about 2 miles from the historic Georgetown Square and minutes from Southwestern University. Built in 2013, this 2,803 sq ft home has 3 bedrooms plus a bonus room, 2.5 baths, two living areas, a dedicated office and a 2-car garage. The sellers have put about $33,000 into upgrades: new flooring in every bedroom, a new covered back patio, a new fence and a new water heater. The bright main level runs from formal dining into an open kitchen with an island, a pantry, lots of cabinets and counter space, and a breakfast area. The laundry and powder room are just off the kitchen. Upstairs, the bedrooms surround a large second living area with lots of windows. The primary suite has a bonus room that works as an office, gym or sitting room, plus a double vanity, a large shower and a walk-in closet. The covered patio and newly fenced backyard are ready for outdoor living year-round. Other features include a smart thermostat, recessed lighting and ceiling fans. Georgetown ISD, low HOA dues and a renovated neighborhood park.",
+        "datePosted": "",
+        "price": 399000,
+        "floorSize": 2803,
+        "geo": {
+          "@type": "GeoCoordinates",
+          "latitude": 30.62993532,
+          "longitude": -97.65410165
+        },
+        "properties": {
+          "MLS Number": "ABORTX-3903731",
+          "Listing Status": "Off Market",
+          "Subdivision": "University Park Unit 2 Sec 1 Ph D",
+          "County": "Williamson County",
+          "Lot Size": "0.1386 Acres",
+          "Property Type": "Residential Single Family",
+          "Maintenance Fee": "$24.00 / Monthly",
+          "Number Of  Living Area": "2",
+          "Number Of Dining Area": "1",
+          "Floors": "Laminate, Tile",
+          "Cooling": "Central Air",
+          "Heating": "Central",
+          "Appliances": "Cooktop, Dishwasher, Electric Oven",
+          "Security System": "None",
+          "Interior": "Counter-Granite, Double Vanity, Multiple Living Areas, Open Floorplan, Pantry",
+          "Roof": "Shingle",
+          "Foundation": "Slab",
+          "Private Pool": "No",
+          "Exterior Type": "Brick, HardiPlank Type",
+          "Parking": "Attached, Garage",
+          "Parking Space": "Garage 2 / Parking 4",
+          "Utility": "Electricity Connected,Other,Sewer Connected,Water Connected",
+          "Front Door Face": "East",
+          "Soundscore": {
+            "@type": "QuantitativeValue",
+            "value": "85",
+            "unitText": "Soundscore",
+            "description": "Overall sound score for 2224 McCombs St, Georgetown, TX 78626"
+          },
+          "Airport Noise": {
+            "@type": "QuantitativeValue",
+            "value": 0,
+            "unitText": "Soundscore",
+            "description": "Calm"
+          },
+          "Local Noise": {
+            "@type": "QuantitativeValue",
+            "value": 0,
+            "unitText": "Soundscore",
+            "description": "Calm"
+          },
+          "Traffic Noise": {
+            "@type": "QuantitativeValue",
+            "value": 14,
+            "unitText": "Soundscore",
+            "description": "Calm"
+          }
+        }
+      },
+      "changes": [
+        {
+          "at": "2026-12-27T09:03:10-06:00",
+          "type": "status_changed",
+          "old_price": "$399,000",
+          "new_price": "$399,000",
+          "old_status": "Active",
+          "new_status": "Under Contract"
+        }
+      ],
+      "last_change_at": "2026-12-27T09:03:10-06:00",
+      "price": "$399,000",
+      "status": "Under Contract",
+      "status_raw": "Under Contract - OP",
+      "detail_checked_at": "2026-12-27T09:03:10-06:00"
     }
   }
 }

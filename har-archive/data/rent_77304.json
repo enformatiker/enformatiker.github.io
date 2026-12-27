@@ -1,7 +1,7 @@
 {
   "mode": "rent",
   "zip": "77304",
-  "updated_at": "2026-12-25T09:07:03-06:00",
+  "updated_at": "2026-12-27T09:01:54-06:00",
   "source": "git state gecmisi",
   "listings": {
     "11292960": {
@@ -1234,7 +1234,7 @@
       "first_change_at": "2026-12-08T11:19:32-06:00",
       "address": "326 Texoma Plains Dr, Conroe, TX 77304",
       "url": "https://www.har.com/homedetail/326-texoma-plains-dr-conroe-tx-77304/16772906",
-      "image": "https://mediahar.harstatic.com/821820127/hr/821820415.jpeg",
+      "image": "https://mediahar.harstatic.com/821820127/lr/821820415.jpeg",
       "mls": "63314373",
       "harid": "16772906",
       "category": "Single Family",
@@ -1387,9 +1387,17 @@
           "new_price": "$3,600",
           "old_status": "Active",
           "new_status": "Under Contract"
+        },
+        {
+          "at": "2026-12-27T09:01:54-06:00",
+          "type": "removed",
+          "old_price": "$3,600",
+          "new_price": "$3,600",
+          "old_status": "Under Contract",
+          "new_status": "Under Contract"
         }
       ],
-      "last_change_at": "2026-12-08T11:19:32-06:00",
+      "last_change_at": "2026-12-27T09:01:54-06:00",
       "price": "$3,600",
       "status": "Under Contract",
       "status_raw": "Under Contract - P",
@@ -1400,7 +1408,7 @@
       "first_change_at": "2026-12-09T13:31:44-06:00",
       "address": "226 Skybranch Ct, Conroe, TX 77304",
       "url": "https://www.har.com/homedetail/226-skybranch-ct-conroe-tx-77304/13792578",
-      "image": "https://mediahar.harstatic.com/827799592/hr/827800933.jpeg",
+      "image": "https://mediahar.harstatic.com/827799592/lr/827800933.jpeg",
       "mls": "55332918",
       "harid": "13792578",
       "category": "Townhouse / Condo",
@@ -1563,12 +1571,20 @@
           "new_price": "$2,295",
           "old_status": "Active",
           "new_status": "Active"
+        },
+        {
+          "at": "2026-12-27T09:01:54-06:00",
+          "type": "status_changed",
+          "old_price": "$2,295",
+          "new_price": "$2,295",
+          "old_status": "Active",
+          "new_status": "Under Contract"
         }
       ],
-      "last_change_at": "2026-12-09T13:31:44-06:00",
+      "last_change_at": "2026-12-27T09:01:54-06:00",
       "price": "$2,295",
-      "status": "Active",
-      "status_raw": "Active",
+      "status": "Under Contract",
+      "status_raw": "Under Contract - P",
       "detail_checked_at": "2026-12-25T09:06:55-06:00"
     },
     "11301568": {
