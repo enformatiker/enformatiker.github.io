@@ -1,0 +1,3877 @@
+{
+  "mode": "sale",
+  "zip": "78626",
+  "updated_at": "2026-12-25T09:10:27-06:00",
+  "source": "git state gecmisi",
+  "listings": {
+    "11335050": {
+      "listing_id": "11335050",
+      "first_change_at": "2026-11-29T08:40:18-06:00",
+      "address": "1010 Meandering Creek Cv, Georgetown, TX 78626",
+      "url": "https://www.har.com/homedetail/1010-meandering-creek-cv-georgetown-tx-78626/7487204?lid=11335050",
+      "image": "https://pics.harstatic.com/ABORTX/249712863/hr/1.jpeg",
+      "mls": "ABORTX-6771017",
+      "harid": "7487204",
+      "category": "Single Family",
+      "features": "3 bedrooms | 1,464 Sqft. ($171/Sqft.) | 2 full baths | 13,504 lot Sqft. | 1 story | 2006 year built",
+      "days_on_market": "",
+      "details": {
+        "Listing Status": "Currently not for sale",
+        "Market Value": "$305,654",
+        "Address": "1010 Meandering Creek Cv",
+        "City": "GEORGETOWN",
+        "State": "TX",
+        "Zip Code": "78626",
+        "County": "Williamson County",
+        "Subdivision": "MEADOWS GEORGETOWN",
+        "Legal Description": "S8883 - MEADOWS OF GEORGETOWN PH 3, BLOCK E, LOT 47",
+        "Bath": "2 Full Bath(s)",
+        "Stories": "1/Appraisal District",
+        "Building Size": "1,464 Sqft /Appraisal District",
+        "Lot Size": "13,507 Sqft /Appraisal District",
+        "Year Built": "2006 / Appraisal District"
+      },
+      "json_ld": {
+        "description": "No description available.",
+        "datePosted": "",
+        "price": 0,
+        "floorSize": 0,
+        "geo": {
+          "@type": "GeoCoordinates",
+          "latitude": 29.999417,
+          "longitude": -95.640694
+        },
+        "properties": {
+          "Listing Status": "Off Market"
+        }
+      },
+      "changes": [
+        {
+          "at": "2026-11-29T08:40:18-06:00",
+          "type": "status_changed",
+          "old_price": "$249,900",
+          "new_price": "$249,900",
+          "old_status": "Active",
+          "new_status": "Under Contract"
+        },
+        {
+          "at": "2026-12-19T05:09:58-06:00",
+          "type": "removed",
+          "old_price": "$249,900",
+          "new_price": "",
+          "old_status": "Under Contract",
+          "new_status": "Under Contract"
+        }
+      ],
+      "last_change_at": "2026-12-19T05:09:58-06:00",
+      "price": "$249,900",
+      "status": "Under Contract",
+      "status_raw": "Under Contract - OP",
+      "detail_checked_at": "2026-12-25T09:09:39-06:00"
+    },
+    "11297481": {
+      "listing_id": "11297481",
+      "first_change_at": "2026-11-29T08:40:18-06:00",
+      "address": "4316 Promontory Point Trl, Georgetown, TX 78626",
+      "url": "https://www.har.com/homedetail/4316-promontory-point-trl-georgetown-tx-78626/14401152",
+      "image": "https://pics.harstatic.com/ABORTX/248507139/hr/1.jpeg",
+      "mls": "ABORTX-3390958",
+      "harid": "14401152",
+      "category": "Single Family",
+      "features": "4 bedrooms | 2,921 Sqft. ($162/Sqft.) | 3 full & 1 half baths | 7,449 lot Sqft. | 2 stories | 2019 year built",
+      "days_on_market": "",
+      "details": {},
+      "json_ld": {},
+      "changes": [
+        {
+          "at": "2026-11-29T08:40:18-06:00",
+          "type": "status_changed",
+          "old_price": "$474,990",
+          "new_price": "$474,990",
+          "old_status": "Active",
+          "new_status": "Under Contract"
+        },
+        {
+          "at": "2026-12-18T05:42:47-06:00",
+          "type": "price_changed",
+          "old_price": "$474,990",
+          "new_price": "$474,000",
+          "old_status": "Under Contract",
+          "new_status": "Under Contract"
+        }
+      ],
+      "last_change_at": "2026-12-18T05:42:47-06:00",
+      "price": "$474,000",
+      "status": "Under Contract",
+      "status_raw": "Under Contract - P"
+    },
+    "11320335": {
+      "listing_id": "11320335",
+      "first_change_at": "2026-11-29T08:40:18-06:00",
+      "address": "125 Jans Way, Georgetown, TX 78626",
+      "url": "https://www.har.com/homedetail/125-jans-way-georgetown-tx-78626-us/17686791",
+      "image": "https://pics.harstatic.com/ABORTX/249412375/hr/1.jpeg",
+      "mls": "ABORTX-5490588",
+      "harid": "17686791",
+      "category": "Single Family",
+      "features": "5 bedrooms | 2,376 Sqft. ($168/Sqft.) | 3 full baths | 5,750 lot Sqft. | 2 stories | 2026 year built",
+      "days_on_market": "",
+      "details": {},
+      "json_ld": {},
+      "changes": [
+        {
+          "at": "2026-11-29T08:40:18-06:00",
+          "type": "status_changed",
+          "old_price": "$399,428",
+          "new_price": "$399,428",
+          "old_status": "Active",
+          "new_status": "Under Contract"
+        }
+      ],
+      "last_change_at": "2026-11-29T08:40:18-06:00",
+      "price": "$399,428",
+      "status": "Under Contract",
+      "status_raw": "Under Contract - P"
+    },
+    "11255867": {
+      "listing_id": "11255867",
+      "first_change_at": "2026-11-30T11:36:35-06:00",
+      "address": "101 Clematis Ct, Georgetown, TX 78626",
+      "url": "https://www.har.com/homedetail/101-clematis-ct-georgetown-tx-78626/15968712",
+      "image": "https://pics.harstatic.com/ABORTX/246394186/hr/1.jpeg",
+      "mls": "ABORTX-1290458",
+      "harid": "15968712",
+      "category": "Single Family",
+      "features": "5 bedrooms | 3,009 Sqft. ($115/Sqft.) | 2 full & 1 half baths | 12,162 lot Sqft. | 2 stories | 2022 year built",
+      "days_on_market": "",
+      "details": {},
+      "json_ld": {},
+      "changes": [
+        {
+          "at": "2026-11-30T11:36:35-06:00",
+          "type": "removed",
+          "old_price": "$345,000",
+          "new_price": "",
+          "old_status": "Active",
+          "new_status": "Active"
+        },
+        {
+          "at": "2026-12-05T08:48:54-06:00",
+          "type": "removed",
+          "old_price": "$345,000",
+          "new_price": "",
+          "old_status": "Active",
+          "new_status": "Active"
+        }
+      ],
+      "last_change_at": "2026-12-05T08:48:54-06:00",
+      "price": "$345,000",
+      "status": "Active",
+      "status_raw": "Active"
+    },
+    "11260041": {
+      "listing_id": "11260041",
+      "first_change_at": "2026-11-30T11:36:35-06:00",
+      "address": "2005 Fairhaven Gtwy, Georgetown, TX 78626",
+      "url": "https://www.har.com/homedetail/2005-fairhaven-gtwy-georgetown-tx-78626/15047564",
+      "image": "https://pics.harstatic.com/ABORTX/246853948/hr/1.jpeg",
+      "mls": "ABORTX-2683980",
+      "harid": "15047564",
+      "category": "Single Family",
+      "features": "4 bedrooms | 1,730 Sqft. ($196/Sqft.) | 2 full baths | 8,429 lot Sqft. | 1 story | 2020 year built",
+      "days_on_market": "",
+      "details": {},
+      "json_ld": {},
+      "changes": [
+        {
+          "at": "2026-11-30T11:36:35-06:00",
+          "type": "removed",
+          "old_price": "$339,500",
+          "new_price": "",
+          "old_status": "Active",
+          "new_status": "Active"
+        },
+        {
+          "at": "2026-12-06T08:47:46-06:00",
+          "type": "removed",
+          "old_price": "$339,500",
+          "new_price": "",
+          "old_status": "Active",
+          "new_status": "Active"
+        }
+      ],
+      "last_change_at": "2026-12-06T08:47:46-06:00",
+      "price": "$339,500",
+      "status": "Active",
+      "status_raw": "Active"
+    },
+    "11252077": {
+      "listing_id": "11252077",
+      "first_change_at": "2026-11-30T11:36:35-06:00",
+      "address": "1320 E 3rd St, Georgetown, TX 78626",
+      "url": "https://www.har.com/homedetail/1320-e-3rd-st-georgetown-tx-78626/7480132",
+      "image": "https://pics.harstatic.com/ABORTX/246861784/hr/1.jpeg",
+      "mls": "ABORTX-8913518",
+      "harid": "7480132",
+      "category": "Single Family",
+      "features": "2 bedrooms | 1,074 Sqft. ($303/Sqft.) | 2 full baths | 4,134 lot Sqft. | 1 story | 2003 year built",
+      "days_on_market": "",
+      "details": {},
+      "json_ld": {},
+      "changes": [
+        {
+          "at": "2026-11-30T11:36:35-06:00",
+          "type": "removed",
+          "old_price": "$325,000",
+          "new_price": "",
+          "old_status": "Active",
+          "new_status": "Active"
+        },
+        {
+          "at": "2026-12-05T08:48:54-06:00",
+          "type": "removed",
+          "old_price": "$325,000",
+          "new_price": "",
+          "old_status": "Active",
+          "new_status": "Active"
+        }
+      ],
+      "last_change_at": "2026-12-05T08:48:54-06:00",
+      "price": "$325,000",
+      "status": "Active",
+      "status_raw": "Active"
+    },
+    "11256413": {
+      "listing_id": "11256413",
+      "first_change_at": "2026-11-30T11:36:35-06:00",
+      "address": "1101 April Meadows Loop, Georgetown, TX 78626",
+      "url": "https://www.har.com/homedetail/1101-april-meadows-loop-georgetown-tx-78626/12260228",
+      "image": "https://pics.harstatic.com/ABORTX/246886969/hr/1.jpeg",
+      "mls": "ABORTX-8638475",
+      "harid": "12260228",
+      "category": "Single Family",
+      "features": "3 bedrooms | 1,707 Sqft. ($199/Sqft.) | 2 full & 1 half baths | 6,077 lot Sqft. | 2 stories | 2013 year built",
+      "days_on_market": "",
+      "details": {},
+      "json_ld": {},
+      "changes": [
+        {
+          "at": "2026-11-30T11:36:35-06:00",
+          "type": "removed",
+          "old_price": "$339,900",
+          "new_price": "",
+          "old_status": "Active",
+          "new_status": "Active"
+        },
+        {
+          "at": "2026-12-06T08:47:46-06:00",
+          "type": "removed",
+          "old_price": "$339,900",
+          "new_price": "",
+          "old_status": "Active",
+          "new_status": "Active"
+        }
+      ],
+      "last_change_at": "2026-12-06T08:47:46-06:00",
+      "price": "$339,900",
+      "status": "Active",
+      "status_raw": "Active"
+    },
+    "11254396": {
+      "listing_id": "11254396",
+      "first_change_at": "2026-11-30T11:36:35-06:00",
+      "address": "407 W 3rd St, Georgetown, TX 78626",
+      "url": "https://www.har.com/homedetail/407-w-3rd-st-georgetown-tx-78626/7421735?lid=11254396",
+      "image": "https://pics.harstatic.com/ABORTX/244470818/hr/1.jpeg",
+      "mls": "ABORTX-3387773",
+      "harid": "7421735",
+      "category": "Single Family",
+      "features": "3 bedrooms | 855 Sqft. ($257/Sqft.) | 1 full baths | 6,970 lot Sqft. | 1 story | 1975 year built",
+      "days_on_market": "",
+      "details": {},
+      "json_ld": {},
+      "changes": [
+        {
+          "at": "2026-11-30T11:36:35-06:00",
+          "type": "removed",
+          "old_price": "$219,900",
+          "new_price": "",
+          "old_status": "Active",
+          "new_status": "Active"
+        },
+        {
+          "at": "2026-12-06T08:47:46-06:00",
+          "type": "removed",
+          "old_price": "$219,900",
+          "new_price": "",
+          "old_status": "Active",
+          "new_status": "Active"
+        }
+      ],
+      "last_change_at": "2026-12-06T08:47:46-06:00",
+      "price": "$219,900",
+      "status": "Active",
+      "status_raw": "Active"
+    },
+    "11294492": {
+      "listing_id": "11294492",
+      "first_change_at": "2026-11-30T11:36:35-06:00",
+      "address": "1510 Crested Butte Way, Georgetown, TX 78626",
+      "url": "https://www.har.com/homedetail/1510-crested-butte-way-georgetown-tx-78626/7505189",
+      "image": "https://pics.harstatic.com/ABORTX/248160873/hr/1.jpeg",
+      "mls": "ABORTX-2432702",
+      "harid": "7505189",
+      "category": "Single Family",
+      "features": "4 bedrooms | 2,358 Sqft. ($151/Sqft.) | 2 full & 1 half baths | 6,186 lot Sqft. | 2 stories | 2012 year built",
+      "days_on_market": "",
+      "details": {},
+      "json_ld": {},
+      "changes": [
+        {
+          "at": "2026-11-30T11:36:35-06:00",
+          "type": "price_changed",
+          "old_price": "$360,000",
+          "new_price": "$355,000",
+          "old_status": "Active",
+          "new_status": "Active"
+        }
+      ],
+      "last_change_at": "2026-11-30T11:36:35-06:00",
+      "price": "$355,000",
+      "status": "Active",
+      "status_raw": "Active"
+    },
+    "11287910": {
+      "listing_id": "11287910",
+      "first_change_at": "2026-11-30T11:36:35-06:00",
+      "address": "1802 Hutto Rd, Georgetown, TX 78626",
+      "url": "https://www.har.com/homedetail/1802-hutto-rd-georgetown-tx-78626/7417075",
+      "image": "https://pics.harstatic.com/ABORTX/247286211/hr/1.jpeg",
+      "mls": "ABORTX-4089616",
+      "harid": "7417075",
+      "category": "Single Family",
+      "features": "3 bedrooms | 1,762 Sqft. ($267/Sqft.) | 2 full baths | 8,276 lot Sqft. | 1 story | 1963 year built",
+      "days_on_market": "",
+      "details": {},
+      "json_ld": {},
+      "changes": [
+        {
+          "at": "2026-11-30T11:36:35-06:00",
+          "type": "status_changed",
+          "old_price": "$495,000",
+          "new_price": "$495,000",
+          "old_status": "Active",
+          "new_status": "Under Contract"
+        },
+        {
+          "at": "2026-12-08T11:20:20-06:00",
+          "type": "status_changed",
+          "old_price": "$495,000",
+          "new_price": "$495,000",
+          "old_status": "Under Contract",
+          "new_status": "Active"
+        },
+        {
+          "at": "2026-12-09T13:32:33-06:00",
+          "type": "price_changed",
+          "old_price": "$495,000",
+          "new_price": "$470,000",
+          "old_status": "Active",
+          "new_status": "Active"
+        }
+      ],
+      "last_change_at": "2026-12-09T13:32:33-06:00",
+      "price": "$470,000",
+      "status": "Active",
+      "status_raw": "Active"
+    },
+    "11426500": {
+      "listing_id": "11426500",
+      "first_change_at": "2026-11-30T11:36:35-06:00",
+      "address": "417 Marisol Bend, Georgetown, TX 78626",
+      "url": "https://www.har.com/homedetail/417-marisol-bend-georgetown-tx-78626-us/17737870",
+      "image": "https://pics.harstatic.com/ABORTX/252763160/hr/1.jpeg",
+      "mls": "ABORTX-8233422",
+      "harid": "17737870",
+      "category": "Single Family",
+      "features": "3 bedrooms | 2,124 Sqft. ($188/Sqft.) | 3 full baths | 6,970 lot Sqft. | 1 story | 2026 year built",
+      "days_on_market": "",
+      "details": {},
+      "json_ld": {},
+      "changes": [
+        {
+          "at": "2026-11-30T11:36:35-06:00",
+          "type": "status_changed",
+          "old_price": "$399,724",
+          "new_price": "$399,724",
+          "old_status": "Active",
+          "new_status": "Under Contract"
+        }
+      ],
+      "last_change_at": "2026-11-30T11:36:35-06:00",
+      "price": "$399,724",
+      "status": "Under Contract",
+      "status_raw": "Under Contract - OP"
+    },
+    "11297469": {
+      "listing_id": "11297469",
+      "first_change_at": "2026-12-01T02:01:16-06:00",
+      "address": "213 Rio Vista Dr, Georgetown, TX 78626",
+      "url": "https://www.har.com/homedetail/213-rio-vista-dr-georgetown-tx-78626/7404601",
+      "image": "https://pics.harstatic.com/ABORTX/248309661/hr/1.jpeg",
+      "mls": "ABORTX-7375505",
+      "harid": "7404601",
+      "category": "Single Family",
+      "features": "3 bedrooms | 1,697 Sqft. ($220/Sqft.) | 2 full baths | 8,960 lot Sqft. | 1 story | 1994 year built",
+      "days_on_market": "",
+      "details": {},
+      "json_ld": {},
+      "changes": [
+        {
+          "at": "2026-12-01T02:01:16-06:00",
+          "type": "removed",
+          "old_price": "$373,000",
+          "new_price": "",
+          "old_status": "Under Contract",
+          "new_status": "Under Contract"
+        }
+      ],
+      "last_change_at": "2026-12-01T02:01:16-06:00",
+      "price": "$373,000",
+      "status": "Under Contract",
+      "status_raw": "Under Contract - P"
+    },
+    "11277320": {
+      "listing_id": "11277320",
+      "first_change_at": "2026-12-01T02:01:16-06:00",
+      "address": "236 Blue Waterleaf Ln, Georgetown, TX 78626",
+      "url": "https://www.har.com/homedetail/236-blue-waterleaf-ln-georgetown-tx-78626/13234381",
+      "image": "https://pics.harstatic.com/ABORTX/247567478/hr/1.jpeg",
+      "mls": "ABORTX-8898197",
+      "harid": "13234381",
+      "category": "Single Family",
+      "features": "4 bedrooms | 2,471 Sqft. ($186/Sqft.) | 3 full baths | 7,288 lot Sqft. | 1.5 stories | 2015 year built",
+      "days_on_market": "",
+      "details": {},
+      "json_ld": {},
+      "changes": [
+        {
+          "at": "2026-12-01T02:01:16-06:00",
+          "type": "removed",
+          "old_price": "$459,000",
+          "new_price": "",
+          "old_status": "Active",
+          "new_status": "Active"
+        }
+      ],
+      "last_change_at": "2026-12-01T02:01:16-06:00",
+      "price": "$459,000",
+      "status": "Active",
+      "status_raw": "Active"
+    },
+    "11321933": {
+      "listing_id": "11321933",
+      "first_change_at": "2026-12-02T03:37:58-06:00",
+      "address": "2411 Waizel Way, Georgetown, TX 78626",
+      "url": "https://www.har.com/homedetail/2411-waizel-way-georgetown-tx-78626/10478133",
+      "image": "https://pics.harstatic.com/ABORTX/249455205/hr/1.jpeg",
+      "mls": "ABORTX-2382857",
+      "harid": "10478133",
+      "category": "Single Family",
+      "features": "3 bedrooms | 1,756 Sqft. ($196/Sqft.) | 2 full baths | 6,534 lot Sqft. | 1 story | 2006 year built",
+      "days_on_market": "",
+      "details": {},
+      "json_ld": {},
+      "changes": [
+        {
+          "at": "2026-12-02T03:37:58-06:00",
+          "type": "removed",
+          "old_price": "$344,800",
+          "new_price": "",
+          "old_status": "Active",
+          "new_status": "Active"
+        }
+      ],
+      "last_change_at": "2026-12-02T03:37:58-06:00",
+      "price": "$344,800",
+      "status": "Active",
+      "status_raw": "Active"
+    },
+    "11295842": {
+      "listing_id": "11295842",
+      "first_change_at": "2026-12-02T03:37:58-06:00",
+      "address": "276 Gus Loop, Georgetown, TX 78626",
+      "url": "https://www.har.com/homedetail/276-gus-loop-georgetown-tx-78626-us/17683418",
+      "image": "https://pics.harstatic.com/ABORTX/248491249/hr/1.jpeg",
+      "mls": "ABORTX-2861511",
+      "harid": "17683418",
+      "category": "Single Family",
+      "features": "3 bedrooms | 1,613 Sqft. ($198/Sqft.) | 2 full baths | 6,970 lot Sqft. | 1 story | 2026 year built",
+      "days_on_market": "",
+      "details": {},
+      "json_ld": {},
+      "changes": [
+        {
+          "at": "2026-12-02T03:37:58-06:00",
+          "type": "removed",
+          "old_price": "$318,900",
+          "new_price": "",
+          "old_status": "Under Contract",
+          "new_status": "Under Contract"
+        }
+      ],
+      "last_change_at": "2026-12-02T03:37:58-06:00",
+      "price": "$318,900",
+      "status": "Under Contract",
+      "status_raw": "Under Contract - P"
+    },
+    "11377473": {
+      "listing_id": "11377473",
+      "first_change_at": "2026-12-02T03:37:58-06:00",
+      "address": "320 Juniper Dr, Georgetown, TX 78626",
+      "url": "https://www.har.com/homedetail/320-juniper-dr-georgetown-tx-78626/8365148",
+      "image": "https://pics.harstatic.com/ABORTX/251356675/hr/1.jpeg",
+      "mls": "ABORTX-8451521",
+      "harid": "8365148",
+      "category": "Single Family",
+      "features": "3 bedrooms | 1,387 Sqft. ($171/Sqft.) | 2 full baths | 7,836 lot Sqft. | 1 story | 2001 year built",
+      "days_on_market": "",
+      "details": {},
+      "json_ld": {},
+      "changes": [
+        {
+          "at": "2026-12-02T03:37:58-06:00",
+          "type": "removed",
+          "old_price": "$237,000",
+          "new_price": "",
+          "old_status": "Under Contract",
+          "new_status": "Under Contract"
+        }
+      ],
+      "last_change_at": "2026-12-02T03:37:58-06:00",
+      "price": "$237,000",
+      "status": "Under Contract",
+      "status_raw": "Under Contract - OP"
+    },
+    "11403869": {
+      "listing_id": "11403869",
+      "first_change_at": "2026-12-02T03:37:58-06:00",
+      "address": "101 Moravia Rd, Georgetown, TX 78626",
+      "url": "https://www.har.com/homedetail/101-moravia-rd-georgetown-tx-78626/14647464?lid=11403869",
+      "image": "https://pics.harstatic.com/ABORTX/252226305/hr/1.jpeg",
+      "mls": "ABORTX-4797894",
+      "harid": "14647464",
+      "category": "Single Family",
+      "features": "3 bedrooms | 1,531 Sqft. ($196/Sqft.) | 2 full baths | 8,154 lot Sqft. | 1 story | 2019 year built",
+      "days_on_market": "",
+      "details": {},
+      "json_ld": {},
+      "changes": [
+        {
+          "at": "2026-12-02T03:37:58-06:00",
+          "type": "price_changed",
+          "old_price": "$315,000",
+          "new_price": "$299,990",
+          "old_status": "Active",
+          "new_status": "Active"
+        },
+        {
+          "at": "2026-12-11T16:34:12-06:00",
+          "type": "status_changed",
+          "old_price": "$299,990",
+          "new_price": "$299,990",
+          "old_status": "Active",
+          "new_status": "Under Contract"
+        }
+      ],
+      "last_change_at": "2026-12-11T16:34:12-06:00",
+      "price": "$299,990",
+      "status": "Under Contract",
+      "status_raw": "Under Contract - OP"
+    },
+    "11268547": {
+      "listing_id": "11268547",
+      "first_change_at": "2026-12-03T07:59:38-06:00",
+      "address": "104 River Park Ln, Georgetown, TX 78626",
+      "url": "https://www.har.com/homedetail/104-river-park-ln-georgetown-tx-78626/9888847",
+      "image": "https://pics.harstatic.com/ABORTX/245203877/hr/1.jpeg",
+      "mls": "ABORTX-1462885",
+      "harid": "9888847",
+      "category": "Single Family",
+      "features": "4 bedrooms | 2,404 Sqft. ($187/Sqft.) | 2 full & 1 half baths | 15,943 lot Sqft. | 1 story | Private Pool | 2001 year built",
+      "days_on_market": "",
+      "details": {},
+      "json_ld": {},
+      "changes": [
+        {
+          "at": "2026-12-03T07:59:38-06:00",
+          "type": "removed",
+          "old_price": "$450,000",
+          "new_price": "",
+          "old_status": "Under Contract",
+          "new_status": "Under Contract"
+        }
+      ],
+      "last_change_at": "2026-12-03T07:59:38-06:00",
+      "price": "$450,000",
+      "status": "Under Contract",
+      "status_raw": "Under Contract - P"
+    },
+    "11378524": {
+      "listing_id": "11378524",
+      "first_change_at": "2026-12-03T07:59:38-06:00",
+      "address": "1304 Ferryman Dr, Georgetown, TX 78626",
+      "url": "https://www.har.com/homedetail/1304-ferryman-dr-georgetown-tx-78626/13848192?lid=11378524",
+      "image": "https://pics.harstatic.com/ABORTX/248295284/hr/1.jpeg",
+      "mls": "ABORTX-2745650",
+      "harid": "13848192",
+      "category": "Single Family",
+      "features": "4 bedrooms | 2,000 Sqft. ($150/Sqft.) | 2 full baths | 6,708 lot Sqft. | 1 story | 2018 year built",
+      "days_on_market": "",
+      "details": {},
+      "json_ld": {},
+      "changes": [
+        {
+          "at": "2026-12-03T07:59:38-06:00",
+          "type": "removed",
+          "old_price": "$300,000",
+          "new_price": "",
+          "old_status": "Active",
+          "new_status": "Active"
+        }
+      ],
+      "last_change_at": "2026-12-03T07:59:38-06:00",
+      "price": "$300,000",
+      "status": "Active",
+      "status_raw": "Active"
+    },
+    "11406885": {
+      "listing_id": "11406885",
+      "first_change_at": "2026-12-03T07:59:38-06:00",
+      "address": "1904 E 18TH St, Georgetown, TX 78626",
+      "url": "https://www.har.com/homedetail/1904-e-18th-st-georgetown-tx-78626/7400982",
+      "image": "https://pics.harstatic.com/ABORTX/251671502/hr/1.jpeg",
+      "mls": "ABORTX-5202468",
+      "harid": "7400982",
+      "category": "Single Family",
+      "features": "3 bedrooms | 1,295 Sqft. ($290/Sqft.) | 2 full baths | 1 story | 1999 year built",
+      "days_on_market": "",
+      "details": {},
+      "json_ld": {},
+      "changes": [
+        {
+          "at": "2026-12-03T07:59:38-06:00",
+          "type": "removed",
+          "old_price": "$375,000",
+          "new_price": "",
+          "old_status": "Active",
+          "new_status": "Active"
+        }
+      ],
+      "last_change_at": "2026-12-03T07:59:38-06:00",
+      "price": "$375,000",
+      "status": "Active",
+      "status_raw": "Active"
+    },
+    "11369022": {
+      "listing_id": "11369022",
+      "first_change_at": "2026-12-03T07:59:38-06:00",
+      "address": "605 Maries Gdn, Georgetown, TX 78626",
+      "url": "https://www.har.com/homedetail/605-maries-gdn-georgetown-tx-78626/17313857",
+      "image": "https://pics.harstatic.com/ABORTX/251106647/hr/1.jpeg",
+      "mls": "ABORTX-2124772",
+      "harid": "17313857",
+      "category": "Single Family",
+      "features": "5 bedrooms | 2,488 Sqft. ($175/Sqft.) | 3 full baths | 13,329 lot Sqft. | 2 stories | 2026 year built",
+      "days_on_market": "",
+      "details": {},
+      "json_ld": {},
+      "changes": [
+        {
+          "at": "2026-12-03T07:59:38-06:00",
+          "type": "removed",
+          "old_price": "$435,910",
+          "new_price": "",
+          "old_status": "Under Contract",
+          "new_status": "Under Contract"
+        }
+      ],
+      "last_change_at": "2026-12-03T07:59:38-06:00",
+      "price": "$435,910",
+      "status": "Under Contract",
+      "status_raw": "Under Contract - P"
+    },
+    "11332255": {
+      "listing_id": "11332255",
+      "first_change_at": "2026-12-03T07:59:38-06:00",
+      "address": "505 Coffee Berry Dr, Georgetown, TX 78626",
+      "url": "https://www.har.com/homedetail/505-coffee-berry-dr-georgetown-tx-78626/14401124",
+      "image": "https://pics.harstatic.com/ABORTX/249659686/hr/1.jpeg",
+      "mls": "ABORTX-1347623",
+      "harid": "14401124",
+      "category": "Single Family",
+      "features": "3 bedrooms | 1,393 Sqft. ($197/Sqft.) | 2 full baths | 6,138 lot Sqft. | 1 story | 2018 year built",
+      "days_on_market": "",
+      "details": {},
+      "json_ld": {},
+      "changes": [
+        {
+          "at": "2026-12-03T07:59:38-06:00",
+          "type": "price_changed",
+          "old_price": "$285,000",
+          "new_price": "$279,900",
+          "old_status": "Active",
+          "new_status": "Active"
+        },
+        {
+          "at": "2026-12-19T05:09:58-06:00",
+          "type": "price_changed",
+          "old_price": "$279,900",
+          "new_price": "$275,000",
+          "old_status": "Active",
+          "new_status": "Active"
+        }
+      ],
+      "last_change_at": "2026-12-19T05:09:58-06:00",
+      "price": "$275,000",
+      "status": "Active",
+      "status_raw": "Active"
+    },
+    "11430970": {
+      "listing_id": "11430970",
+      "first_change_at": "2026-12-04T03:22:18-06:00",
+      "address": "1308 Hart St, Georgetown, TX 78626",
+      "url": "https://www.har.com/homedetail/1308-hart-st-georgetown-tx-78626/7418234",
+      "image": "https://pics.harstatic.com/ABORTX/251484334/hr/1.jpeg",
+      "mls": "ABORTX-9965192",
+      "harid": "7418234",
+      "category": "Single Family",
+      "features": "2 bedrooms | 1,230 Sqft. ($346/Sqft.) | 2 full baths | 8,451 lot Sqft. | 1 story | 1939 year built",
+      "days_on_market": "",
+      "details": {},
+      "json_ld": {},
+      "changes": [
+        {
+          "at": "2026-12-04T03:22:18-06:00",
+          "type": "removed",
+          "old_price": "$425,000",
+          "new_price": "",
+          "old_status": "Under Contract",
+          "new_status": "Under Contract"
+        }
+      ],
+      "last_change_at": "2026-12-04T03:22:18-06:00",
+      "price": "$425,000",
+      "status": "Under Contract",
+      "status_raw": "Under Contract - P"
+    },
+    "11251953": {
+      "listing_id": "11251953",
+      "first_change_at": "2026-12-04T03:22:18-06:00",
+      "address": "93 County Road 130, Georgetown, TX 78626",
+      "url": "https://www.har.com/homedetail/93-county-road-130-georgetown-tx-78626/7417168",
+      "image": "https://pics.harstatic.com/ABORTX/246774455/hr/1.jpeg",
+      "mls": "ABORTX-9306251",
+      "harid": "7417168",
+      "category": "Single Family",
+      "features": "4 bedrooms | 1,620 Sqft. ($253/Sqft.) | 3 full baths | 1.0 Acres | 2 stories | 1988 year built",
+      "days_on_market": "",
+      "details": {},
+      "json_ld": {},
+      "changes": [
+        {
+          "at": "2026-12-04T03:22:18-06:00",
+          "type": "removed",
+          "old_price": "$410,000",
+          "new_price": "",
+          "old_status": "Active",
+          "new_status": "Active"
+        }
+      ],
+      "last_change_at": "2026-12-04T03:22:18-06:00",
+      "price": "$410,000",
+      "status": "Active",
+      "status_raw": "Active"
+    },
+    "11248794": {
+      "listing_id": "11248794",
+      "first_change_at": "2026-12-04T03:22:18-06:00",
+      "address": "632 Donegal Ln, Georgetown, TX 78626",
+      "url": "https://www.har.com/homedetail/632-donegal-ln-georgetown-tx-78626/13848076",
+      "image": "https://pics.harstatic.com/ABORTX/246756465/hr/1.jpeg",
+      "mls": "ABORTX-6535354",
+      "harid": "13848076",
+      "category": "Single Family",
+      "features": "4 bedrooms | 2,212 Sqft. ($147/Sqft.) | 2 full & 1 half baths | 6,403 lot Sqft. | 2 stories | 2018 year built",
+      "days_on_market": "",
+      "details": {},
+      "json_ld": {},
+      "changes": [
+        {
+          "at": "2026-12-04T03:22:18-06:00",
+          "type": "removed",
+          "old_price": "$325,000",
+          "new_price": "",
+          "old_status": "Active",
+          "new_status": "Active"
+        }
+      ],
+      "last_change_at": "2026-12-04T03:22:18-06:00",
+      "price": "$325,000",
+      "status": "Active",
+      "status_raw": "Active"
+    },
+    "11398986": {
+      "listing_id": "11398986",
+      "first_change_at": "2026-12-04T03:22:18-06:00",
+      "address": "24 County Road 126 Hwy, Georgetown, TX 78626",
+      "url": "https://www.har.com/homedetail/24-county-road-126-georgetown-tx-78626/9794028",
+      "image": "https://pics.harstatic.com/ABORTX/252138568/hr/1.jpeg",
+      "mls": "ABORTX-7905124",
+      "harid": "9794028",
+      "category": "Lot / Land",
+      "features": "17,424 lot Sqft.",
+      "days_on_market": "",
+      "details": {},
+      "json_ld": {},
+      "changes": [
+        {
+          "at": "2026-12-04T03:22:18-06:00",
+          "type": "removed",
+          "old_price": "$120,000",
+          "new_price": "",
+          "old_status": "Active",
+          "new_status": "Active"
+        }
+      ],
+      "last_change_at": "2026-12-04T03:22:18-06:00",
+      "price": "$120,000",
+      "status": "Active",
+      "status_raw": "Active"
+    },
+    "11381212": {
+      "listing_id": "11381212",
+      "first_change_at": "2026-12-04T03:22:18-06:00",
+      "address": "6417 Kildare Dr, Georgetown, TX 78626",
+      "url": "https://www.har.com/homedetail/6417-kildare-dr-georgetown-tx-78626/15043856",
+      "image": "https://pics.harstatic.com/ABORTX/251251150/hr/1.jpeg",
+      "mls": "ABORTX-7848556",
+      "harid": "15043856",
+      "category": "Single Family",
+      "features": "4 bedrooms | 2,537 Sqft. ($144/Sqft.) | 3 full baths | 6,242 lot Sqft. | 2 stories | 2020 year built",
+      "days_on_market": "",
+      "details": {},
+      "json_ld": {},
+      "changes": [
+        {
+          "at": "2026-12-04T03:22:18-06:00",
+          "type": "price_changed",
+          "old_price": "$395,000",
+          "new_price": "$375,000",
+          "old_status": "Active",
+          "new_status": "Active"
+        },
+        {
+          "at": "2026-12-19T05:09:58-06:00",
+          "type": "price_changed",
+          "old_price": "$375,000",
+          "new_price": "$365,000",
+          "old_status": "Active",
+          "new_status": "Active"
+        }
+      ],
+      "last_change_at": "2026-12-19T05:09:58-06:00",
+      "price": "$365,000",
+      "status": "Active",
+      "status_raw": "Active"
+    },
+    "11318014": {
+      "listing_id": "11318014",
+      "first_change_at": "2026-12-04T03:22:18-06:00",
+      "address": "1807 Holly Street, Georgetown, TX 78626",
+      "url": "https://www.har.com/homedetail/1807-holly-st-georgetown-tx-78626/7419596",
+      "image": "https://pics.harstatic.com/hr/1d979521b18f49913f468d90b15e9e81l-f3969802941r.jpg",
+      "mls": "SMABOR-627354",
+      "harid": "7419596",
+      "category": "Single Family",
+      "features": "2 bedrooms | 850 Sqft. ($196/Sqft.) | 1 full baths | 0.2 Acres | 1 story | 1930 year built",
+      "days_on_market": "",
+      "details": {},
+      "json_ld": {},
+      "changes": [
+        {
+          "at": "2026-12-04T03:22:18-06:00",
+          "type": "price_changed",
+          "old_price": "$194,000",
+          "new_price": "$182,900",
+          "old_status": "Active",
+          "new_status": "Active"
+        },
+        {
+          "at": "2026-12-18T05:42:47-06:00",
+          "type": "price_changed",
+          "old_price": "$182,900",
+          "new_price": "$167,000",
+          "old_status": "Active",
+          "new_status": "Active"
+        }
+      ],
+      "last_change_at": "2026-12-18T05:42:47-06:00",
+      "price": "$167,000",
+      "status": "Active",
+      "status_raw": "Active"
+    },
+    "11318848": {
+      "listing_id": "11318848",
+      "first_change_at": "2026-12-05T08:48:54-06:00",
+      "address": "101 Pecanwood Ct, Georgetown, TX 78626",
+      "url": "https://www.har.com/homedetail/101-pecanwood-ct-georgetown-tx-78626/13280715",
+      "image": "https://pics.harstatic.com/ABORTX/249017851/hr/1.jpeg",
+      "mls": "ABORTX-3993668",
+      "harid": "13280715",
+      "category": "Single Family",
+      "features": "4 bedrooms | 2,466 Sqft. ($144/Sqft.) | 2 full & 1 half baths | 11,382 lot Sqft. | 2 stories | 2016 year built",
+      "days_on_market": "",
+      "details": {},
+      "json_ld": {},
+      "changes": [
+        {
+          "at": "2026-12-05T08:48:54-06:00",
+          "type": "removed",
+          "old_price": "$355,000",
+          "new_price": "",
+          "old_status": "Under Contract",
+          "new_status": "Under Contract"
+        }
+      ],
+      "last_change_at": "2026-12-05T08:48:54-06:00",
+      "price": "$355,000",
+      "status": "Under Contract",
+      "status_raw": "Under Contract - OP"
+    },
+    "11376347": {
+      "listing_id": "11376347",
+      "first_change_at": "2026-12-05T08:48:54-06:00",
+      "address": "136 Candy Street, Georgetown, TX 78626",
+      "url": "https://www.har.com/homedetail/136-candy-st-georgetown-tx-78626/17729268",
+      "image": "https://pics.harstatic.com/hr/4e7a6caa1c3ff1f94d2f0035828fe882l-f2552751814r.jpg",
+      "mls": "SMABOR-629054",
+      "harid": "17729268",
+      "category": "Single Family",
+      "features": "4 bedrooms | 2,032 Sqft. ($179/Sqft.) | 2 full baths | 0.1 Acres | 1 story | 2026 year built",
+      "days_on_market": "",
+      "details": {},
+      "json_ld": {},
+      "changes": [
+        {
+          "at": "2026-12-05T08:48:54-06:00",
+          "type": "price_changed",
+          "old_price": "$349,920",
+          "new_price": "$342,920",
+          "old_status": "Active",
+          "new_status": "Active"
+        },
+        {
+          "at": "2026-12-23T06:48:24-06:00",
+          "type": "price_changed",
+          "old_price": "$342,920",
+          "new_price": "$362,920",
+          "old_status": "Active",
+          "new_status": "Active"
+        }
+      ],
+      "last_change_at": "2026-12-23T06:48:24-06:00",
+      "price": "$362,920",
+      "status": "Active",
+      "status_raw": "Active"
+    },
+    "11357908": {
+      "listing_id": "11357908",
+      "first_change_at": "2026-12-05T08:48:54-06:00",
+      "address": "602 E 2nd St, Georgetown, TX 78626",
+      "url": "https://www.har.com/homedetail/602-e-2nd-st-georgetown-tx-78626/7420762",
+      "image": "https://pics.harstatic.com/ABORTX/250739663/hr/1.jpeg",
+      "mls": "ABORTX-1135844",
+      "harid": "7420762",
+      "category": "Single Family",
+      "features": "3 bedrooms | 1,220 Sqft. ($262/Sqft.) | 1 full baths | 14,375 lot Sqft. | 1 story | 1965 year built",
+      "days_on_market": "",
+      "details": {
+        "Listing Status": "Currently not for sale",
+        "Market Value": "$424,641",
+        "Address": "602 E 2nd St",
+        "City": "GEORGETOWN",
+        "State": "TX",
+        "Zip Code": "78626",
+        "County": "Williamson County",
+        "Subdivision": "SHELL ADD",
+        "Legal Description": "SHELL ADDITION, BLOCK 2(NW/PT), ACRES .33",
+        "Bath": "1 Full Bath(s)",
+        "Stories": "1/Appraisal District",
+        "Building Size": "1,220 Sqft /Appraisal District",
+        "Lot Size": "14,375 Sqft /Appraisal District",
+        "Year Built": "1965 / Appraisal District"
+      },
+      "json_ld": {
+        "description": "No description available.",
+        "datePosted": "",
+        "price": 0,
+        "floorSize": 0,
+        "geo": {
+          "@type": "GeoCoordinates",
+          "latitude": 29.999417,
+          "longitude": -95.640694
+        },
+        "properties": {
+          "Listing Status": "Off Market"
+        }
+      },
+      "changes": [
+        {
+          "at": "2026-12-05T08:48:54-06:00",
+          "type": "status_changed",
+          "old_price": "$320,000",
+          "new_price": "$320,000",
+          "old_status": "Active",
+          "new_status": "Under Contract"
+        },
+        {
+          "at": "2026-12-18T05:42:47-06:00",
+          "type": "removed",
+          "old_price": "$320,000",
+          "new_price": "",
+          "old_status": "Under Contract",
+          "new_status": "Under Contract"
+        }
+      ],
+      "last_change_at": "2026-12-18T05:42:47-06:00",
+      "price": "$320,000",
+      "status": "Under Contract",
+      "status_raw": "Under Contract - P",
+      "detail_checked_at": "2026-12-25T09:09:45-06:00"
+    },
+    "11407845": {
+      "listing_id": "11407845",
+      "first_change_at": "2026-12-05T08:48:54-06:00",
+      "address": "228 Manuel Place, Georgetown, TX 78626",
+      "url": "https://www.har.com/homedetail/228-manuel-pl-georgetown-tx-78626/17313794",
+      "image": "https://pics.harstatic.com/ABORTX/252456982/hr/1.jpeg",
+      "mls": "ABORTX-6288087",
+      "harid": "17313794",
+      "category": "Single Family",
+      "features": "3 bedrooms | 1,851 Sqft. ($189/Sqft.) | 2 full baths | 6,316 lot Sqft. | 1 story | 2026 year built",
+      "days_on_market": "",
+      "details": {},
+      "json_ld": {},
+      "changes": [
+        {
+          "at": "2026-12-05T08:48:54-06:00",
+          "type": "price_changed",
+          "old_price": "$379,565",
+          "new_price": "$349,565",
+          "old_status": "Active",
+          "new_status": "Active"
+        }
+      ],
+      "last_change_at": "2026-12-05T08:48:54-06:00",
+      "price": "$349,565",
+      "status": "Active",
+      "status_raw": "Active"
+    },
+    "11353752": {
+      "listing_id": "11353752",
+      "first_change_at": "2026-12-05T08:48:54-06:00",
+      "address": "236 Manuel Place, Georgetown, TX 78626",
+      "url": "https://www.har.com/homedetail/236-manuel-pl-georgetown-tx-78626/17313798",
+      "image": "https://pics.harstatic.com/ABORTX/250631678/hr/1.jpeg",
+      "mls": "ABORTX-9210213",
+      "harid": "17313798",
+      "category": "Single Family",
+      "features": "4 bedrooms | 1,947 Sqft. ($210/Sqft.) | 3 full baths | 6,342 lot Sqft. | 1 story | 2026 year built",
+      "days_on_market": "",
+      "details": {},
+      "json_ld": {},
+      "changes": [
+        {
+          "at": "2026-12-05T08:48:54-06:00",
+          "type": "price_changed",
+          "old_price": "$414,072",
+          "new_price": "$409,072",
+          "old_status": "Active",
+          "new_status": "Active"
+        }
+      ],
+      "last_change_at": "2026-12-05T08:48:54-06:00",
+      "price": "$409,072",
+      "status": "Active",
+      "status_raw": "Active"
+    },
+    "11284068": {
+      "listing_id": "11284068",
+      "first_change_at": "2026-12-05T08:48:54-06:00",
+      "address": "413 Hector Loop, Georgetown, TX 78626",
+      "url": "https://www.har.com/homedetail/413-hector-loop-georgetown-tx-78626/17681569",
+      "image": "https://pics.harstatic.com/hr/a2b17a776c5408967171ee5f9c289d5al-f1339839653r.jpg",
+      "mls": "SMABOR-626332",
+      "harid": "17681569",
+      "category": "Single Family",
+      "features": "4 bedrooms | 2,032 Sqft. ($179/Sqft.) | 2 full baths | 0.1 Acres | 1 story | 2026 year built",
+      "days_on_market": "",
+      "details": {},
+      "json_ld": {},
+      "changes": [
+        {
+          "at": "2026-12-05T08:48:54-06:00",
+          "type": "price_changed",
+          "old_price": "$343,320",
+          "new_price": "$339,320",
+          "old_status": "Active",
+          "new_status": "Active"
+        },
+        {
+          "at": "2026-12-17T06:00:32-06:00",
+          "type": "removed",
+          "old_price": "$339,320",
+          "new_price": "",
+          "old_status": "Active",
+          "new_status": "Active"
+        },
+        {
+          "at": "2026-12-23T06:48:24-06:00",
+          "type": "price_changed",
+          "old_price": "$339,320",
+          "new_price": "$364,320",
+          "old_status": "Active",
+          "new_status": "Active"
+        }
+      ],
+      "last_change_at": "2026-12-23T06:48:24-06:00",
+      "price": "$364,320",
+      "status": "Active",
+      "status_raw": "Active"
+    },
+    "11357721": {
+      "listing_id": "11357721",
+      "first_change_at": "2026-12-05T08:48:54-06:00",
+      "address": "116 Candy Street, Georgetown, TX 78626",
+      "url": "https://www.har.com/homedetail/116-candy-st-georgetown-tx-78626/17725668",
+      "image": "https://pics.harstatic.com/hr/13e0f80d77e228894eb10edc00a43b68l-f1338182406r.jpg",
+      "mls": "SMABOR-628526",
+      "harid": "17725668",
+      "category": "Single Family",
+      "features": "4 bedrooms | 1,612 Sqft. ($208/Sqft.) | 2 full baths | 0.1 Acres | 1 story | 2026 year built",
+      "days_on_market": "",
+      "details": {},
+      "json_ld": {},
+      "changes": [
+        {
+          "at": "2026-12-05T08:48:54-06:00",
+          "type": "price_changed",
+          "old_price": "$323,855",
+          "new_price": "$316,856",
+          "old_status": "Active",
+          "new_status": "Active"
+        },
+        {
+          "at": "2026-12-23T06:48:24-06:00",
+          "type": "price_changed",
+          "old_price": "$316,856",
+          "new_price": "$334,885",
+          "old_status": "Active",
+          "new_status": "Active"
+        }
+      ],
+      "last_change_at": "2026-12-23T06:48:24-06:00",
+      "price": "$334,885",
+      "status": "Active",
+      "status_raw": "Active"
+    },
+    "11407625": {
+      "listing_id": "11407625",
+      "first_change_at": "2026-12-05T08:48:54-06:00",
+      "address": "102 Verra Way, Georgetown, TX 78626",
+      "url": "https://www.har.com/homedetail/102-verra-way-georgetown-tx-78626/17516633",
+      "image": "https://pics.harstatic.com/ABORTX/252451591/hr/1.jpeg",
+      "mls": "ABORTX-5661780",
+      "harid": "17516633",
+      "category": "Townhouse / Condo",
+      "features": "3 bedrooms | 1,982 Sqft. ($174/Sqft.) | 2 full & 1 half baths | 2,614 lot Sqft. | 2 stories | 2026 year built",
+      "days_on_market": "",
+      "details": {},
+      "json_ld": {},
+      "changes": [
+        {
+          "at": "2026-12-05T08:48:54-06:00",
+          "type": "price_changed",
+          "old_price": "$349,413",
+          "new_price": "$344,413",
+          "old_status": "Active",
+          "new_status": "Active"
+        }
+      ],
+      "last_change_at": "2026-12-05T08:48:54-06:00",
+      "price": "$344,413",
+      "status": "Active",
+      "status_raw": "Active"
+    },
+    "11376346": {
+      "listing_id": "11376346",
+      "first_change_at": "2026-12-05T08:48:54-06:00",
+      "address": "124 Candy Street, Georgetown, TX 78626",
+      "url": "https://www.har.com/homedetail/124-candy-st-georgetown-tx-78626/17729267",
+      "image": "https://pics.harstatic.com/hr/f934e425f123b9f80aa058d5c657f65bl-f753815324r.jpg",
+      "mls": "SMABOR-629051",
+      "harid": "17729267",
+      "category": "Single Family",
+      "features": "3 bedrooms | 1,415 Sqft. ($223/Sqft.) | 2 full baths | 0.1 Acres | 1 story | 2026 year built",
+      "days_on_market": "",
+      "details": {},
+      "json_ld": {},
+      "changes": [
+        {
+          "at": "2026-12-05T08:48:54-06:00",
+          "type": "price_changed",
+          "old_price": "$305,195",
+          "new_price": "$298,195",
+          "old_status": "Active",
+          "new_status": "Active"
+        },
+        {
+          "at": "2026-12-23T06:48:24-06:00",
+          "type": "price_changed",
+          "old_price": "$298,195",
+          "new_price": "$316,195",
+          "old_status": "Active",
+          "new_status": "Active"
+        }
+      ],
+      "last_change_at": "2026-12-23T06:48:24-06:00",
+      "price": "$316,195",
+      "status": "Active",
+      "status_raw": "Active"
+    },
+    "11284070": {
+      "listing_id": "11284070",
+      "first_change_at": "2026-12-05T08:48:54-06:00",
+      "address": "417 Hector Loop, Georgetown, TX 78626",
+      "url": "https://www.har.com/homedetail/417-hector-loop-georgetown-tx-78626/17681570",
+      "image": "https://pics.harstatic.com/hr/8332f6165c20acc359c8b5b9c6bed475l-f4089367925r.jpg",
+      "mls": "SMABOR-626335",
+      "harid": "17681570",
+      "category": "Single Family",
+      "features": "3 bedrooms | 1,501 Sqft. ($219/Sqft.) | 2 full baths | 0.1 Acres | 1 story | 2026 year built",
+      "days_on_market": "",
+      "details": {},
+      "json_ld": {},
+      "changes": [
+        {
+          "at": "2026-12-05T08:48:54-06:00",
+          "type": "price_changed",
+          "old_price": "$309,695",
+          "new_price": "$305,695",
+          "old_status": "Active",
+          "new_status": "Active"
+        },
+        {
+          "at": "2026-12-17T06:00:32-06:00",
+          "type": "removed",
+          "old_price": "$305,695",
+          "new_price": "",
+          "old_status": "Active",
+          "new_status": "Active"
+        },
+        {
+          "at": "2026-12-23T06:48:24-06:00",
+          "type": "price_changed",
+          "old_price": "$305,695",
+          "new_price": "$328,695",
+          "old_status": "Active",
+          "new_status": "Active"
+        }
+      ],
+      "last_change_at": "2026-12-23T06:48:24-06:00",
+      "price": "$328,695",
+      "status": "Active",
+      "status_raw": "Active"
+    },
+    "11284069": {
+      "listing_id": "11284069",
+      "first_change_at": "2026-12-05T08:48:54-06:00",
+      "address": "162 Candy Street, Georgetown, TX 78626",
+      "url": "https://www.har.com/homedetail/162-candy-st-georgetown-tx-78626/17681568",
+      "image": "https://pics.harstatic.com/hr/7c83ef298c68028445f30f2649dc8008l-f3074168968r.jpg",
+      "mls": "SMABOR-626334",
+      "harid": "17681568",
+      "category": "Single Family",
+      "features": "3 bedrooms | 1,501 Sqft. ($218/Sqft.) | 2 full baths | 0.1 Acres | 1 story | 2026 year built",
+      "days_on_market": "",
+      "details": {},
+      "json_ld": {},
+      "changes": [
+        {
+          "at": "2026-12-05T08:48:54-06:00",
+          "type": "price_changed",
+          "old_price": "$312,295",
+          "new_price": "$309,295",
+          "old_status": "Active",
+          "new_status": "Active"
+        },
+        {
+          "at": "2026-12-19T05:09:58-06:00",
+          "type": "removed",
+          "old_price": "$309,295",
+          "new_price": "",
+          "old_status": "Active",
+          "new_status": "Active"
+        },
+        {
+          "at": "2026-12-23T06:48:24-06:00",
+          "type": "price_changed",
+          "old_price": "$309,295",
+          "new_price": "$327,295",
+          "old_status": "Active",
+          "new_status": "Active"
+        }
+      ],
+      "last_change_at": "2026-12-23T06:48:24-06:00",
+      "price": "$327,295",
+      "status": "Active",
+      "status_raw": "Active"
+    },
+    "11320596": {
+      "listing_id": "11320596",
+      "first_change_at": "2026-12-05T08:48:54-06:00",
+      "address": "606 Hector Loop, Georgetown, TX 78626",
+      "url": "https://www.har.com/homedetail/606-hector-loop-georgetown-tx-78626/17686844",
+      "image": "https://pics.harstatic.com/hr/92a27db5abc64191196e7fc765ac3a97l-f753815324r.jpg",
+      "mls": "SMABOR-627429",
+      "harid": "17686844",
+      "category": "Single Family",
+      "features": "3 bedrooms | 1,415 Sqft. ($224/Sqft.) | 2 full baths | 0.1 Acres | 1 story | 2026 year built",
+      "days_on_market": "",
+      "details": {},
+      "json_ld": {},
+      "changes": [
+        {
+          "at": "2026-12-05T08:48:54-06:00",
+          "type": "price_changed",
+          "old_price": "$305,695",
+          "new_price": "$298,695",
+          "old_status": "Active",
+          "new_status": "Active"
+        },
+        {
+          "at": "2026-12-23T06:48:24-06:00",
+          "type": "price_changed",
+          "old_price": "$298,695",
+          "new_price": "$316,695",
+          "old_status": "Active",
+          "new_status": "Active"
+        }
+      ],
+      "last_change_at": "2026-12-23T06:48:24-06:00",
+      "price": "$316,695",
+      "status": "Active",
+      "status_raw": "Active"
+    },
+    "11356454": {
+      "listing_id": "11356454",
+      "first_change_at": "2026-12-05T08:48:54-06:00",
+      "address": "401 Hector Loop, Georgetown, TX 78626",
+      "url": "https://www.har.com/homedetail/401-hector-loop-georgetown-tx-78626/17725488",
+      "image": "https://pics.harstatic.com/hr/76d43d5c402ec5ccad3a6dcb9b2db392l-f1135269490r.jpg",
+      "mls": "SMABOR-628498",
+      "harid": "17725488",
+      "category": "Single Family",
+      "features": "4 bedrooms | 2,076 Sqft. ($179/Sqft.) | 2 full & 1 half baths | 0.1 Acres | 2 stories | 2026 year built",
+      "days_on_market": "",
+      "details": {},
+      "json_ld": {},
+      "changes": [
+        {
+          "at": "2026-12-05T08:48:54-06:00",
+          "type": "price_changed",
+          "old_price": "$353,920",
+          "new_price": "$350,920",
+          "old_status": "Active",
+          "new_status": "Active"
+        },
+        {
+          "at": "2026-12-23T06:48:24-06:00",
+          "type": "price_changed",
+          "old_price": "$350,920",
+          "new_price": "$370,920",
+          "old_status": "Active",
+          "new_status": "Active"
+        }
+      ],
+      "last_change_at": "2026-12-23T06:48:24-06:00",
+      "price": "$370,920",
+      "status": "Active",
+      "status_raw": "Active"
+    },
+    "11267225": {
+      "listing_id": "11267225",
+      "first_change_at": "2026-12-05T08:48:54-06:00",
+      "address": "583 Hector Loop, Georgetown, TX 78626",
+      "url": "https://www.har.com/homedetail/583-hector-loop-georgetown-tx-78626/17665430",
+      "image": "https://pics.harstatic.com/hr/b2362107d2aa2917eccb275b7dc04af7l-f1975198901r.jpg",
+      "mls": "SMABOR-625730",
+      "harid": "17665430",
+      "category": "Single Family",
+      "features": "3 bedrooms | 1,700 Sqft. ($189/Sqft.) | 2 full & 1 half baths | 0.1 Acres | 2 stories | 2026 year built",
+      "days_on_market": "96 Day(s) on HAR.com",
+      "details": {
+        "MLS#": "SMABOR-625730",
+        "List Price": "$343,755 ($202/Sqft.)",
+        "Listing Status": "For Sale",
+        "Address": "583 Hector Loop",
+        "City": "Georgetown",
+        "State": "TX",
+        "Zip Code": "78626",
+        "County": "Williamson County",
+        "Subdivision": "Rancho San Gabriel",
+        "Legal Description": "Lot 21, Block 1",
+        "Property Type": "Single Family",
+        "Bedroom": "3 Bedroom(s)",
+        "Bath": "2 Full  & 1 Half Bath(s)",
+        "Stories": "2",
+        "Building Size": "1,700 Sqft /Appraisal District",
+        "Year Built": "2026 /Appraisal District",
+        "Lot Size": "0.13 Lot Acres /Appraisal District",
+        "Rooms": "3 Bedroom(s), 3 Bathroom(s)",
+        "Roof": "Shingle, Composition",
+        "Exterior Type": "Masonry,  Steel",
+        "Parking": "Garage",
+        "Fencing": "Privacy",
+        "Dock": "Yes",
+        "Floors": "Laminate, Carpet",
+        "Cooling": "Central Air",
+        "Heating": "Central",
+        "Appliances": "Dishwasher, ElectricRange, Disposal, Microwave, VentedExhaustFan",
+        "Interior": "CeilingFans, RecessedLighting, SmartHome, SmartThermostat, WalkInClosets"
+      },
+      "json_ld": {
+        "description": "Step into the Emma floorplan at our Rancho San Gabriel community in Georgetown, Texas. This two-story floorplan offers approximately 1,700 square feet, 3 bedrooms, 2.5 bathrooms and a 2-car garage. Walk into the long foyer straight into the large family room overlooking the spacious kitchen and dining nook. The kitchen features granite countertops, flat panel birch cabinets, granite backsplash, stainless-steel appliances, and a kitchen island. Enjoy nature of the backyard with the covered patio that is attached to the nook. Heading upstairs you will have access to both secondary bedrooms and the primary bedroom. Each of the secondary bedrooms include carpet and walk-in closets with easy access to the laundry room and secondary bathroom. Relax in the primary bedroom that has an attached bathroom with walk-in shower and an optional double vanity sink, and a spacious walk-in closet. Each of our D.R. Horton homes has smart home technology built in. With the smart home technology, you''ll never be far from home. Contact us today to learn more about the Emma floorplan!",
+        "datePosted": "",
+        "price": 343755,
+        "floorSize": 1700,
+        "geo": {
+          "@type": "GeoCoordinates",
+          "latitude": 30.642,
+          "longitude": -97.56432
+        },
+        "properties": {
+          "MLS Number": "SMABOR-625730",
+          "Listing Status": "For Sale",
+          "Subdivision": "Rancho San Gabriel",
+          "County": "Williamson County",
+          "Lot Size": "0.13 Acres",
+          "Property Type": "Single Family",
+          "Rooms": "Bedroom 1, Bathroom 3, Bathroom 1, Bedroom 3, Bedroom 2, Bathroom 2",
+          "Floors": "Laminate, Carpet",
+          "Cooling": "Central Air",
+          "Heating": "Central",
+          "Appliances": "Dishwasher, ElectricRange, Disposal, Microwave, VentedExhaustFan",
+          "Interior": "CeilingFans, RecessedLighting, SmartHome, SmartThermostat, WalkInClosets",
+          "Roof": "Shingle, Composition",
+          "Exterior Type": "Masonry,  Steel",
+          "Parking": "Garage",
+          "Fencing": "Privacy",
+          "Dock": "Yes"
+        }
+      },
+      "changes": [
+        {
+          "at": "2026-12-05T08:48:54-06:00",
+          "type": "price_changed",
+          "old_price": "$324,755",
+          "new_price": "$320,755",
+          "old_status": "Active",
+          "new_status": "Active"
+        },
+        {
+          "at": "2026-12-09T13:32:33-06:00",
+          "type": "removed",
+          "old_price": "$320,755",
+          "new_price": "",
+          "old_status": "Active",
+          "new_status": "Active"
+        }
+      ],
+      "last_change_at": "2026-12-09T13:32:33-06:00",
+      "price": "$320,755",
+      "status": "Active",
+      "status_raw": "Active",
+      "detail_checked_at": "2026-12-25T09:10:20-06:00"
+    },
+    "11259277": {
+      "listing_id": "11259277",
+      "first_change_at": "2026-12-06T08:47:46-06:00",
+      "address": "505 Granger Rd, Georgetown, TX 78626",
+      "url": "https://www.har.com/homedetail/505-granger-rd-georgetown-tx-78626/13092216",
+      "image": "https://pics.harstatic.com/ABORTX/246927353/hr/1.jpeg",
+      "mls": "ABORTX-3271356",
+      "harid": "13092216",
+      "category": "Single Family",
+      "features": "4 bedrooms | 2,152 Sqft. ($153/Sqft.) | 2 full & 1 half baths | 6,795 lot Sqft. | 2 stories | 2014 year built",
+      "days_on_market": "",
+      "details": {},
+      "json_ld": {},
+      "changes": [
+        {
+          "at": "2026-12-06T08:47:46-06:00",
+          "type": "removed",
+          "old_price": "$329,900",
+          "new_price": "",
+          "old_status": "Under Contract",
+          "new_status": "Under Contract"
+        }
+      ],
+      "last_change_at": "2026-12-06T08:47:46-06:00",
+      "price": "$329,900",
+      "status": "Under Contract",
+      "status_raw": "Under Contract - OP"
+    },
+    "11264945": {
+      "listing_id": "11264945",
+      "first_change_at": "2026-12-06T08:47:46-06:00",
+      "address": "613 Otto Ave, Georgetown, TX 78626",
+      "url": "https://www.har.com/homedetail/613-otto-ave-georgetown-tx-78626/15330591?lid=11264945",
+      "image": "https://pics.harstatic.com/ABORTX/247164770/hr/1.jpeg",
+      "mls": "ABORTX-7896252",
+      "harid": "15330591",
+      "category": "Single Family",
+      "features": "4 bedrooms | 2,022 Sqft. ($190/Sqft.) | 2 full baths | 7,684 lot Sqft. | 1 story | 2021 year built",
+      "days_on_market": "",
+      "details": {},
+      "json_ld": {},
+      "changes": [
+        {
+          "at": "2026-12-06T08:47:46-06:00",
+          "type": "removed",
+          "old_price": "$385,000",
+          "new_price": "",
+          "old_status": "Active",
+          "new_status": "Active"
+        }
+      ],
+      "last_change_at": "2026-12-06T08:47:46-06:00",
+      "price": "$385,000",
+      "status": "Active",
+      "status_raw": "Active"
+    },
+    "11313781": {
+      "listing_id": "11313781",
+      "first_change_at": "2026-12-07T11:43:25-06:00",
+      "address": "124 Moravia Rd, Georgetown, TX 78626",
+      "url": "https://www.har.com/homedetail/124-moravia-rd-georgetown-tx-78626/14647451",
+      "image": "https://pics.harstatic.com/ABORTX/249132342/hr/1.jpeg",
+      "mls": "ABORTX-1825236",
+      "harid": "14647451",
+      "category": "Single Family",
+      "features": "4 bedrooms | 2,345 Sqft. ($171/Sqft.) | 3 full baths | 7,026 lot Sqft. | 2 stories | 2019 year built",
+      "days_on_market": "",
+      "details": {
+        "Listing Status": "Currently not for sale",
+        "Market Value": "$392,055",
+        "Address": "124 Moravia Rd",
+        "City": "GEORGETOWN",
+        "State": "TX",
+        "Zip Code": "78626",
+        "County": "Williamson County",
+        "Subdivision": "KASPER",
+        "Legal Description": "S11664 - KASPER SEC 5, BLOCK H, LOT 79",
+        "Bath": "2 Full & 1 Half Bath(s)",
+        "Building Size": "2,345 Sqft /Appraisal District",
+        "Lot Size": "7,026 Sqft /Appraisal District",
+        "Year Built": "2019 / Appraisal District"
+      },
+      "json_ld": {
+        "description": "No description available.",
+        "datePosted": "",
+        "price": 0,
+        "floorSize": 0,
+        "geo": {
+          "@type": "GeoCoordinates",
+          "latitude": 29.999417,
+          "longitude": -95.640694
+        },
+        "properties": {
+          "Listing Status": "Off Market"
+        }
+      },
+      "changes": [
+        {
+          "at": "2026-12-07T11:43:25-06:00",
+          "type": "removed",
+          "old_price": "$400,000",
+          "new_price": "",
+          "old_status": "Active",
+          "new_status": "Active"
+        }
+      ],
+      "last_change_at": "2026-12-07T11:43:25-06:00",
+      "price": "$400,000",
+      "status": "Active",
+      "status_raw": "Active",
+      "detail_checked_at": "2026-12-25T09:10:27-06:00"
+    },
+    "11263368": {
+      "listing_id": "11263368",
+      "first_change_at": "2026-12-07T11:43:25-06:00",
+      "address": "509 Harrison Matthew Ln, Georgetown, TX 78626",
+      "url": "https://www.har.com/homedetail/509-harrison-matthew-ln-georgetown-tx-78626/17312984",
+      "image": "https://pics.harstatic.com/ABORTX/246111287/hr/1.jpeg",
+      "mls": "ABORTX-6882953",
+      "harid": "17312984",
+      "category": "Single Family",
+      "features": "5 bedrooms | 4,929 Sqft. ($239/Sqft.) | 5 full & 1 half baths | 1.0 Acres | 1 story | 2026 year built",
+      "days_on_market": "",
+      "details": {},
+      "json_ld": {},
+      "changes": [
+        {
+          "at": "2026-12-07T11:43:25-06:00",
+          "type": "removed",
+          "old_price": "$1,179,000",
+          "new_price": "",
+          "old_status": "Under Contract",
+          "new_status": "Under Contract"
+        }
+      ],
+      "last_change_at": "2026-12-07T11:43:25-06:00",
+      "price": "$1,179,000",
+      "status": "Under Contract",
+      "status_raw": "Under Contract - OP"
+    },
+    "11460163": {
+      "listing_id": "11460163",
+      "first_change_at": "2026-12-08T11:20:20-06:00",
+      "address": "11 East Dr, Georgetown, TX 78626",
+      "url": "https://www.har.com/homedetail/11-east-dr-georgetown-tx-78626/7417591",
+      "image": "https://pics.harstatic.com/ABORTX/253930705/hr/1.jpeg",
+      "mls": "ABORTX-3491279",
+      "harid": "7417591",
+      "category": "Single Family",
+      "features": "3 bedrooms | 1,032 Sqft. ($194/Sqft.) | 2 full baths | 12,632 lot Sqft. | 1 story | 1975 year built",
+      "days_on_market": "",
+      "details": {},
+      "json_ld": {},
+      "changes": [
+        {
+          "at": "2026-12-08T11:20:20-06:00",
+          "type": "status_changed",
+          "old_price": "$200,000",
+          "new_price": "$200,000",
+          "old_status": "Active",
+          "new_status": "Under Contract"
+        }
+      ],
+      "last_change_at": "2026-12-08T11:20:20-06:00",
+      "price": "$200,000",
+      "status": "Under Contract",
+      "status_raw": "Under Contract - P"
+    },
+    "11398976": {
+      "listing_id": "11398976",
+      "first_change_at": "2026-12-08T11:20:20-06:00",
+      "address": "1006 Still Meadow Cv, Georgetown, TX 78626",
+      "url": "https://www.har.com/homedetail/1006-still-meadow-cv-georgetown-tx-78626/7487827",
+      "image": "https://pics.harstatic.com/ABORTX/250258618/hr/1.jpeg",
+      "mls": "ABORTX-5162228",
+      "harid": "7487827",
+      "category": "Single Family",
+      "features": "3 bedrooms | 1,428 Sqft. ($168/Sqft.) | 2 full baths | 8,407 lot Sqft. | 1 story | 2005 year built",
+      "days_on_market": "",
+      "details": {},
+      "json_ld": {},
+      "changes": [
+        {
+          "at": "2026-12-08T11:20:20-06:00",
+          "type": "price_changed",
+          "old_price": "$249,900",
+          "new_price": "$239,900",
+          "old_status": "Active",
+          "new_status": "Active"
+        }
+      ],
+      "last_change_at": "2026-12-08T11:20:20-06:00",
+      "price": "$239,900",
+      "status": "Active",
+      "status_raw": "Active"
+    },
+    "11447005": {
+      "listing_id": "11447005",
+      "first_change_at": "2026-12-08T11:20:20-06:00",
+      "address": "502 S Myrtle St, Georgetown, TX 78626",
+      "url": "https://www.har.com/homedetail/502-s-myrtle-st-georgetown-tx-78626/7418157",
+      "image": "https://pics.harstatic.com/ABORTX/253461325/hr/1.jpeg",
+      "mls": "ABORTX-4079862",
+      "harid": "7418157",
+      "category": "Single Family",
+      "features": "2 bedrooms | 1,495 Sqft. ($458/Sqft.) | 2 full baths | 6,970 lot Sqft. | 1 story | 1935 year built",
+      "days_on_market": "",
+      "details": {},
+      "json_ld": {},
+      "changes": [
+        {
+          "at": "2026-12-08T11:20:20-06:00",
+          "type": "status_changed",
+          "old_price": "$685,000",
+          "new_price": "$685,000",
+          "old_status": "Active",
+          "new_status": "Under Contract"
+        }
+      ],
+      "last_change_at": "2026-12-08T11:20:20-06:00",
+      "price": "$685,000",
+      "status": "Under Contract",
+      "status_raw": "Under Contract - P"
+    },
+    "11267672": {
+      "listing_id": "11267672",
+      "first_change_at": "2026-12-09T13:32:33-06:00",
+      "address": "126 County Road 153, Georgetown, TX 78626",
+      "url": "https://www.har.com/homedetail/126-county-road-153-georgetown-tx-78626/11732247?lid=11267672",
+      "image": "https://pics.harstatic.com/hr/f83c9431a810b6ce20b52b38a5ebd03bl-f1432565693r.jpg",
+      "mls": "SMABOR-624600",
+      "harid": "11732247",
+      "category": "Single Family",
+      "features": "3 bedrooms | 1,827 Sqft. ($424/Sqft.) | 2 full baths | 1.5 Acres | 1 story | 1984 year built",
+      "days_on_market": "95 Day(s) on HAR.com",
+      "details": {
+        "MLS#": "SMABOR-624600",
+        "List Price": "$775,000 ($424/Sqft.)",
+        "Listing Status": "For Sale",
+        "Address": "126 County Road 153",
+        "City": "Georgetown",
+        "State": "TX",
+        "Zip Code": "78626",
+        "County": "Williamson County",
+        "Subdivision": "Samuel Nimmo Surv Abs #481",
+        "Legal Description": "AW0481 NIMMO, S. SUR., ACRES 1.5",
+        "Property Type": "Single Family",
+        "Bedroom": "3 Bedroom(s)",
+        "Bath": "2 Full Bath(s)",
+        "Stories": "1",
+        "Building Size": "1,827 Sqft /Appraisal District",
+        "Architecture Style": "Other",
+        "Year Built": "1984 /Appraisal District",
+        "Lot Size": "1.50 Lot Acres /Appraisal District",
+        "LP / Acre": "$516,667 / Acre",
+        "Rooms": "3 Bedroom(s), 2 Bathroom(s)",
+        "Roof": "Composition, Shingle",
+        "Exterior Type": "Masonry",
+        "Parking": "Garage",
+        "Dock": "Yes",
+        "Cooling": "Electric",
+        "Heating": "Electric (Heating)",
+        "Appliances": "Dishwasher, Disposal, Oven, Refrigerator",
+        "Interior": "CeilingFans"
+      },
+      "json_ld": {
+        "description": "Coming Soon 05/05/2026! Enjoy peaceful country living just minutes from Georgetown! This property offers the perfect blend of privacy, open space, and Hill Country charm. Surrounded by wide-open skies and scenic countryside, this homesite provides endless possibilities for building, animals, hobbies, or simply enjoying quiet Texas sunsets. Conveniently located with easy access to Georgetown, Taylor, and major roadways, you can experience rural living without sacrificing access to shopping, dining, and everyday conveniences. A rare opportunity to own land and space in a fast-growing area-come create your vision in Williamson County.",
+        "datePosted": "",
+        "price": 775000,
+        "floorSize": 1827,
+        "geo": {
+          "@type": "GeoCoordinates",
+          "latitude": 30.69215,
+          "longitude": -97.581378
+        },
+        "properties": {
+          "MLS Number": "SMABOR-624600",
+          "Listing Status": "For Sale",
+          "Subdivision": "Samuel Nimmo Surv Abs #481",
+          "County": "Williamson County",
+          "Lot Size": "1.5 Acres",
+          "Property Type": "Single Family",
+          "Architecture Style": "Other",
+          "Rooms": "Bedroom 2, Bathroom 1, Bathroom 2, Bedroom 3, Bedroom 1",
+          "Cooling": "Electric",
+          "Heating": "Electric (Heating)",
+          "Appliances": "Dishwasher, Disposal, Oven, Refrigerator",
+          "Interior": "CeilingFans",
+          "Roof": "Composition, Shingle",
+          "Exterior Type": "Masonry",
+          "Parking": "Garage",
+          "Dock": "Yes"
+        }
+      },
+      "changes": [
+        {
+          "at": "2026-12-09T13:32:33-06:00",
+          "type": "removed",
+          "old_price": "$775,000",
+          "new_price": "",
+          "old_status": "Active",
+          "new_status": "Active"
+        }
+      ],
+      "last_change_at": "2026-12-09T13:32:33-06:00",
+      "price": "$775,000",
+      "status": "Active",
+      "status_raw": "Active",
+      "detail_checked_at": "2026-12-25T09:10:23-06:00"
+    },
+    "11351156": {
+      "listing_id": "11351156",
+      "first_change_at": "2026-12-09T13:32:33-06:00",
+      "address": "209 Bougainvillea Loop, Georgetown, TX 78626",
+      "url": "https://www.har.com/homedetail/209-bougainvillea-loop-georgetown-tx-78626/15968626",
+      "image": "https://pics.harstatic.com/ABORTX/250249895/hr/1.jpeg",
+      "mls": "ABORTX-1129782",
+      "harid": "15968626",
+      "category": "Single Family",
+      "features": "4 bedrooms | 2,049 Sqft. ($181/Sqft.) | 2 full & 1 half baths | 6,321 lot Sqft. | 2 stories | 2021 year built",
+      "days_on_market": "",
+      "details": {},
+      "json_ld": {},
+      "changes": [
+        {
+          "at": "2026-12-09T13:32:33-06:00",
+          "type": "price_changed",
+          "old_price": "$375,000",
+          "new_price": "$370,000",
+          "old_status": "Active",
+          "new_status": "Active"
+        }
+      ],
+      "last_change_at": "2026-12-09T13:32:33-06:00",
+      "price": "$370,000",
+      "status": "Active",
+      "status_raw": "Active"
+    },
+    "11339294": {
+      "listing_id": "11339294",
+      "first_change_at": "2026-12-09T13:32:33-06:00",
+      "address": "2407 Howry Dr, Georgetown, TX 78626",
+      "url": "https://www.har.com/homedetail/2407-howry-dr-georgetown-tx-78626/10046839",
+      "image": "https://pics.harstatic.com/ABORTX/250112188/hr/1.jpeg",
+      "mls": "ABORTX-2070838",
+      "harid": "10046839",
+      "category": "Single Family",
+      "features": "3 bedrooms | 1,868 Sqft. ($155/Sqft.) | 2 full & 1 half baths | 7,649 lot Sqft. | 2 stories | 2008 year built",
+      "days_on_market": "",
+      "details": {},
+      "json_ld": {},
+      "changes": [
+        {
+          "at": "2026-12-09T13:32:33-06:00",
+          "type": "price_changed",
+          "old_price": "$299,900",
+          "new_price": "$289,900",
+          "old_status": "Active",
+          "new_status": "Active"
+        }
+      ],
+      "last_change_at": "2026-12-09T13:32:33-06:00",
+      "price": "$289,900",
+      "status": "Active",
+      "status_raw": "Active"
+    },
+    "11270133": {
+      "listing_id": "11270133",
+      "first_change_at": "2026-12-10T05:48:08-06:00",
+      "address": "725 County Road 124, Georgetown, TX 78626",
+      "url": "https://www.har.com/homedetail/725-county-road-124-georgetown-tx-78626/8690790?lid=11270133",
+      "image": "https://pics.harstatic.com/ABORTX/247470796/hr/1.jpeg",
+      "mls": "ABORTX-2506030",
+      "harid": "8690790",
+      "category": "Single Family",
+      "features": "3 bedrooms | 2,109 Sqft. ($320/Sqft.) | 2 full baths | 5.8 Acres | 1 story | 1995 year built",
+      "days_on_market": "26 Day(s) on HAR.com",
+      "details": {
+        "MLS#": "ABORTX-2506030",
+        "List Price": "$675,000 ($320/Sqft.)",
+        "Listing Status": "Under Contract – P",
+        "Address": "725 County Road 124",
+        "City": "Georgetown",
+        "State": "TX",
+        "Zip Code": "78626",
+        "County": "Williamson County",
+        "Subdivision": "Nimmo",
+        "Legal Description": "AW0481 NIMMO, S. SUR., ACRES .50 & AW0481, S. SUR., ACRES 5.34",
+        "Property Type": "Residential Single Family",
+        "Bedroom": "3 Bedroom(s)",
+        "Bath": "2 Full Bath(s)",
+        "Stories": "1",
+        "Building Size": "2,109 Sqft /Public Records",
+        "Year Built": "1995 /Public Records",
+        "Lot Size": "5.83 Lot Acres /Appraisal District",
+        "LP / Acre": "$115,780 / Acre",
+        "Number Of  Living Area": "1",
+        "Number Of Dining Area": "1",
+        "Fireplace": "1/Living Room,Wood Burning",
+        "Floors": "Vinyl, Wood",
+        "Cooling": "Ceiling Fan(s), Central Air, Electric",
+        "Heating": "Central, Electric, Fireplace(s)",
+        "Window": "Blinds",
+        "Appliances": "Built-In Electric Oven, Dryer, Refrigerator, Washer, Water Heater-Electric, WaterSoftener, Water Softener Owned",
+        "Security System": "None",
+        "Interior": "Bookcases, Built-in Features, Ceiling Fan(s), Ceiling-High, Electric Dryer Hookup, Eat-in Kitchen, No Interior Steps, Open Floorplan, Pantry, Primary Bedroom on Main, Recessed Lighting, Walk-In Closet(s), Washer Hookup",
+        "Roof": "Aluminum",
+        "Foundation": "Slab",
+        "Private Pool": "No",
+        "Exterior Type": "Masonry",
+        "Lot Description": "Agricultural, Back Yard, Cleared, Corner Lot, Farm, Few Trees, Front Yard, Garden, Split Possible",
+        "Parking": "See Remarks, Additional Parking, Boat, Concrete, Driveway, RV Access/Parking, Workshop in Garage",
+        "Parking Space": "Garage 0 / Parking 6",
+        "Controlled Access": "Accessible Doors, Accessible Entrance, Accessible Hallway(s), Standby Generator",
+        "Utility": "Cable Available,Electricity Connected,Internet-Fiber,Other,Natural Gas Not Available,Phone Available,Propane,Sewer Connected,Water Connected",
+        "Front Door Face": "West",
+        "Views": "Panoramic,Pasture",
+        "Exterior": "Garden, No Exterior Steps"
+      },
+      "json_ld": {
+        "description": "5.83 Total Acreage with approximately 4 acres ready for planting or continued ag exemption. Home was completely remodeled about 8 years ago. Roof approx. 8 yrs., HVAC approx. 8 years.  All hard surface flooring. Country kitchen with generous space for dining or work island in the center. Extra-large living area is anchored with a stone fireplace, flanked by built-ins. Primary bedroom is oversized with a full wall of closets. One of the secondary bedrooms has an ensuite bath, the third bedroom could be a flex room or a bedroom. Check out the out-building - do you need a workshop or a business station for vehicles. There is an enclosed room perfect for an office or a workstation. And... how about a Generac complete with a propane tank just for its' fueling. Walk to the back yard and you will find a raised garden bed - just waiting for your plantings! Approximately 4 acres on the north side have ag exemption. Lots of possibilities with this area - a harvest, goats, chickens or perhaps a wildlife exemption. Or sell this section separately. Come check out this move-in ready home!",
+        "datePosted": "",
+        "price": 675000,
+        "floorSize": 2109,
+        "geo": {
+          "@type": "GeoCoordinates",
+          "latitude": 30.66782147,
+          "longitude": -97.57554782
+        },
+        "properties": {
+          "MLS Number": "ABORTX-2506030",
+          "Listing Status": "Off Market",
+          "Subdivision": "Nimmo",
+          "County": "Williamson County",
+          "Lot Size": "5.83 Acres",
+          "Property Type": "Residential Single Family",
+          "Number Of  Living Area": "1",
+          "Number Of Dining Area": "1",
+          "Fireplace": "1/Living Room,Wood Burning",
+          "Floors": "Vinyl, Wood",
+          "Cooling": "Ceiling Fan(s), Central Air, Electric",
+          "Heating": "Central, Electric, Fireplace(s)",
+          "Window": "Blinds",
+          "Appliances": "Built-In Electric Oven, Dryer, Refrigerator, Washer, Water Heater-Electric, WaterSoftener, Water Softener Owned",
+          "Security System": "None",
+          "Interior": "Bookcases, Built-in Features, Ceiling Fan(s), Ceiling-High, Electric Dryer Hookup, Eat-in Kitchen, No Interior Steps, Open Floorplan, Pantry, Primary Bedroom on Main, Recessed Lighting, Walk-In Closet(s), Washer Hookup",
+          "Roof": "Aluminum",
+          "Foundation": "Slab",
+          "Private Pool": "No",
+          "Exterior Type": "Masonry ",
+          "Lot Description": "Agricultural, Back Yard, Cleared, Corner Lot, Farm, Few Trees, Front Yard, Garden, Split Possible",
+          "Parking": "See Remarks, Additional Parking, Boat, Concrete, Driveway, RV Access/Parking, Workshop in Garage",
+          "Parking Space": "Garage 0 / Parking 6",
+          "Access": "Accessible Doors, Accessible Entrance, Accessible Hallway(s), Standby Generator",
+          "Utility": "Cable Available,Electricity Connected,Internet-Fiber,Other,Natural Gas Not Available,Phone Available,Propane,Sewer Connected,Water Connected",
+          "Front Door Face": "West",
+          "Views": "Panoramic,Pasture",
+          "Exterior": "Garden, No Exterior Steps"
+        }
+      },
+      "changes": [
+        {
+          "at": "2026-12-10T05:48:08-06:00",
+          "type": "removed",
+          "old_price": "$675,000",
+          "new_price": "",
+          "old_status": "Under Contract",
+          "new_status": "Under Contract"
+        }
+      ],
+      "last_change_at": "2026-12-10T05:48:08-06:00",
+      "price": "$675,000",
+      "status": "Under Contract",
+      "status_raw": "Under Contract - P",
+      "detail_checked_at": "2026-12-25T09:10:18-06:00"
+    },
+    "11427911": {
+      "listing_id": "11427911",
+      "first_change_at": "2026-12-10T05:48:08-06:00",
+      "address": "1142 Ascot St, Georgetown, TX 78626",
+      "url": "https://www.har.com/homedetail/1142-ascot-st-georgetown-tx-78626/7473477",
+      "image": "https://pics.harstatic.com/ABORTX/251212163/hr/1.jpeg",
+      "mls": "ABORTX-9755633",
+      "harid": "7473477",
+      "category": "Single Family",
+      "features": "3 bedrooms | 1,538 Sqft. ($205/Sqft.) | 2 full baths | 5,828 lot Sqft. | 1 story | 2014 year built",
+      "days_on_market": "",
+      "details": {},
+      "json_ld": {},
+      "changes": [
+        {
+          "at": "2026-12-10T05:48:08-06:00",
+          "type": "price_changed",
+          "old_price": "$320,000",
+          "new_price": "$315,000",
+          "old_status": "Active",
+          "new_status": "Active"
+        }
+      ],
+      "last_change_at": "2026-12-10T05:48:08-06:00",
+      "price": "$315,000",
+      "status": "Active",
+      "status_raw": "Active"
+    },
+    "11277774": {
+      "listing_id": "11277774",
+      "first_change_at": "2026-12-11T16:34:12-06:00",
+      "address": "770 Green Acres, Georgetown, TX 78626",
+      "url": "https://www.har.com/homedetail/770-green-acres-georgetown-tx-78626/7404137?lid=11277774",
+      "image": "https://pics.harstatic.com/ABORTX/245874720/hr/1.jpeg",
+      "mls": "ABORTX-2368290",
+      "harid": "7404137",
+      "category": "Single Family",
+      "features": "4 bedrooms | 2,507 Sqft. ($199/Sqft.) | 3 full & 1 half baths | 1.7 Acres | 1 story | 2013 year built",
+      "days_on_market": "91 Day(s) on HAR.com",
+      "details": {
+        "MLS#": "ABORTX-2368290",
+        "List Price": "$499,000 ($199/Sqft.)",
+        "Listing Status": "For Sale",
+        "Address": "770 Green Acres",
+        "City": "Georgetown",
+        "State": "TX",
+        "Zip Code": "78626",
+        "County": "Williamson County",
+        "Subdivision": "Green Acres Sub",
+        "Legal Description": "AW0421 - MANCHACA, A. SUR., TRACT 32E/PT, ACRES 1.68, AKA GREEN ACRES",
+        "Property Type": "Residential Single Family",
+        "Bedroom": "4 Bedroom(s)",
+        "Bath": "3 Full  & 1 Half Bath(s)",
+        "Stories": "1",
+        "Building Size": "2,507 Sqft /Public Records",
+        "Year Built": "2013 /Public Records",
+        "Lot Size": "1.68 Lot Acres /Appraisal District",
+        "LP / Acre": "$297,024 / Acre",
+        "Number Of  Living Area": "1",
+        "Number Of Dining Area": "2",
+        "Fireplace": "1/Living Room",
+        "Floors": "Carpet, Tile",
+        "Cooling": "Central Air",
+        "Heating": "Central",
+        "Window": "Double Pane Windows",
+        "Appliances": "Dishwasher, Disposal, Range",
+        "Security System": "None",
+        "Interior": "Ceiling Fan(s), Counter-Granite, Kitchen Island, Open Floorplan, Pantry",
+        "Roof": "Composition,Shingle",
+        "Foundation": "Slab",
+        "Private Pool": "No",
+        "Exterior Type": "Brick",
+        "Lot Description": "Private Maintained Road",
+        "Parking": "Additional Parking, Guest",
+        "Parking Space": "Garage 0 / Parking 6",
+        "Controlled Access": "Visitable",
+        "Utility": "Electricity Connected,Sewer Connected,Water Connected",
+        "Front Door Face": "North",
+        "Views": "Neighborhood"
+      },
+      "json_ld": {
+        "description": "More house. More land. Fewer limits. The approximately 2,500-square-foot home offers four bedrooms and a spacious, thoughtfully designed floor plan. Dual primary suites.  A large open living area anchors the home and flows into an equally generous kitchen, creating plenty of room for everyday living, entertaining, and gathering. The four-bedroom layout provides flexibility for family, guests, a home office, or additional living space.  Outside, the 1.68 acres give you something a typical neighborhood simply can't: space and options. The property also includes a workshop (30x14), adding valuable room for equipment, storage, hobbies, projects, or other uses.  With no known restrictions, the property offers additional flexibility for a buyer whose needs may extend beyond the traditional residential lot. Enjoy the acreage as it is or explore how the property could accommodate your plans, subject to applicable governmental and utility requirements.  Located in a growing area, this property combines the comfort of a newer, substantial home with the land and flexibility acreage buyers are searching for.",
+        "datePosted": "",
+        "price": 499000,
+        "floorSize": 2507,
+        "geo": {
+          "@type": "GeoCoordinates",
+          "latitude": 30.74074881,
+          "longitude": -97.61871158
+        },
+        "properties": {
+          "MLS Number": "ABORTX-2368290",
+          "Listing Status": "For Sale",
+          "Subdivision": "Green Acres Sub",
+          "County": "Williamson County",
+          "Lot Size": "1.68 Acres",
+          "Property Type": "Residential Single Family",
+          "Number Of  Living Area": "1",
+          "Number Of Dining Area": "2",
+          "Fireplace": "1/Living Room",
+          "Floors": "Carpet, Tile",
+          "Cooling": "Central Air",
+          "Heating": "Central",
+          "Window": "Double Pane Windows",
+          "Appliances": "Dishwasher, Disposal, Range",
+          "Security System": "None",
+          "Interior": "Ceiling Fan(s), Counter-Granite, Kitchen Island, Open Floorplan, Pantry",
+          "Roof": "Composition,Shingle",
+          "Foundation": "Slab",
+          "Private Pool": "No",
+          "Exterior Type": "Brick",
+          "Lot Description": "Private Maintained Road",
+          "Parking": "Additional Parking, Guest",
+          "Parking Space": "Garage 0 / Parking 6",
+          "Access": "Visitable",
+          "Utility": "Electricity Connected,Sewer Connected,Water Connected",
+          "Front Door Face": "North",
+          "Views": "Neighborhood"
+        }
+      },
+      "changes": [
+        {
+          "at": "2026-12-11T16:34:12-06:00",
+          "type": "removed",
+          "old_price": "$499,000",
+          "new_price": "",
+          "old_status": "Active",
+          "new_status": "Active"
+        },
+        {
+          "at": "2026-12-15T11:18:16-06:00",
+          "type": "removed",
+          "old_price": "$499,000",
+          "new_price": "",
+          "old_status": "Active",
+          "new_status": "Active"
+        }
+      ],
+      "last_change_at": "2026-12-15T11:18:16-06:00",
+      "price": "$499,000",
+      "status": "Active",
+      "status_raw": "Active",
+      "detail_checked_at": "2026-12-25T09:09:57-06:00"
+    },
+    "11277445": {
+      "listing_id": "11277445",
+      "first_change_at": "2026-12-11T16:34:12-06:00",
+      "address": "1907 Paige St, Georgetown, TX 78626",
+      "url": "https://www.har.com/homedetail/1907-paige-st-georgetown-tx-78626/10216405",
+      "image": "https://pics.harstatic.com/ABORTX/247009420/hr/1.jpeg",
+      "mls": "ABORTX-8067482",
+      "harid": "10216405",
+      "category": "Single Family",
+      "features": "4 bedrooms | 1,804 Sqft. ($241/Sqft.) | 2 full baths | 18,731 lot Sqft. | 1 story | 1959 year built",
+      "days_on_market": "91 Day(s) on HAR.com",
+      "details": {
+        "MLS#": "ABORTX-8067482",
+        "List Price": "$435,000 ($241/Sqft.)",
+        "Listing Status": "For Sale",
+        "Address": "1907 Paige St",
+        "City": "Georgetown",
+        "State": "TX",
+        "Zip Code": "78626",
+        "County": "Williamson County",
+        "Subdivision": "Sparks Add",
+        "Legal Description": "Sparks Addition, Block 5 S Pt",
+        "Property Type": "Residential Single Family",
+        "Bedroom": "4 Bedroom(s)",
+        "Bath": "2 Full Bath(s)",
+        "Garages": "1 / Attached",
+        "Stories": "1",
+        "Building Size": "1,804 Sqft /Public Records",
+        "Year Built": "1959 /Estimated",
+        "Lot Size": "18,731 Sqft /Appraisal District",
+        "Number Of  Living Area": "2",
+        "Number Of Dining Area": "2",
+        "Fireplace": "1/Family Room,Wood Burning",
+        "Floors": "Carpet, Vinyl, Wood",
+        "Cooling": "Central Air",
+        "Heating": "Central",
+        "Window": "Window Treatments",
+        "Appliances": "Disposal, Free-Standing Range, Refrigerator, Water Heater-Gas",
+        "Security System": "None",
+        "Interior": "Entrance Foyer, Multiple Dining Areas, Multiple Living Areas, Primary Bedroom on Main",
+        "Roof": "Composition",
+        "Foundation": "Slab",
+        "Private Pool": "No",
+        "Exterior Type": "Clapboard",
+        "Lot Description": "Corner Lot, Trees-Large (Over 40 Ft)",
+        "Parking": "Attached, Door-Single, Garage Door Opener, Outside",
+        "Parking Space": "Garage 1 / Parking 2",
+        "Utility": "Electricity Available,Natural Gas Available,Phone Connected",
+        "Front Door Face": "West"
+      },
+      "json_ld": {
+        "description": "Discover the potential at 1907 Paige Avenue, a charming property situated on an oversized 0.43-acre lot in one of Georgetown’s historic areas. Surrounded by beautiful mature trees, this home offers a rare combination of space, character, and location, just a short walk or drive from the vibrant downtown Georgetown square, local restaurants, shopping, entertainment, and community events.\n\nAccording to the Williamson Central Appraisal District (WCAD), the home offers approximately 1,804 square feet of living space. The property features a solid foundation for renovation and personalization, making it an appealing opportunity for buyers seeking a home with room to improve, investors, or those looking to create a custom residence in an established neighborhood.\n\nThe home does need some TLC, and the bathroom is currently unfinished and non-functioning. Buyers are encouraged to consult with their lender before submitting an offer to determine whether the unfinished bathroom may affect financing requirements. Depending on the loan program and lender approval, an escrow holdback may be possible to complete the necessary work after closing.\n\nThis is a probate listing, and all offers are subject to review and approval by a judge. Buyers should allow additional time for the court approval process and conduct their own due diligence regarding the property’s condition, measurements, zoning, permitting, and potential renovation requirements.\n\nWith its generous lot, mature trees, historic Georgetown setting, and convenient proximity to downtown, 1907 Paige Avenue presents an exciting opportunity to bring new life to a well-located property. Schedule a showing and envision the possibilities.",
+        "datePosted": "",
+        "price": 435000,
+        "floorSize": 1804,
+        "geo": {
+          "@type": "GeoCoordinates",
+          "latitude": 30.62636112,
+          "longitude": -97.67562354
+        },
+        "properties": {
+          "MLS Number": "ABORTX-8067482",
+          "Listing Status": "For Sale",
+          "Subdivision": "Sparks Add",
+          "County": "Williamson County",
+          "Lot Size": "0.43 Acres",
+          "Property Type": "Residential Single Family",
+          "Number Of  Living Area": "2",
+          "Number Of Dining Area": "2",
+          "Fireplace": "1/Family Room,Wood Burning",
+          "Floors": "Carpet, Vinyl, Wood",
+          "Cooling": "Central Air",
+          "Heating": "Central",
+          "Window": "Window Treatments",
+          "Appliances": "Disposal, Free-Standing Range, Refrigerator, Water Heater-Gas",
+          "Security System": "None",
+          "Interior": "Entrance Foyer, Multiple Dining Areas, Multiple Living Areas, Primary Bedroom on Main",
+          "Roof": "Composition",
+          "Foundation": "Slab",
+          "Private Pool": "No",
+          "Exterior Type": "Clapboard",
+          "Lot Description": "Corner Lot, Trees-Large (Over 40 Ft)",
+          "Parking": "Attached, Door-Single, Garage Door Opener, Outside",
+          "Parking Space": "Garage 1 / Parking 2",
+          "Utility": "Electricity Available,Natural Gas Available,Phone Connected",
+          "Front Door Face": "West"
+        }
+      },
+      "changes": [
+        {
+          "at": "2026-12-11T16:34:12-06:00",
+          "type": "removed",
+          "old_price": "$435,000",
+          "new_price": "",
+          "old_status": "Active",
+          "new_status": "Active"
+        },
+        {
+          "at": "2026-12-16T02:13:38-06:00",
+          "type": "removed",
+          "old_price": "$435,000",
+          "new_price": "",
+          "old_status": "Active",
+          "new_status": "Active"
+        }
+      ],
+      "last_change_at": "2026-12-16T02:13:38-06:00",
+      "price": "$435,000",
+      "status": "Active",
+      "status_raw": "Active",
+      "detail_checked_at": "2026-12-25T09:09:51-06:00"
+    },
+    "11271137": {
+      "listing_id": "11271137",
+      "first_change_at": "2026-12-11T16:34:12-06:00",
+      "address": "111 N College St, Georgetown, TX 78626",
+      "url": "https://www.har.com/homedetail/111-n-college-st-georgetown-tx-78626/7459280",
+      "image": "https://pics.harstatic.com/ABORTX/247504739/hr/1.jpeg",
+      "mls": "ABORTX-3007451",
+      "harid": "7459280",
+      "category": "Lot / Land",
+      "features": "5.8 Acres",
+      "days_on_market": "93 Day(s) on HAR.com",
+      "details": {
+        "MLS#": "ABORTX-3007451",
+        "List Price": "$995,000",
+        "Listing Status": "For Sale",
+        "Address": "111 N College St",
+        "City": "Georgetown",
+        "State": "TX",
+        "Zip Code": "78626",
+        "County": "Williamson County",
+        "Subdivision": "McDaniel Park",
+        "Legal Description": "S6760 - MCDANIEL PARK, LOT 3, ACRES 10.67",
+        "Property Type": "Land - Single Lot",
+        "Lot Size": "5.75 Lot Acres /Appraisal District",
+        "LP / Acre": "$173,043 / Acre"
+      },
+      "json_ld": {
+        "description": "Prime infill 5.75-acre commercial land opportunity in central Georgetown with frontage on N. College St. , Holly St. and E 2nd St.  Zoned C-3 General Commercial: restaurant/drive-through, hotel, medical/dental, urgent care, retail, fitness, banking and assisted living permitted by right; 60-ft height limit. Water, sewer, electric and trash confirmed with Georgetown Utility Systems, with 8\" and 12\" water mains and 8\", 12\", 18\" and 21\" wastewater mains in the surrounding streets and easements. Across from VFW Park and close to Downtown Georgetown, San Gabriel Park and the river trail corridor. Not yet replatted; replat required prior to closing (est. 90+ days, approx. $10,000 per City Planning). Portions within Atlas 14 modeled 100- and 500-yr floodplain; buyer to verify buildable area. Vacant carve-out only; seller retains remainder of parent tract.",
+        "datePosted": "",
+        "price": 995000,
+        "floorSize": 0,
+        "geo": {
+          "@type": "GeoCoordinates",
+          "latitude": 30.6424721,
+          "longitude": -97.67057851
+        },
+        "properties": {
+          "MLS Number": "ABORTX-3007451",
+          "Listing Status": "For Sale",
+          "Subdivision": "McDaniel Park",
+          "County": "Williamson County",
+          "Lot Size": "5.75 Acres",
+          "Property Type": "Land - Single Lot"
+        }
+      },
+      "changes": [
+        {
+          "at": "2026-12-11T16:34:12-06:00",
+          "type": "removed",
+          "old_price": "$995,000",
+          "new_price": "",
+          "old_status": "Active",
+          "new_status": "Active"
+        }
+      ],
+      "last_change_at": "2026-12-11T16:34:12-06:00",
+      "price": "$995,000",
+      "status": "Active",
+      "status_raw": "Active",
+      "detail_checked_at": "2026-12-25T09:10:14-06:00"
+    },
+    "11430328": {
+      "listing_id": "11430328",
+      "first_change_at": "2026-12-11T16:34:12-06:00",
+      "address": "4908 Scenic Lake Dr, Georgetown, TX 78626",
+      "url": "https://www.har.com/homedetail/4908-scenic-lake-dr-georgetown-tx-78626/13092514",
+      "image": "https://pics.harstatic.com/ABORTX/252740152/hr/1.jpeg",
+      "mls": "ABORTX-9126380",
+      "harid": "13092514",
+      "category": "Single Family",
+      "features": "3 bedrooms | 2,138 Sqft. ($187/Sqft.) | 2 full baths | 7,841 lot Sqft. | 1 story | 2013 year built",
+      "days_on_market": "",
+      "details": {},
+      "json_ld": {},
+      "changes": [
+        {
+          "at": "2026-12-11T16:34:12-06:00",
+          "type": "price_changed",
+          "old_price": "$415,000",
+          "new_price": "$399,999",
+          "old_status": "Active",
+          "new_status": "Active"
+        }
+      ],
+      "last_change_at": "2026-12-11T16:34:12-06:00",
+      "price": "$399,999",
+      "status": "Active",
+      "status_raw": "Active"
+    },
+    "11278559": {
+      "listing_id": "11278559",
+      "first_change_at": "2026-12-13T01:09:45-06:00",
+      "address": "1029 Santiam St, Georgetown, TX 78626",
+      "url": "https://www.har.com/homedetail/1029-santiam-st-georgetown-tx-78626/16193479?lid=11278559",
+      "image": "https://pics.harstatic.com/ABORTX/247833210/hr/1.jpeg",
+      "mls": "ABORTX-6310419",
+      "harid": "16193479",
+      "category": "Single Family",
+      "features": "3 bedrooms | 1,644 Sqft. ($179/Sqft.) | 2 full & 1 half baths | 4,356 lot Sqft. | 2 stories | 2024 year built",
+      "days_on_market": "91 Day(s) on HAR.com",
+      "details": {
+        "MLS#": "ABORTX-6310419",
+        "List Price": "$295,000 ($179/Sqft.)",
+        "Listing Status": "For Sale",
+        "Address": "1029 Santiam St",
+        "City": "Georgetown",
+        "State": "TX",
+        "Zip Code": "78626",
+        "County": "Williamson County",
+        "Subdivision": "UNDEFINED",
+        "Legal Description": "C588 - VILLAS AT BERRY SPRINGS CONDO, UNIT 64, 0.549%",
+        "Property Type": "Residential Single Family",
+        "Bedroom": "3 Bedroom(s)",
+        "Bath": "2 Full  & 1 Half Bath(s)",
+        "Garages": "2 / Appraisal District",
+        "Stories": "2",
+        "Building Size": "1,644 Sqft /Public Records",
+        "Year Built": "2024 /Public Records",
+        "Lot Size": "4,356 Sqft /Appraisal District",
+        "Maintenance Fee": "$124 / Monthly | $124.00/Monthly",
+        "Number Of  Living Area": "1",
+        "Number Of Dining Area": "1",
+        "Floors": "Carpet, Vinyl",
+        "Cooling": "Central Air",
+        "Heating": "Central",
+        "Appliances": "Disposal, Dishwasher, ENERGY STAR Qualified Appliances",
+        "Interior": "Breakfast Bar, Walk-In Closet(s)",
+        "Roof": "Wood,Shingle,Shake",
+        "Foundation": "Slab",
+        "Private Pool": "No",
+        "Exterior Type": "Brick",
+        "Parking": "Garage",
+        "Parking Space": "Garage 2 / Parking 2",
+        "Front Door Face": "South",
+        "Exterior": "See Remarks, Private Yard",
+        "Community Features": "Park,Playground"
+      },
+      "json_ld": {
+        "description": "Step into this beautifully designed two-story home that perfectly blends comfort and modern style. The open-concept layout creates a bright and inviting main living space, ideal for both everyday living and entertaining. The kitchen stands out with sleek cabinetry, granite countertops, a stylish tile backsplash, and quality fixtures, offering both function and elegance. Upstairs, the spacious primary suite provides a relaxing retreat with a walk-in closet and a well-appointed ensuite featuring dual vanities, contemporary finishes, and a beautifully tiled shower. Throughout the home, you'll find a mix of durable vinyl plank flooring in main areas and soft carpeting in the bedrooms, along with thoughtful upgrades like ceiling fans and a smart thermostat for added convenience. Step outside to enjoy the covered back patio-perfect for unwinding or hosting guests.",
+        "datePosted": "",
+        "price": 295000,
+        "floorSize": 1644,
+        "geo": {
+          "@type": "GeoCoordinates",
+          "latitude": 30.663799,
+          "longitude": -97.644037
+        },
+        "properties": {
+          "MLS Number": "ABORTX-6310419",
+          "Listing Status": "For Sale",
+          "Subdivision": "UNDEFINED",
+          "County": "Williamson County",
+          "Lot Size": "0.1 Acres",
+          "Property Type": "Residential Single Family",
+          "Maintenance Fee": "$124.00 / Monthly",
+          "Number Of  Living Area": "1",
+          "Number Of Dining Area": "1",
+          "Floors": "Carpet, Vinyl",
+          "Cooling": "Central Air",
+          "Heating": "Central",
+          "Appliances": "Disposal, Dishwasher, ENERGY STAR Qualified Appliances",
+          "Interior": "Breakfast Bar, Walk-In Closet(s)",
+          "Roof": "Wood,Shingle,Shake",
+          "Foundation": "Slab",
+          "Private Pool": "No",
+          "Exterior Type": "Brick",
+          "Parking": "Garage",
+          "Parking Space": "Garage 2 / Parking 2",
+          "Front Door Face": "South",
+          "Exterior": "See Remarks, Private Yard",
+          "Soundscore": {
+            "@type": "QuantitativeValue",
+            "value": "76",
+            "unitText": "Soundscore",
+            "description": "Overall sound score for 1029 Santiam St, Georgetown, TX 78626"
+          },
+          "Airport Noise": {
+            "@type": "QuantitativeValue",
+            "value": 0,
+            "unitText": "Soundscore",
+            "description": "Active"
+          },
+          "Local Noise": {
+            "@type": "QuantitativeValue",
+            "value": 0,
+            "unitText": "Soundscore",
+            "description": "Calm"
+          },
+          "Traffic Noise": {
+            "@type": "QuantitativeValue",
+            "value": 22,
+            "unitText": "Soundscore",
+            "description": "Active"
+          }
+        }
+      },
+      "changes": [
+        {
+          "at": "2026-12-13T01:09:45-06:00",
+          "type": "removed",
+          "old_price": "$295,000",
+          "new_price": "",
+          "old_status": "Active",
+          "new_status": "Active"
+        },
+        {
+          "at": "2026-12-16T02:13:38-06:00",
+          "type": "removed",
+          "old_price": "$295,000",
+          "new_price": "",
+          "old_status": "Active",
+          "new_status": "Active"
+        },
+        {
+          "at": "2026-12-25T08:00:27-06:00",
+          "type": "removed",
+          "old_price": "$295,000",
+          "new_price": "",
+          "old_status": "Active",
+          "new_status": "Active"
+        }
+      ],
+      "last_change_at": "2026-12-25T08:00:27-06:00",
+      "price": "$295,000",
+      "status": "Active",
+      "status_raw": "Active",
+      "detail_checked_at": "2026-12-25T09:09:16-06:00"
+    },
+    "11396253": {
+      "listing_id": "11396253",
+      "first_change_at": "2026-12-13T01:09:45-06:00",
+      "address": "417 Galway Bay Ln, Georgetown, TX 78626",
+      "url": "https://www.har.com/homedetail/417-galway-bay-ln-georgetown-tx-78626/13848189",
+      "image": "https://pics.harstatic.com/ABORTX/251949938/hr/1.jpeg",
+      "mls": "ABORTX-6072054",
+      "harid": "13848189",
+      "category": "Single Family",
+      "features": "3 bedrooms | 1,512 Sqft. ($195/Sqft.) | 2 full baths | 5,911 lot Sqft. | 1 story | 2018 year built",
+      "days_on_market": "",
+      "details": {
+        "Listing Status": "Currently not for sale",
+        "Market Value": "$331,471",
+        "Address": "417 Galway Bay Ln",
+        "City": "GEORGETOWN",
+        "State": "TX",
+        "Zip Code": "78626",
+        "County": "Williamson County",
+        "Subdivision": "WES THAVEN",
+        "Legal Description": "S11487 - WESTHAVEN PH 2, BLOCK E, LOT 13, ACRES 0.1357,  TUPCT",
+        "Bedroom": "3 Bedroom(s)",
+        "Bath": "2 Full Bath(s)",
+        "Building Size": "1,505 Sqft /Appraisal District",
+        "Lot Size": "5,911 Sqft /Appraisal District",
+        "Year Built": "2018 / Appraisal District"
+      },
+      "json_ld": {
+        "description": "No description available.",
+        "datePosted": "",
+        "price": 0,
+        "floorSize": 0,
+        "geo": {
+          "@type": "GeoCoordinates",
+          "latitude": 29.999417,
+          "longitude": -95.640694
+        },
+        "properties": {
+          "Listing Status": "Off Market"
+        }
+      },
+      "changes": [
+        {
+          "at": "2026-12-13T01:09:45-06:00",
+          "type": "removed",
+          "old_price": "$295,000",
+          "new_price": "",
+          "old_status": "Active",
+          "new_status": "Active"
+        }
+      ],
+      "last_change_at": "2026-12-13T01:09:45-06:00",
+      "price": "$295,000",
+      "status": "Active",
+      "status_raw": "Active",
+      "detail_checked_at": "2026-12-25T09:10:12-06:00"
+    },
+    "11292867": {
+      "listing_id": "11292867",
+      "first_change_at": "2026-12-14T17:43:20-06:00",
+      "address": "429 Dubina Ave, Georgetown, TX 78626",
+      "url": "https://www.har.com/homedetail/429-dubina-ave-georgetown-tx-78626/15036495",
+      "image": "https://pics.harstatic.com/ABORTX/247345446/hr/1.jpeg",
+      "mls": "ABORTX-5058279",
+      "harid": "15036495",
+      "category": "Single Family",
+      "features": "3 bedrooms | 1,887 Sqft. ($158/Sqft.) | 2 full & 1 half baths | 7,270 lot Sqft. | 2 stories | 2019 year built",
+      "days_on_market": "",
+      "details": {
+        "Listing Status": "Currently not for sale",
+        "Market Value": "$370,807",
+        "Address": "429 Dubina Ave",
+        "City": "Georgetown",
+        "State": "TX",
+        "Zip Code": "78626",
+        "County": "Williamson County",
+        "Legal Description": "S11951 - KASPER SEC 7, BLOCK T, LOT 62",
+        "Bedroom": "3 Bedroom(s)",
+        "Bath": "2 Full & 1 Half Bath(s)",
+        "Stories": "2/Appraisal District",
+        "Building Size": "1,887 Sqft /Appraisal District",
+        "Lot Size": "7,270 Sqft /Appraisal District",
+        "Year Built": "2019 / Appraisal District"
+      },
+      "json_ld": {
+        "description": "No description available.",
+        "datePosted": "",
+        "price": 0,
+        "floorSize": 0,
+        "geo": {
+          "@type": "GeoCoordinates",
+          "latitude": 29.999417,
+          "longitude": -95.640694
+        },
+        "properties": {
+          "Listing Status": "Off Market"
+        }
+      },
+      "changes": [
+        {
+          "at": "2026-12-14T17:43:20-06:00",
+          "type": "removed",
+          "old_price": "$299,000",
+          "new_price": "",
+          "old_status": "Under Contract",
+          "new_status": "Under Contract"
+        }
+      ],
+      "last_change_at": "2026-12-14T17:43:20-06:00",
+      "price": "$299,000",
+      "status": "Under Contract",
+      "status_raw": "Under Contract - OP",
+      "detail_checked_at": "2026-12-25T09:09:59-06:00"
+    },
+    "11478066": {
+      "listing_id": "11478066",
+      "first_change_at": "2026-12-14T17:43:20-06:00",
+      "address": "604 Black Alder St, Georgetown, TX 78626",
+      "url": "https://www.har.com/homedetail/604-black-alder-st-georgetown-tx-78626/15968616",
+      "image": "https://pics.harstatic.com/ABORTX/254612647/hr/1.jpeg",
+      "mls": "ABORTX-3650338",
+      "harid": "15968616",
+      "category": "Single Family",
+      "features": "5 bedrooms | 2,716 Sqft. ($144/Sqft.) | 3 full baths | 10,184 lot Sqft. | 2 stories | 2022 year built",
+      "days_on_market": "",
+      "details": {
+        "Listing Status": "Currently not for sale",
+        "Market Value": "$417,538",
+        "Address": "604 Black Alder St",
+        "City": "Georgetown",
+        "State": "TX",
+        "Zip Code": "78626",
+        "County": "Williamson County",
+        "Subdivision": "CARLSON PLACE",
+        "Legal Description": "S12700 - CARLSON PLACE PH G, BLOCK X, LOT 50",
+        "Bedroom": "3 Bedroom(s)",
+        "Building Size": "2,414 Sqft /Appraisal District",
+        "Lot Size": "10,184 Sqft /Appraisal District",
+        "Year Built": "2022 / Appraisal District"
+      },
+      "json_ld": {
+        "description": "No description available.",
+        "datePosted": "",
+        "price": 0,
+        "floorSize": 0,
+        "geo": {
+          "@type": "GeoCoordinates",
+          "latitude": 29.999417,
+          "longitude": -95.640694
+        },
+        "properties": {
+          "Listing Status": "Off Market"
+        }
+      },
+      "changes": [
+        {
+          "at": "2026-12-14T17:43:20-06:00",
+          "type": "removed",
+          "old_price": "$390,000",
+          "new_price": "",
+          "old_status": "Active",
+          "new_status": "Active"
+        }
+      ],
+      "last_change_at": "2026-12-14T17:43:20-06:00",
+      "price": "$390,000",
+      "status": "Active",
+      "status_raw": "Active",
+      "detail_checked_at": "2026-12-25T09:10:03-06:00"
+    },
+    "11393738": {
+      "listing_id": "11393738",
+      "first_change_at": "2026-12-14T17:43:20-06:00",
+      "address": "1004 Daylily Loop, Georgetown, TX 78626",
+      "url": "https://www.har.com/homedetail/1004-daylily-loop-georgetown-tx-78626/13090273",
+      "image": "https://pics.harstatic.com/ABORTX/251966824/hr/1.jpeg",
+      "mls": "ABORTX-2640605",
+      "harid": "13090273",
+      "category": "Single Family",
+      "features": "4 bedrooms | 3,762 Sqft. ($173/Sqft.) | 3 full & 1 half baths | 10,019 lot Sqft. | 1 story | 2014 year built",
+      "days_on_market": "",
+      "details": {
+        "Listing Status": "Currently not for sale",
+        "Market Value": "$673,655",
+        "Address": "1004 Daylily Loop",
+        "City": "GEORGETOWN",
+        "State": "TX",
+        "Zip Code": "78626",
+        "County": "Williamson County",
+        "Legal Description": "S10492 - TERAVISTA SEC 322A PH 2, BLOCK 5, LOT 8",
+        "Bath": "3 Full & 1 Half Bath(s)",
+        "Stories": "2/Appraisal District",
+        "Building Size": "3,762 Sqft /Appraisal District",
+        "Lot Size": "11,980 Sqft /Appraisal District",
+        "Year Built": "2014 / Appraisal District"
+      },
+      "json_ld": {
+        "description": "No description available.",
+        "datePosted": "",
+        "price": 0,
+        "floorSize": 0,
+        "geo": {
+          "@type": "GeoCoordinates",
+          "latitude": 29.999417,
+          "longitude": -95.640694
+        },
+        "properties": {
+          "Listing Status": "Off Market"
+        }
+      },
+      "changes": [
+        {
+          "at": "2026-12-14T17:43:20-06:00",
+          "type": "removed",
+          "old_price": "$650,000",
+          "new_price": "",
+          "old_status": "Active",
+          "new_status": "Active"
+        }
+      ],
+      "last_change_at": "2026-12-14T17:43:20-06:00",
+      "price": "$650,000",
+      "status": "Active",
+      "status_raw": "Active",
+      "detail_checked_at": "2026-12-25T09:10:11-06:00"
+    },
+    "11433465": {
+      "listing_id": "11433465",
+      "first_change_at": "2026-12-14T17:43:20-06:00",
+      "address": "1608 Hutto Rd, Georgetown, TX 78626",
+      "url": "https://www.har.com/homedetail/1608-hutto-rd-georgetown-tx-78626/7416912?lid=11433465",
+      "image": "https://pics.harstatic.com/ABORTX/253014077/lr/1.jpeg",
+      "mls": "ABORTX-1155485",
+      "harid": "7416912",
+      "category": "Single Family",
+      "features": "3 bedrooms | 1,532 Sqft. ($244/Sqft.) | 3 full baths | 10,454 lot Sqft. | 2 stories | 1946 year built",
+      "days_on_market": "",
+      "details": {},
+      "json_ld": {},
+      "changes": [
+        {
+          "at": "2026-12-14T17:43:20-06:00",
+          "type": "status_changed",
+          "old_price": "$387,451",
+          "new_price": "$387,451",
+          "old_status": "Active",
+          "new_status": "Under Contract"
+        },
+        {
+          "at": "2026-12-17T06:00:32-06:00",
+          "type": "price_changed",
+          "old_price": "$387,451",
+          "new_price": "$385,342",
+          "old_status": "Active",
+          "new_status": "Active"
+        },
+        {
+          "at": "2026-12-17T06:00:32-06:00",
+          "type": "status_changed",
+          "old_price": "$385,342",
+          "new_price": "$385,342",
+          "old_status": "Under Contract",
+          "new_status": "Active"
+        },
+        {
+          "at": "2026-12-25T08:00:27-06:00",
+          "type": "price_changed",
+          "old_price": "$385,342",
+          "new_price": "$374,350",
+          "old_status": "Active",
+          "new_status": "Active"
+        }
+      ],
+      "last_change_at": "2026-12-25T08:00:27-06:00",
+      "price": "$374,350",
+      "status": "Active",
+      "status_raw": "Active"
+    },
+    "11356562": {
+      "listing_id": "11356562",
+      "first_change_at": "2026-12-14T17:43:20-06:00",
+      "address": "8323 E State Highway 29, Georgetown, TX 78626",
+      "url": "https://www.har.com/homedetail/8323-e-state-hwy-29-georgetown-tx-78626/7422752?lid=11356562",
+      "image": "https://pics.harstatic.com/ABORTX/250242497/hr/1.jpeg",
+      "mls": "ABORTX-8879422",
+      "harid": "7422752",
+      "category": "Single Family",
+      "features": "3 bedrooms | 2,170 Sqft. ($691/Sqft.) | 2 full baths | 24.3 Acres | 1 story | Private Pool | 1915 year built",
+      "days_on_market": "",
+      "details": {},
+      "json_ld": {},
+      "changes": [
+        {
+          "at": "2026-12-14T17:43:20-06:00",
+          "type": "status_changed",
+          "old_price": "$1,499,900",
+          "new_price": "$1,499,900",
+          "old_status": "Active",
+          "new_status": "Under Contract"
+        }
+      ],
+      "last_change_at": "2026-12-14T17:43:20-06:00",
+      "price": "$1,499,900",
+      "status": "Under Contract",
+      "status_raw": "Under Contract - OP"
+    },
+    "11365374": {
+      "listing_id": "11365374",
+      "first_change_at": "2026-12-14T17:43:20-06:00",
+      "address": "1300 Laura Olene Dr, Georgetown, TX 78626",
+      "url": "https://www.har.com/homedetail/1300-laura-olene-dr-georgetown-tx-78626-us/17727567",
+      "image": "https://pics.harstatic.com/ABORTX/250909749/hr/1.jpeg",
+      "mls": "ABORTX-2630500",
+      "harid": "17727567",
+      "category": "Single Family",
+      "features": "3 bedrooms | 1,477 Sqft. ($224/Sqft.) | 2 full baths | 11,979 lot Sqft. | 1 story | 2026 year built",
+      "days_on_market": "",
+      "details": {},
+      "json_ld": {},
+      "changes": [
+        {
+          "at": "2026-12-14T17:43:20-06:00",
+          "type": "status_changed",
+          "old_price": "$330,792",
+          "new_price": "$330,792",
+          "old_status": "Active",
+          "new_status": "Under Contract"
+        },
+        {
+          "at": "2026-12-23T06:48:24-06:00",
+          "type": "status_changed",
+          "old_price": "$330,792",
+          "new_price": "$330,792",
+          "old_status": "Under Contract",
+          "new_status": "Active"
+        }
+      ],
+      "last_change_at": "2026-12-23T06:48:24-06:00",
+      "price": "$330,792",
+      "status": "Active",
+      "status_raw": "Active"
+    },
+    "11358019": {
+      "listing_id": "11358019",
+      "first_change_at": "2026-12-15T11:18:16-06:00",
+      "address": "8323 E State Highway 29, Georgetown, TX 78626",
+      "url": "https://www.har.com/homedetail/8323-e-state-hwy-29-georgetown-tx-78626/12015385?lid=11358019",
+      "image": "https://pics.harstatic.com/hr/6a661e343b62827b4453fcc7c4b91457l-f1946841238r.jpg",
+      "mls": "SMABOR-628504",
+      "harid": "12015385",
+      "category": "Single Family",
+      "features": "3 bedrooms | 2,170 Sqft. ($691/Sqft.) | 2 full baths | 24.3 Acres | 1 story | Private Pool | 1915 year built",
+      "days_on_market": "",
+      "details": {},
+      "json_ld": {},
+      "changes": [
+        {
+          "at": "2026-12-15T11:18:16-06:00",
+          "type": "status_changed",
+          "old_price": "$1,499,900",
+          "new_price": "$1,499,900",
+          "old_status": "Active",
+          "new_status": "Under Contract"
+        }
+      ],
+      "last_change_at": "2026-12-15T11:18:16-06:00",
+      "price": "$1,499,900",
+      "status": "Under Contract",
+      "status_raw": "Under Contract - OP"
+    },
+    "11278176": {
+      "listing_id": "11278176",
+      "first_change_at": "2026-12-16T02:13:38-06:00",
+      "address": "1029 Santiam St, Georgetown, TX 78626",
+      "url": "https://www.har.com/homedetail/1029-santiam-st-georgetown-tx-78626/16193479?lid=11278176",
+      "image": "https://mediahar.harstatic.com/812138657/hr/812138805.jpeg",
+      "mls": "SA2018946",
+      "harid": "16193479",
+      "category": "Single Family",
+      "features": "3 bedrooms | 1,644 Sqft. ($179/Sqft.) | 2 full & 1 half baths | 2 stories | 2024 year built",
+      "days_on_market": "92 Day(s) on HAR.com",
+      "details": {
+        "MLS#": "SA2018946",
+        "List Price": "$295,000 ($179/Sqft.)",
+        "Listing Status": "For Sale",
+        "Address": "1029 Santiam St",
+        "City": "Georgetown",
+        "State": "TX",
+        "Zip Code": "78626",
+        "County": "Williamson County",
+        "Subdivision": "UNDEFINED",
+        "Legal Description": "C588 - VILLAS AT BERRY SPRINGS CONDO, UNIT 64, 0.549%",
+        "Property Type": "Single-Family",
+        "Bedroom": "3 Bedroom(s)",
+        "Bath": "2 Full  & 1 Half Bath(s)",
+        "Garages": "2 / Appraisal District",
+        "Stories": "2",
+        "Building Size": "1,644 Sqft /Appraisal District",
+        "Year Built": "2024 /Appraisal District",
+        "Maintenance Fee": "$124 / Monthly | Mandatory / $124 / Monthly",
+        "Roof": "Wood Shingle",
+        "Foundation": "Slab",
+        "Private Pool": "No",
+        "Exterior Type": "Brick",
+        "Water Sewer": "Public Sewer, Public Water",
+        "Front Door Face": "South",
+        "Floors": "Carpet, Vinyl",
+        "Bathroom Description": "Primary Bath: Tub/Shower Combo",
+        "Cooling": "Other Cooling",
+        "Heating": "Other Heating",
+        "Washer/Dryer Conn": "No",
+        "Compactor": "No",
+        "Dishwasher": "Yes",
+        "Disposal": "Yes",
+        "Microwave": "No",
+        "Energy Feature": "Digital Program Thermostat, Energy Star Appliances",
+        "Interior": "Breakfast Bar",
+        "Lot Size": "0 Sqft. /Appraisal District",
+        "Financing Considered": "Cash Sale, Conventional, FHA, Texas Veterans Land Board, VA",
+        "Other Fees": "Yes / 165 / 0.000",
+        "Taxes w/o Exemp": "$5,555/2025",
+        "HOA Mandatory": "Yes",
+        "List Type": "Exclusive Right to Sell/Lease"
+      },
+      "json_ld": {
+        "description": "Step into this beautifully designed two-story home that perfectly blends comfort and modern style. The open-concept layout creates a bright and inviting main living space, ideal for both everyday living and entertaining. The kitchen stands out with sleek cabinetry, granite countertops, a stylish tile backsplash, and quality fixtures, offering both function and elegance. Upstairs, the spacious primary suite provides a relaxing retreat with a walk-in closet and a well-appointed ensuite featuring dual vanities, contemporary finishes, and a beautifully tiled shower. Throughout the home, you'll find a mix of durable vinyl plank flooring in main areas and soft carpeting in the bedrooms, along with thoughtful upgrades like ceiling fans and a smart thermostat for added convenience. Step outside to enjoy the covered back patio-perfect for unwinding or hosting guests.",
+        "datePosted": "",
+        "price": 295000,
+        "floorSize": 1644,
+        "geo": {
+          "@type": "GeoCoordinates",
+          "latitude": 30.663727,
+          "longitude": -97.64402
+        },
+        "properties": {
+          "MLS Number": "SA2018946",
+          "Listing Status": "For Sale",
+          "Subdivision": "UNDEFINED",
+          "County": "Williamson County",
+          "Lot Size": "0.1 Acres",
+          "Property Type": "Single-Family",
+          "Maintenance Fee": "$124.00 / Monthly",
+          "Floors": "Carpet, Vinyl",
+          "Bathroom Description": "Primary Bath: Tub/Shower Combo",
+          "Cooling": "Other Cooling",
+          "Heating": "Other Heating",
+          "Washer/Dryer Conn": "No",
+          "Compactor": "No",
+          "Dishwasher": "Yes",
+          "Disposal": "Yes",
+          "Microwave": "No",
+          "Energy Feature": "Digital Program Thermostat, Energy Star Appliances",
+          "Interior": "Breakfast Bar",
+          "Roof": "Wood Shingle",
+          "Foundation": "Slab",
+          "Private Pool": "No",
+          "Exterior Type": "Brick",
+          "Water Sewer": "Public Sewer, Public Water",
+          "Front Door Face": "South",
+          "Soundscore": {
+            "@type": "QuantitativeValue",
+            "value": "76",
+            "unitText": "Soundscore",
+            "description": "Overall sound score for 1029 Santiam St, Georgetown, TX 78626"
+          },
+          "Airport Noise": {
+            "@type": "QuantitativeValue",
+            "value": 0,
+            "unitText": "Soundscore",
+            "description": "Active"
+          },
+          "Local Noise": {
+            "@type": "QuantitativeValue",
+            "value": 0,
+            "unitText": "Soundscore",
+            "description": "Calm"
+          },
+          "Traffic Noise": {
+            "@type": "QuantitativeValue",
+            "value": 22,
+            "unitText": "Soundscore",
+            "description": "Active"
+          }
+        }
+      },
+      "changes": [
+        {
+          "at": "2026-12-16T02:13:38-06:00",
+          "type": "removed",
+          "old_price": "$295,000",
+          "new_price": "",
+          "old_status": "Active",
+          "new_status": "Active"
+        }
+      ],
+      "last_change_at": "2026-12-16T02:13:38-06:00",
+      "price": "$295,000",
+      "status": "Active",
+      "status_raw": "Active",
+      "detail_checked_at": "2026-12-25T09:09:53-06:00"
+    },
+    "11338638": {
+      "listing_id": "11338638",
+      "first_change_at": "2026-12-17T06:00:32-06:00",
+      "address": "908 E University Ave, Georgetown, TX 78626",
+      "url": "https://www.har.com/homedetail/908-e-university-ave-georgetown-tx-78626/7421090",
+      "image": "https://pics.harstatic.com/ABORTX/248181751/hr/1.jpeg",
+      "mls": "ABORTX-6599124",
+      "harid": "7421090",
+      "category": "Single Family",
+      "features": "4 bedrooms | 4,652 Sqft. ($484/Sqft.) | 4 full & 1 half baths | 34,848 lot Sqft. | 2 stories | Private Pool | 1910 year built",
+      "days_on_market": "",
+      "details": {
+        "Listing Status": "Currently not for sale",
+        "Market Value": "$2,256,031",
+        "Address": "908 E University Ave",
+        "City": "GEORGETOWN",
+        "State": "TX",
+        "Zip Code": "78626",
+        "County": "Williamson County",
+        "Subdivision": "SNYDER ADD",
+        "Legal Description": "SNYDER ADDITION, BLOCK 5(E/PT), ACRES .80",
+        "Bath": "2 Full Bath(s)",
+        "Stories": "2/Appraisal District",
+        "Building Size": "4,422 Sqft /Appraisal District",
+        "Lot Size": "34,848 Sqft /Appraisal District",
+        "Year Built": "1930 / Appraisal District"
+      },
+      "json_ld": {
+        "description": "No description available.",
+        "datePosted": "",
+        "price": 0,
+        "floorSize": 0,
+        "geo": {
+          "@type": "GeoCoordinates",
+          "latitude": 29.999417,
+          "longitude": -95.640694
+        },
+        "properties": {
+          "Listing Status": "Off Market"
+        }
+      },
+      "changes": [
+        {
+          "at": "2026-12-17T06:00:32-06:00",
+          "type": "removed",
+          "old_price": "$2,250,000",
+          "new_price": "",
+          "old_status": "Under Contract",
+          "new_status": "Under Contract"
+        }
+      ],
+      "last_change_at": "2026-12-17T06:00:32-06:00",
+      "price": "$2,250,000",
+      "status": "Under Contract",
+      "status_raw": "Under Contract - OP",
+      "detail_checked_at": "2026-12-25T09:09:47-06:00"
+    },
+    "11453810": {
+      "listing_id": "11453810",
+      "first_change_at": "2026-12-17T06:00:32-06:00",
+      "address": "301 Gidran Trl, Georgetown, TX 78626",
+      "url": "https://www.har.com/homedetail/301-gidran-trl-georgetown-tx-78626/14636039",
+      "image": "https://pics.harstatic.com/ABORTX/249593177/hr/1.jpeg",
+      "mls": "ABORTX-8211029",
+      "harid": "14636039",
+      "category": "Single Family",
+      "features": "4 bedrooms | 1,855 Sqft. ($189/Sqft.) | 2 full baths | 7,980 lot Sqft. | 1 story | 2019 year built",
+      "days_on_market": "",
+      "details": {},
+      "json_ld": {},
+      "changes": [
+        {
+          "at": "2026-12-17T06:00:32-06:00",
+          "type": "price_changed",
+          "old_price": "$360,000",
+          "new_price": "$350,000",
+          "old_status": "Active",
+          "new_status": "Active"
+        }
+      ],
+      "last_change_at": "2026-12-17T06:00:32-06:00",
+      "price": "$350,000",
+      "status": "Active",
+      "status_raw": "Active"
+    },
+    "11461609": {
+      "listing_id": "11461609",
+      "first_change_at": "2026-12-17T06:00:32-06:00",
+      "address": "1411 Hart St, Georgetown, TX 78626",
+      "url": "https://www.har.com/homedetail/1411-hart-st-georgetown-tx-78626/8277706?lid=11461609",
+      "image": "https://pics.harstatic.com/ABORTX/253549134/lr/1.jpeg",
+      "mls": "ABORTX-5962138",
+      "harid": "8277706",
+      "category": "Single Family",
+      "features": "3 bedrooms | 1,644 Sqft. ($395/Sqft.) | 2 full & 1 half baths | 9,757 lot Sqft. | 1 story | Private Pool | 1965 year built",
+      "days_on_market": "",
+      "details": {},
+      "json_ld": {},
+      "changes": [
+        {
+          "at": "2026-12-17T06:00:32-06:00",
+          "type": "price_changed",
+          "old_price": "$679,876",
+          "new_price": "$675,432",
+          "old_status": "Active",
+          "new_status": "Active"
+        },
+        {
+          "at": "2026-12-25T08:00:27-06:00",
+          "type": "price_changed",
+          "old_price": "$675,432",
+          "new_price": "$649,565",
+          "old_status": "Active",
+          "new_status": "Active"
+        }
+      ],
+      "last_change_at": "2026-12-25T08:00:27-06:00",
+      "price": "$649,565",
+      "status": "Active",
+      "status_raw": "Active"
+    },
+    "11343331": {
+      "listing_id": "11343331",
+      "first_change_at": "2026-12-17T06:00:32-06:00",
+      "address": "517 Rearing Mare Pass, Georgetown, TX 78626",
+      "url": "https://www.har.com/homedetail/517-rearing-mare-pass-georgetown-tx-78626/14640426?lid=11343331",
+      "image": "https://pics.harstatic.com/ABORTX/250116115/hr/1.jpeg",
+      "mls": "ABORTX-2534784",
+      "harid": "14640426",
+      "category": "Single Family",
+      "features": "4 bedrooms | 2,464 Sqft. ($140/Sqft.) | 3 full baths | 5,863 lot Sqft. | 2 stories | 2020 year built",
+      "days_on_market": "",
+      "details": {},
+      "json_ld": {},
+      "changes": [
+        {
+          "at": "2026-12-17T06:00:32-06:00",
+          "type": "price_changed",
+          "old_price": "$348,000",
+          "new_price": "$344,000",
+          "old_status": "Active",
+          "new_status": "Active"
+        }
+      ],
+      "last_change_at": "2026-12-17T06:00:32-06:00",
+      "price": "$344,000",
+      "status": "Active",
+      "status_raw": "Active"
+    },
+    "11427763": {
+      "listing_id": "11427763",
+      "first_change_at": "2026-12-18T05:42:47-06:00",
+      "address": "215 Evergreen Cir, Georgetown, TX 78626",
+      "url": "https://www.har.com/homedetail/215-evergreen-cir-georgetown-tx-78626/11394871",
+      "image": "https://pics.harstatic.com/ABORTX/252814537/hr/1.jpeg",
+      "mls": "ABORTX-9722350",
+      "harid": "11394871",
+      "category": "Single Family",
+      "features": "4 bedrooms | 1,763 Sqft. ($122/Sqft.) | 2 full & 1 half baths | 6,098 lot Sqft. | 1 story | 1997 year built",
+      "days_on_market": "",
+      "details": {},
+      "json_ld": {},
+      "changes": [
+        {
+          "at": "2026-12-18T05:42:47-06:00",
+          "type": "price_changed",
+          "old_price": "$226,000",
+          "new_price": "$214,700",
+          "old_status": "Active",
+          "new_status": "Active"
+        }
+      ],
+      "last_change_at": "2026-12-18T05:42:47-06:00",
+      "price": "$214,700",
+      "status": "Active",
+      "status_raw": "Active"
+    },
+    "11339356": {
+      "listing_id": "11339356",
+      "first_change_at": "2026-12-19T05:09:58-06:00",
+      "address": "1208 Cliffbrake Way, Georgetown, TX 78626",
+      "url": "https://www.har.com/homedetail/1208-cliffbrake-way-georgetown-tx-78626/14634133",
+      "image": "https://pics.harstatic.com/ABORTX/249818709/hr/1.jpeg",
+      "mls": "ABORTX-7913809",
+      "harid": "14634133",
+      "category": "Single Family",
+      "features": "4 bedrooms | 2,121 Sqft. ($151/Sqft.) | 2 full & 1 half baths | 5,628 lot Sqft. | 2 stories | 2020 year built",
+      "days_on_market": "",
+      "details": {
+        "Listing Status": "Currently not for sale",
+        "Market Value": "$392,327",
+        "Address": "1208 Cliffbrake Way",
+        "City": "GEORGETOWN",
+        "State": "TX",
+        "Zip Code": "78626",
+        "County": "Williamson County",
+        "Subdivision": "CARLSON PLACE",
+        "Legal Description": "S11881 - CARLSON PLACE PH C, BLOCK G, LOT 44",
+        "Bedroom": "4 Bedroom(s)",
+        "Bath": "3 Full Bath(s)",
+        "Building Size": "2,121 Sqft /Appraisal District",
+        "Lot Size": "5,628 Sqft /Appraisal District",
+        "Year Built": "2020 / Appraisal District"
+      },
+      "json_ld": {
+        "description": "No description available.",
+        "datePosted": "",
+        "price": 0,
+        "floorSize": 0,
+        "geo": {
+          "@type": "GeoCoordinates",
+          "latitude": 29.999417,
+          "longitude": -95.640694
+        },
+        "properties": {
+          "Listing Status": "Off Market"
+        }
+      },
+      "changes": [
+        {
+          "at": "2026-12-19T05:09:58-06:00",
+          "type": "removed",
+          "old_price": "$320,000",
+          "new_price": "",
+          "old_status": "Under Contract",
+          "new_status": "Under Contract"
+        }
+      ],
+      "last_change_at": "2026-12-19T05:09:58-06:00",
+      "price": "$320,000",
+      "status": "Under Contract",
+      "status_raw": "Under Contract - OP",
+      "detail_checked_at": "2026-12-25T09:09:41-06:00"
+    },
+    "11283774": {
+      "listing_id": "11283774",
+      "first_change_at": "2026-12-19T05:09:58-06:00",
+      "address": "1254 S Church St, Georgetown, TX 78626",
+      "url": "https://www.har.com/homedetail/1254-s-church-st-georgetown-tx-78626/7416883",
+      "image": "https://pics.harstatic.com/ABORTX/247975297/hr/1.jpeg",
+      "mls": "ABORTX-5754903",
+      "harid": "7416883",
+      "category": "Single Family",
+      "features": "3 bedrooms | 2,650 Sqft. ($410/Sqft.) | 2 full & 1 half baths | 17,293 lot Sqft. | 1 story | 1960 year built",
+      "days_on_market": "90 Day(s) on HAR.com",
+      "details": {
+        "MLS#": "ABORTX-5754903",
+        "List Price": "$1,086,500 ($410/Sqft.)",
+        "Listing Status": "For Sale",
+        "Address": "1254 S Church St",
+        "City": "Georgetown",
+        "State": "TX",
+        "Zip Code": "78626",
+        "County": "Williamson County",
+        "Subdivision": "Morrow Add",
+        "Legal Description": "S4171 - MORROW ADDITION, BLOCK D(PT), ACRES 0.397",
+        "Property Type": "Residential Single Family",
+        "Bedroom": "3 Bedroom(s) | Main Floor; Walk-In Closet(s) | Main Floor; Walk-in Shower",
+        "Bath": "2 Full  & 1 Half Bath(s)",
+        "Garages": "2 / Appraisal District",
+        "Stories": "1",
+        "Building Size": "2,650 Sqft /Owner",
+        "Year Built": "1960 /Public Records",
+        "Lot Size": "17,293 Sqft /Appraisal District",
+        "Number Of  Living Area": "1",
+        "Number Of Dining Area": "1",
+        "Fireplace": "1/Living Room,Stone",
+        "Floors": "Tile, Wood",
+        "Cooling": "Central Air",
+        "Heating": "Central",
+        "Window": "Double Pane Windows",
+        "Appliances": "Built-In Freezer, Built-In Gas Oven, Built-In Oven(s), Cooktop, Dishwasher, Disposal, Freezer, Ice Maker, Gas Oven, Refrigerator",
+        "Security System": "Carbon Monoxide Detector(s),Fire Alarm,Secured Garage/Parking,Smoke Detector(s)",
+        "Interior": "2 Primary Baths, Ceiling Fan(s), Electric Dryer Hookup, Eat-in Kitchen, High Speed Internet, Kitchen Island, Open Floorplan, Primary Bedroom on Main, Sound System, Storage, Walk-In Closet(s), Washer Hookup, Wired for Sound",
+        "Roof": "Shingle",
+        "Foundation": "Pillar/Post/Pier",
+        "Private Pool": "No",
+        "Exterior Type": "Frame, Wood Siding, Stone Veneer",
+        "Lot Description": "Back Yard, City Lot, Trees-Heavy",
+        "Parking": "Covered, Driveway, Enclosed, Garage Faces Front",
+        "Parking Space": "Garage 2 / Parking 2",
+        "Utility": "Cable Connected,Electricity Available,Natural Gas Available,Sewer Connected",
+        "Front Door Face": "North",
+        "Views": "Neighborhood",
+        "Kitchen": "Main Floor; Kitchn - Breakfast Area, Center Island, Dining Area, Gourmet Kitchen",
+        "Primary Bedroom": "Main Floor; Full Bath, Walk-In Closet(s), Walk-in Shower, Wired for Sound",
+        "Dwelling Type": "1st Floor Entry"
+      },
+      "json_ld": {
+        "description": "Iconic Mid-Century Modern architecture meets the heart of Old Town Georgetown. Situated on one of the most coveted streets in the Old Town District, this strikingly remodeled 1960s gem perfectly preserves its original soul. The chef's kitchen features Thermador appliances, a Thermador built-in refrigerator, and an extra-large island made for cooking and entertaining. A striking large-scale stacked stone fireplace anchors the home, and windows and light abound throughout. The expansive .4-acre lot is an entertainer's dream, featuring a covered patio, breeze-block accents, and a deck with tranquil water fountains. BONUS SPACE: A detached 468 sq. ft. studio (not included in primary sq. ft.) equipped with electricity offers endless potential as a high-end home office, art studio, or poolside retreat. All this, just a 6-block walk from the \"Most Beautiful Town Square in Texas.\" Information deemed reliable but not guaranteed. Buyer and Buyer's agent to verify all information, including square footage, lot size, and schools. The property is in Georgetown's Old Town Overlay District, and exterior changes are subject to HARC review",
+        "datePosted": "",
+        "price": 1086500,
+        "floorSize": 2650,
+        "geo": {
+          "@type": "GeoCoordinates",
+          "latitude": 30.63096461,
+          "longitude": -97.67569611
+        },
+        "properties": {
+          "MLS Number": "ABORTX-5754903",
+          "Listing Status": "For Sale",
+          "Subdivision": "Morrow Add",
+          "County": "Williamson County",
+          "Lot Size": "0.397 Acres",
+          "Property Type": "Residential Single Family",
+          "Kitchen": "Main Floor; Kitchn - Breakfast Area, Center Island, Dining Area, Gourmet Kitchen",
+          "Primary Bedroom": "Main Floor; Full Bath, Walk-In Closet(s), Walk-in Shower, Wired for Sound",
+          "Bedroom": "Main Floor; Walk-in Shower",
+          "Number Of  Living Area": "1",
+          "Number Of Dining Area": "1",
+          "Fireplace": "1/Living Room,Stone",
+          "Floors": "Tile, Wood",
+          "Cooling": "Central Air",
+          "Heating": "Central",
+          "Window": "Double Pane Windows",
+          "Appliances": "Built-In Freezer, Built-In Gas Oven, Built-In Oven(s), Cooktop, Dishwasher, Disposal, Freezer, Ice Maker, Gas Oven, Refrigerator",
+          "Security System": "Carbon Monoxide Detector(s),Fire Alarm,Secured Garage/Parking,Smoke Detector(s)",
+          "Interior": "2 Primary Baths, Ceiling Fan(s), Electric Dryer Hookup, Eat-in Kitchen, High Speed Internet, Kitchen Island, Open Floorplan, Primary Bedroom on Main, Sound System, Storage, Walk-In Closet(s), Washer Hookup, Wired for Sound",
+          "Roof": "Shingle",
+          "Foundation": "Pillar/Post/Pier",
+          "Private Pool": "No",
+          "Exterior Type": "Frame, Wood Siding, Stone Veneer",
+          "Lot Description": "Back Yard, City Lot, Trees-Heavy",
+          "Parking": "Covered, Driveway, Enclosed, Garage Faces Front",
+          "Parking Space": "Garage 2 / Parking 2",
+          "Utility": "Cable Connected,Electricity Available,Natural Gas Available,Sewer Connected",
+          "Front Door Face": "North",
+          "Views": "Neighborhood"
+        }
+      },
+      "changes": [
+        {
+          "at": "2026-12-19T05:09:58-06:00",
+          "type": "removed",
+          "old_price": "$1,086,500",
+          "new_price": "",
+          "old_status": "Active",
+          "new_status": "Active"
+        },
+        {
+          "at": "2026-12-21T07:42:20-06:00",
+          "type": "removed",
+          "old_price": "$1,086,500",
+          "new_price": "",
+          "old_status": "Active",
+          "new_status": "Active"
+        }
+      ],
+      "last_change_at": "2026-12-21T07:42:20-06:00",
+      "price": "$1,086,500",
+      "status": "Active",
+      "status_raw": "Active",
+      "detail_checked_at": "2026-12-25T09:09:30-06:00"
+    },
+    "11478404": {
+      "listing_id": "11478404",
+      "first_change_at": "2026-12-19T05:09:58-06:00",
+      "address": "200 Cottontail Ln, Georgetown, TX 78626",
+      "url": "https://www.har.com/homedetail/200-cottontail-ln-georgetown-tx-78626/7419780",
+      "image": "https://pics.harstatic.com/ABORTX/254621612/hr/1.jpeg",
+      "mls": "ABORTX-4200966",
+      "harid": "7419780",
+      "category": "Single Family",
+      "features": "3 bedrooms | 1,188 Sqft. ($236/Sqft.) | 1 full baths | 43,560 lot Sqft. | 1 story | 1982 year built",
+      "days_on_market": "",
+      "details": {},
+      "json_ld": {},
+      "changes": [
+        {
+          "at": "2026-12-19T05:09:58-06:00",
+          "type": "status_changed",
+          "old_price": "$280,000",
+          "new_price": "$280,000",
+          "old_status": "Active",
+          "new_status": "Under Contract"
+        }
+      ],
+      "last_change_at": "2026-12-19T05:09:58-06:00",
+      "price": "$280,000",
+      "status": "Under Contract",
+      "status_raw": "Under Contract - P"
+    },
+    "11423814": {
+      "listing_id": "11423814",
+      "first_change_at": "2026-12-20T05:19:10-06:00",
+      "address": "304 E 6th St, Georgetown, TX 78626",
+      "url": "https://www.har.com/homedetail/304-e-6th-st-georgetown-tx-78626/10477299",
+      "image": "https://pics.harstatic.com/ABORTX/251670326/hr/1.jpeg",
+      "mls": "ABORTX-8565337",
+      "harid": "10477299",
+      "category": "Single Family",
+      "features": "2 bedrooms | 1,628 Sqft. ($322/Sqft.) | 2 full baths | 14,375 lot Sqft. | 1 story | 1896 year built",
+      "days_on_market": "",
+      "details": {
+        "Listing Status": "Currently not for sale",
+        "Market Value": "$771,489",
+        "Address": "304 E 6th St",
+        "City": "GEORGETOWN",
+        "State": "TX",
+        "Zip Code": "78626",
+        "County": "Williamson County",
+        "Subdivision": "GLASSCOCK ADD",
+        "Legal Description": "S3677 - GLASSCOCK ADDITION, BLOCK 16, LOT 7-8, ACRES 0.33",
+        "Bath": "1 Full Bath(s)",
+        "Stories": "1/Appraisal District",
+        "Building Size": "1,628 Sqft /Appraisal District",
+        "Lot Size": "14,375 Sqft /Appraisal District",
+        "Year Built": "1896 / Appraisal District"
+      },
+      "json_ld": {
+        "description": "No description available.",
+        "datePosted": "",
+        "price": 0,
+        "floorSize": 0,
+        "geo": {
+          "@type": "GeoCoordinates",
+          "latitude": 29.999417,
+          "longitude": -95.640694
+        },
+        "properties": {
+          "Listing Status": "Off Market"
+        }
+      },
+      "changes": [
+        {
+          "at": "2026-12-20T05:19:10-06:00",
+          "type": "removed",
+          "old_price": "$525,000",
+          "new_price": "",
+          "old_status": "Under Contract",
+          "new_status": "Under Contract"
+        }
+      ],
+      "last_change_at": "2026-12-20T05:19:10-06:00",
+      "price": "$525,000",
+      "status": "Under Contract",
+      "status_raw": "Under Contract - OP",
+      "detail_checked_at": "2026-12-25T09:09:32-06:00"
+    },
+    "11336369": {
+      "listing_id": "11336369",
+      "first_change_at": "2026-12-20T05:19:10-06:00",
+      "address": "1010 Meandering Creek Cove, Georgetown, TX 78626",
+      "url": "https://www.har.com/homedetail/1010-meandering-creek-cv-georgetown-tx-78626/7487204",
+      "image": "https://pics.harstatic.com/hr/d5b43a3c697bbab9cdbe95dc6fd4ba85l-f358276558r.jpg",
+      "mls": "SMABOR-627669",
+      "harid": "7487204",
+      "category": "Single Family",
+      "features": "3 bedrooms | 1,464 Sqft. ($171/Sqft.) | 2 full baths | 0.3 Acres | 1 story | 2006 year built",
+      "days_on_market": "",
+      "details": {
+        "Listing Status": "Currently not for sale",
+        "Market Value": "$305,654",
+        "Address": "1010 Meandering Creek Cv",
+        "City": "GEORGETOWN",
+        "State": "TX",
+        "Zip Code": "78626",
+        "County": "Williamson County",
+        "Subdivision": "MEADOWS GEORGETOWN",
+        "Legal Description": "S8883 - MEADOWS OF GEORGETOWN PH 3, BLOCK E, LOT 47",
+        "Bath": "2 Full Bath(s)",
+        "Stories": "1/Appraisal District",
+        "Building Size": "1,464 Sqft /Appraisal District",
+        "Lot Size": "13,507 Sqft /Appraisal District",
+        "Year Built": "2006 / Appraisal District"
+      },
+      "json_ld": {
+        "description": "No description available.",
+        "datePosted": "",
+        "price": 0,
+        "floorSize": 0,
+        "geo": {
+          "@type": "GeoCoordinates",
+          "latitude": 29.999417,
+          "longitude": -95.640694
+        },
+        "properties": {
+          "Listing Status": "Off Market"
+        }
+      },
+      "changes": [
+        {
+          "at": "2026-12-20T05:19:10-06:00",
+          "type": "removed",
+          "old_price": "$249,900",
+          "new_price": "",
+          "old_status": "Under Contract",
+          "new_status": "Under Contract"
+        }
+      ],
+      "last_change_at": "2026-12-20T05:19:10-06:00",
+      "price": "$249,900",
+      "status": "Under Contract",
+      "status_raw": "Under Contract - OP",
+      "detail_checked_at": "2026-12-25T09:09:36-06:00"
+    },
+    "11466217": {
+      "listing_id": "11466217",
+      "first_change_at": "2026-12-22T07:05:08-06:00",
+      "address": "104 E Morrow Street, Georgetown, TX 78626",
+      "url": "https://www.har.com/homedetail/104-e-morrow-st-georgetown-tx-78626/7416918?lid=11466217",
+      "image": "https://pics.harstatic.com/hr/252106e36986aef972cc715be0b9ea5bl-f2598933303r.jpg",
+      "mls": "SMABOR-631290",
+      "harid": "7416918",
+      "category": "Single Family",
+      "features": "2 bedrooms | 1,124 Sqft. ($378/Sqft.) | 1 full baths | 0.4 Acres | 1920 year built",
+      "days_on_market": "",
+      "details": {
+        "Listing Status": "Currently not for sale",
+        "Market Value": "$449,431",
+        "Address": "104 E Morrow St",
+        "City": "GEORGETOWN",
+        "State": "TX",
+        "Zip Code": "78626",
+        "County": "Williamson County",
+        "Subdivision": "NORTH GEORGETOWN ADD",
+        "Legal Description": "NORTH GEORGETOWN ADDITION, BLOCK 15, LOT 2, 7, 3(E/PT), 6(E/PT), ACRES .44",
+        "Bath": "1 Full Bath(s)",
+        "Stories": "1/Appraisal District",
+        "Building Size": "1,124 Sqft /Appraisal District",
+        "Lot Size": "19,166 Sqft /Appraisal District",
+        "Year Built": "1920 / Appraisal District"
+      },
+      "json_ld": {
+        "description": "No description available.",
+        "datePosted": "",
+        "price": 0,
+        "floorSize": 0,
+        "geo": {
+          "@type": "GeoCoordinates",
+          "latitude": 29.999417,
+          "longitude": -95.640694
+        },
+        "properties": {
+          "Listing Status": "Off Market"
+        }
+      },
+      "changes": [
+        {
+          "at": "2026-12-22T07:05:08-06:00",
+          "type": "removed",
+          "old_price": "$425,000",
+          "new_price": "",
+          "old_status": "Active",
+          "new_status": "Active"
+        }
+      ],
+      "last_change_at": "2026-12-22T07:05:08-06:00",
+      "price": "$425,000",
+      "status": "Active",
+      "status_raw": "Active",
+      "detail_checked_at": "2026-12-25T09:09:20-06:00"
+    },
+    "11293002": {
+      "listing_id": "11293002",
+      "first_change_at": "2026-12-22T07:05:08-06:00",
+      "address": "802 N Myrtle St, Georgetown, TX 78626",
+      "url": "https://www.har.com/homedetail/802-n-myrtle-st-georgetown-tx-78626/7416962",
+      "image": "https://pics.harstatic.com/ABORTX/248288617/hr/1.jpeg",
+      "mls": "ABORTX-5983859",
+      "harid": "7416962",
+      "category": "Single Family",
+      "features": "3 bedrooms | 1,685 Sqft. ($208/Sqft.) | 2 full baths | 10,890 lot Sqft. | 2 stories | 1920 year built",
+      "days_on_market": "",
+      "details": {
+        "Listing Status": "Currently not for sale",
+        "Market Value": "$418,563",
+        "Address": "802 N Myrtle St",
+        "City": "GEORGETOWN",
+        "State": "TX",
+        "Zip Code": "78626",
+        "County": "Williamson County",
+        "Subdivision": "NORTH GEORGETOWN ADD",
+        "Legal Description": "S4209 - NORTH GEORGETOWN ADDITION, BLOCK 11, ACRES 0.25, LOTS 7-8 (S/PT) & LOT 3 (SE/ PT) & LOT 6 (E/PT)",
+        "Bath": "1 Full Bath(s)",
+        "Stories": "2/Appraisal District",
+        "Building Size": "1,685 Sqft /Appraisal District",
+        "Lot Size": "10,890 Sqft /Appraisal District",
+        "Year Built": "1920 / Appraisal District"
+      },
+      "json_ld": {
+        "description": "No description available.",
+        "datePosted": "",
+        "price": 0,
+        "floorSize": 0,
+        "geo": {
+          "@type": "GeoCoordinates",
+          "latitude": 29.999417,
+          "longitude": -95.640694
+        },
+        "properties": {
+          "Listing Status": "Off Market"
+        }
+      },
+      "changes": [
+        {
+          "at": "2026-12-22T07:05:08-06:00",
+          "type": "removed",
+          "old_price": "$350,000",
+          "new_price": "",
+          "old_status": "Active",
+          "new_status": "Active"
+        }
+      ],
+      "last_change_at": "2026-12-22T07:05:08-06:00",
+      "price": "$350,000",
+      "status": "Active",
+      "status_raw": "Active",
+      "detail_checked_at": "2026-12-25T09:09:25-06:00"
+    },
+    "11492703": {
+      "listing_id": "11492703",
+      "first_change_at": "2026-12-22T07:05:08-06:00",
+      "address": "104 E. Morrow St, Georgetown, TX 78626",
+      "url": "https://www.har.com/homedetail/104-e-morrow-st-georgetown-tx-78626/7416918?lid=11492703",
+      "image": "https://pics.harstatic.com/ABORTX/255111404/hr/1.jpeg",
+      "mls": "ABORTX-9492408",
+      "harid": "7416918",
+      "category": "Lot / Land",
+      "features": "19,166 lot Sqft.",
+      "days_on_market": "",
+      "details": {
+        "Listing Status": "Currently not for sale",
+        "Market Value": "$449,431",
+        "Address": "104 E Morrow St",
+        "City": "GEORGETOWN",
+        "State": "TX",
+        "Zip Code": "78626",
+        "County": "Williamson County",
+        "Subdivision": "NORTH GEORGETOWN ADD",
+        "Legal Description": "NORTH GEORGETOWN ADDITION, BLOCK 15, LOT 2, 7, 3(E/PT), 6(E/PT), ACRES .44",
+        "Bath": "1 Full Bath(s)",
+        "Stories": "1/Appraisal District",
+        "Building Size": "1,124 Sqft /Appraisal District",
+        "Lot Size": "19,166 Sqft /Appraisal District",
+        "Year Built": "1920 / Appraisal District"
+      },
+      "json_ld": {
+        "description": "No description available.",
+        "datePosted": "",
+        "price": 0,
+        "floorSize": 0,
+        "geo": {
+          "@type": "GeoCoordinates",
+          "latitude": 29.999417,
+          "longitude": -95.640694
+        },
+        "properties": {
+          "Listing Status": "Off Market"
+        }
+      },
+      "changes": [
+        {
+          "at": "2026-12-22T07:05:08-06:00",
+          "type": "removed",
+          "old_price": "$425,000",
+          "new_price": "",
+          "old_status": "Active",
+          "new_status": "Active"
+        }
+      ],
+      "last_change_at": "2026-12-22T07:05:08-06:00",
+      "price": "$425,000",
+      "status": "Active",
+      "status_raw": "Active",
+      "detail_checked_at": "2026-12-25T09:09:26-06:00"
+    },
+    "11336849": {
+      "listing_id": "11336849",
+      "first_change_at": "2026-12-23T06:48:24-06:00",
+      "address": "409 Keenland Dr, Georgetown, TX 78626",
+      "url": "https://www.har.com/homedetail/409-keenland-dr-georgetown-tx-78626/7432392",
+      "image": "https://pics.harstatic.com/ABORTX/249729704/hr/1.jpeg",
+      "mls": "ABORTX-2297654",
+      "harid": "7432392",
+      "category": "Single Family",
+      "features": "4 bedrooms | 2,538 Sqft. ($148/Sqft.) | 2 full & 1 half baths | 2 stories | 1994 year built",
+      "days_on_market": "",
+      "details": {
+        "Listing Status": "Currently not for sale",
+        "Market Value": "$418,468",
+        "Address": "409 Keenland Dr",
+        "City": "GEORGETOWN",
+        "State": "TX",
+        "Zip Code": "78626",
+        "County": "Williamson County",
+        "Subdivision": "STONEHEDGE",
+        "Legal Description": "STONEHEDGE SEC 2, BLOCK P, LOT 5",
+        "Bath": "2 Full & 1 Half Bath(s)",
+        "Stories": "2/Appraisal District",
+        "Building Size": "2,538 Sqft /Appraisal District",
+        "Lot Size": "9,413 Sqft /Appraisal District",
+        "Year Built": "1994 / Appraisal District"
+      },
+      "json_ld": {
+        "description": "No description available.",
+        "datePosted": "",
+        "price": 0,
+        "floorSize": 0,
+        "geo": {
+          "@type": "GeoCoordinates",
+          "latitude": 29.999417,
+          "longitude": -95.640694
+        },
+        "properties": {
+          "Listing Status": "Off Market"
+        }
+      },
+      "changes": [
+        {
+          "at": "2026-12-23T06:48:24-06:00",
+          "type": "removed",
+          "old_price": "$374,900",
+          "new_price": "",
+          "old_status": "Under Contract",
+          "new_status": "Under Contract"
+        }
+      ],
+      "last_change_at": "2026-12-23T06:48:24-06:00",
+      "price": "$374,900",
+      "status": "Under Contract",
+      "status_raw": "Under Contract - P",
+      "detail_checked_at": "2026-12-25T09:09:17-06:00"
+    },
+    "11398337": {
+      "listing_id": "11398337",
+      "first_change_at": "2026-12-23T06:48:24-06:00",
+      "address": "1704 S Walnut St, Georgetown, TX 78626",
+      "url": "https://www.har.com/homedetail/1704-s-walnut-st-georgetown-tx-78626/11288643",
+      "image": "https://pics.harstatic.com/ABORTX/252075686/hr/1.jpeg",
+      "mls": "ABORTX-1289666",
+      "harid": "11288643",
+      "category": "Single Family",
+      "features": "3 bedrooms | 1,169 Sqft. ($192/Sqft.) | 1 full & 1 half baths | 6,534 lot Sqft. | 1 story | 1984 year built",
+      "days_on_market": "",
+      "details": {
+        "Listing Status": "Currently not for sale",
+        "Market Value": "$313,836",
+        "Address": "1704 S Walnut St",
+        "City": "GEORGETOWN",
+        "State": "TX",
+        "Zip Code": "78626",
+        "County": "Williamson County",
+        "Subdivision": "EIDMAN ADD",
+        "Legal Description": "S4676 - SOUTHSIDE ADDITION, BLOCK 25PT, ACRES 0.15, & EIDMAN ADDN, BLOCK 5, LOT 4PT",
+        "Bedroom": "2 Bedroom(s) | 12 x 12 ,   Down | 12 x 10 ,   Down",
+        "Bath": "1 Full & 1 Half Bath(s)",
+        "Stories": "1/Appraisal District",
+        "Building Size": "1,169 Sqft /Appraisal District",
+        "Lot Size": "6,534 Sqft /Appraisal District",
+        "Year Built": "1984 / Appraisal District",
+        "Kitchen": "15 x 10",
+        "Dining": "13 x 10 ,  Formal",
+        "Living": "17 x 13",
+        "Connections": "Electric Dryer Connections,Washer Connections",
+        "Cooling": "Central Electric",
+        "NumDining": "1 Living Area,Formal Dining",
+        "Bedroom Description": "All Bedrooms Down",
+        "Floors": "Carpet,Tile",
+        "Room Description": "1 Living Area,Formal Dining",
+        "Countertop": "formica",
+        "Heating": "Central Gas",
+        "Bathroom Description": "Half Bath",
+        "Exterior Type": "Brick Veneer,Other",
+        "Roof": "Composition",
+        "Exterior": "Back Yard Fenced",
+        "Water Sewer": "Public Sewer,Public Water",
+        "Foundation": "Slab",
+        "Lot Description": "Subdivision Lot",
+        "Private Pool": "No",
+        "Garage Carport": "Converted Garage"
+      },
+      "json_ld": {
+        "description": "No description available.",
+        "datePosted": "",
+        "price": 0,
+        "floorSize": 0,
+        "geo": {
+          "@type": "GeoCoordinates",
+          "latitude": 30.628799,
+          "longitude": -97.671084
+        },
+        "properties": {
+          "Listing Status": "Off Market",
+          "Bedroom": "12x10,  Down",
+          "Kitchen": "15x10",
+          "Dining": "13x10, Formal",
+          "Living": "17x13",
+          "Connection": "Electric Dryer Connections,Washer Connections",
+          "Cooling": "Central Electric",
+          "NumDining": "1 Living Area,Formal Dining",
+          "Bedroom Desc": "All Bedrooms Down",
+          "Floors": "Carpet,Tile",
+          "Room Description": "1 Living Area,Formal Dining",
+          "Countertop": "formica",
+          "Heating": "Central Gas",
+          "Master Bath": "Half Bath",
+          "Exterior Type": "Brick Veneer,Other",
+          "Roof": "Composition",
+          "Exterior": "Back Yard Fenced",
+          "Water Sewer": "Public Sewer,Public Water",
+          "Foundation": "Slab",
+          "Lot Desc": "Subdivision Lot",
+          "Private Pool": "No",
+          "Garage Carport": "Converted Garage"
+        }
+      },
+      "changes": [
+        {
+          "at": "2026-12-23T06:48:24-06:00",
+          "type": "removed",
+          "old_price": "$225,000",
+          "new_price": "",
+          "old_status": "Active",
+          "new_status": "Active"
+        }
+      ],
+      "last_change_at": "2026-12-23T06:48:24-06:00",
+      "price": "$225,000",
+      "status": "Active",
+      "status_raw": "Active",
+      "detail_checked_at": "2026-12-25T09:09:19-06:00"
+    },
+    "11472124": {
+      "listing_id": "11472124",
+      "first_change_at": "2026-12-23T06:48:24-06:00",
+      "address": "77 Ronald Rd, Georgetown, TX 78626",
+      "url": "https://www.har.com/homedetail/77-ronald-rd-georgetown-tx-78626/7418202",
+      "image": "https://pics.harstatic.com/ABORTX/254272568/hr/1.jpeg",
+      "mls": "ABORTX-3031873",
+      "harid": "7418202",
+      "category": "Single Family",
+      "features": "3 bedrooms | 1,425 Sqft. ($333/Sqft.) | 2 full baths | 40,075 lot Sqft. | 1 story | 1979 year built",
+      "days_on_market": "",
+      "details": {},
+      "json_ld": {},
+      "changes": [
+        {
+          "at": "2026-12-23T06:48:24-06:00",
+          "type": "status_changed",
+          "old_price": "$474,900",
+          "new_price": "$474,900",
+          "old_status": "Active",
+          "new_status": "Under Contract"
+        }
+      ],
+      "last_change_at": "2026-12-23T06:48:24-06:00",
+      "price": "$474,900",
+      "status": "Under Contract",
+      "status_raw": "Under Contract - OP"
+    },
+    "11473584": {
+      "listing_id": "11473584",
+      "first_change_at": "2026-12-23T06:48:24-06:00",
+      "address": "614 Hector Loop, Georgetown, TX 78626",
+      "url": "https://www.har.com/homedetail/614-hector-loop-georgetown-tx-78626/17747351",
+      "image": "https://pics.harstatic.com/hr/0a5cea7dce760e52225a17c62f2dcf15l-f1932609421r.jpg",
+      "mls": "SMABOR-631496",
+      "harid": "17747351",
+      "category": "Single Family",
+      "features": "4 bedrooms | 2,032 Sqft. ($184/Sqft.) | 2 full baths | 0.1 Acres | 1 story | 2026 year built",
+      "days_on_market": "",
+      "details": {},
+      "json_ld": {},
+      "changes": [
+        {
+          "at": "2026-12-23T06:48:24-06:00",
+          "type": "price_changed",
+          "old_price": "$352,930",
+          "new_price": "$372,930",
+          "old_status": "Active",
+          "new_status": "Active"
+        }
+      ],
+      "last_change_at": "2026-12-23T06:48:24-06:00",
+      "price": "$372,930",
+      "status": "Active",
+      "status_raw": "Active"
+    },
+    "11408120": {
+      "listing_id": "11408120",
+      "first_change_at": "2026-12-23T06:48:24-06:00",
+      "address": "1200 Ferryman Dr, Georgetown, TX 78626",
+      "url": "https://www.har.com/homedetail/1200-ferryman-dr-georgetown-tx-78628/13848223?lid=11408120",
+      "image": "https://pics.harstatic.com/ABORTX/252394902/hr/1.jpeg",
+      "mls": "ABORTX-7408721",
+      "harid": "13848223",
+      "category": "Single Family",
+      "features": "3 bedrooms | 1,537 Sqft. ($182/Sqft.) | 2 full baths | 6,586 lot Sqft. | 1 story | 2018 year built",
+      "days_on_market": "",
+      "details": {},
+      "json_ld": {},
+      "changes": [
+        {
+          "at": "2026-12-23T06:48:24-06:00",
+          "type": "status_changed",
+          "old_price": "$279,000",
+          "new_price": "$279,000",
+          "old_status": "Active",
+          "new_status": "Under Contract"
+        }
+      ],
+      "last_change_at": "2026-12-23T06:48:24-06:00",
+      "price": "$279,000",
+      "status": "Under Contract",
+      "status_raw": "Under Contract - OP"
+    }
+  }
+}
