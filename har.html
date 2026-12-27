@@ -61,7 +61,6 @@
         .history-table { width:100%; border-collapse:collapse; font-size:12px; margin:10px 0; }
         .history-table th, .history-table td { padding:6px 8px; border-bottom:1px solid #edf0f3; text-align:left; }
         .muted { color:#7f8c8d; }
-        .link-btn { background:none; border:0; color:#007bff; cursor:pointer; padding:0; font:inherit; text-decoration:underline; }
         .small-note { font-size:12px; color:#7f8c8d; margin-top:10px; line-height:1.5; }
     </style>
 </head>
@@ -114,33 +113,32 @@
         <div class="har-card" style="margin-top:20px">
             <h2 style="font-size:18px">Kurulu otomasyonlar</h2>
             <table class="har-list">
-                <thead><tr><th>ZIP</th><th>Mod</th><th>E-posta</th><th>Durum</th><th>??lem</th></tr></thead>
+                <thead><tr><th>ZIP</th><th>Mod</th><th>E-posta</th><th>Durum</th><th>İşlem</th></tr></thead>
                 <tbody id="automationRows">
-                    <tr><td colspan="5">Listeyi g?rmek i?in eri?im kodu girin.</td></tr>
+                    <tr><td colspan="5">Listeyi görmek için erişim kodu girin.</td></tr>
                 </tbody>
             </table>
         </div>
-
         <div class="har-card" style="margin-top:20px">
-            <h2 style="font-size:18px">De?i?iklik Ar?ivi</h2>
-            <p class="archive-meta">Yaln?zca <strong>de?i?iklik ya?ayan</strong> ilanlar: listeden ??kan / kiralanan (fiyat?yla), fiyat? de?i?en, durumu de?i?en. <strong>Yeni eklenen ilanlar</strong> ve "bug?nk? t?m ilanlar" burada g?sterilmez. Ayn? ilan tek sat?rda tutulur; sat?ra t?klay?nca ge?mi? ve t?m detaylar a??l?r.</p>
+            <h2 style="font-size:18px">Değişiklik Arşivi</h2>
+            <p class="archive-meta">Yalnızca <strong>değişiklik yaşayan</strong> ilanlar: listeden çıkan / kiralanan (fiyatıyla), fiyatı değişen, durumu değişen. <strong>Yeni eklenen ilanlar</strong> ve “bugünkü tüm ilanlar” burada gösterilmez. Aynı ilan tek satırda tutulur; satıra tıklayınca geçmiş ve tüm detaylar açılır.</p>
 
             <div class="archive-controls">
                 <div class="field">
                     <label for="archiveMode">Mod</label>
                     <select id="archiveMode">
-                        <option value="all">T?m?</option>
-                        <option value="rent">Kiral?k</option>
-                        <option value="sale">Sat?l?k</option>
+                        <option value="all">Tümü</option>
+                        <option value="rent">Kiralık</option>
+                        <option value="sale">Satılık</option>
                     </select>
                 </div>
                 <div class="field">
                     <label for="archiveZip">ZIP</label>
-                    <select id="archiveZip"><option value="all">T?m?</option></select>
+                    <select id="archiveZip"><option value="all">Tümü</option></select>
                 </div>
                 <div class="field" style="flex:2; min-width:220px">
                     <label for="archiveSearch">Ara</label>
-                    <input id="archiveSearch" type="text" placeholder="Adres, fiyat, durum, ?zellik...">
+                    <input id="archiveSearch" type="text" placeholder="Adres, fiyat, durum, özellik...">
                 </div>
                 <div class="field" style="flex:0 0 auto; min-width:auto">
                     <label>&nbsp;</label>
@@ -149,20 +147,20 @@
             </div>
 
             <div id="archiveSummary" class="archive-summary"></div>
-            <div id="archiveStatus" class="small-note">Ar?iv y?kleniyor...</div>
+            <div id="archiveStatus" class="small-note">Arşiv yükleniyor...</div>
             <div class="table-wrap">
                 <table class="archive-table">
                     <thead>
                         <tr>
-                            <th>Son de?i?iklik</th>
-                            <th>T?r</th>
+                            <th>Son değişiklik</th>
+                            <th>Tür</th>
                             <th>Mod</th>
                             <th>ZIP</th>
                             <th>Adres</th>
                             <th>Fiyat</th>
-                            <th>?nceki Fiyat</th>
+                            <th>Önceki Fiyat</th>
                             <th>Durum</th>
-                            <th>?nceki Durum</th>
+                            <th>Önceki Durum</th>
                             <th>HAR'da Kalma</th>
                             <th>Building Size</th>
                             <th>Year Built</th>
@@ -175,11 +173,11 @@
                         </tr>
                     </thead>
                     <tbody id="archiveRows">
-                        <tr><td colspan="18" class="muted">Y?kleniyor...</td></tr>
+                        <tr><td colspan="18" class="muted">Yükleniyor...</td></tr>
                     </tbody>
                 </table>
             </div>
-            <div class="small-note">Veri kayna??: <code>har-archive/index.json</code> (GitHub Pages). Yeni de?i?iklikler otomasyon ?al??t?k?a eklenir.</div>
+            <div class="small-note">Veri kaynağı: <code>har-archive/index.json</code> (GitHub Pages). Yeni değişiklikler otomasyon çalıştıkça eklenir.</div>
         </div>
     </main>
 
@@ -362,7 +360,7 @@
 
         if (accessCode()) loadAutomations();
 
-        // --- De?i?iklik Ar?ivi (har-archive/) ---------------------------------
+        // --- Değişiklik Arşivi (har-archive/) ---------------------------------
         const ARCHIVE_BASE = "har-archive";
         const archiveRows = document.getElementById("archiveRows");
         const archiveStatus = document.getElementById("archiveStatus");
@@ -378,9 +376,9 @@
                 .replace(/"/g, "&quot;").replace(/'/g, "&#39;");
         }
         function changeLabel(type) {
-            return { removed: "Listeden ??kt? / kiraland?", price_changed: "Fiyat de?i?ti", status_changed: "Durum de?i?ti" }[type] || type || "?";
+            return { removed: "Listeden çıktı / kiralandı", price_changed: "Fiyat değişti", status_changed: "Durum değişti" }[type] || type || "—";
         }
-        function changeClass(type) { return ["removed","price_changed","status_changed"].includes(type) ? type : ""; }
+        function changeClass(type) { return ["removed", "price_changed", "status_changed"].includes(type) ? type : ""; }
         function pickStory(rec) {
             const d = rec.details || {};
             const s = d["Stories"] || d["Story"] || "";
@@ -427,10 +425,10 @@
 
             archiveSummary.textContent = "";
             [
-                ["Toplam kay?t", rows.length],
-                ["Kald?r?lan / kiralanan", rows.filter((r) => r.changes.some((c) => c.type === "removed")).length],
-                ["Fiyat? de?i?en", rows.filter((r) => r.changes.some((c) => c.type === "price_changed")).length],
-                ["Durumu de?i?en", rows.filter((r) => r.changes.some((c) => c.type === "status_changed")).length],
+                ["Toplam kayıt", rows.length],
+                ["Kaldırılan / kiralanan", rows.filter((r) => r.changes.some((c) => c.type === "removed")).length],
+                ["Fiyatı değişen", rows.filter((r) => r.changes.some((c) => c.type === "price_changed")).length],
+                ["Durumu değişen", rows.filter((r) => r.changes.some((c) => c.type === "status_changed")).length],
             ].forEach(([label, value]) => {
                 const pill = document.createElement("span");
                 pill.className = "pill";
@@ -442,7 +440,7 @@
             if (!rows.length) {
                 const tr = document.createElement("tr");
                 const td = document.createElement("td");
-                td.colSpan = 18; td.className = "muted"; td.textContent = "Kay?t bulunamad?.";
+                td.colSpan = 18; td.className = "muted"; td.textContent = "Kayıt bulunamadı.";
                 tr.appendChild(td); archiveRows.appendChild(tr); return;
             }
 
@@ -450,7 +448,7 @@
                 const tr = document.createElement("tr");
                 tr.className = "data-row";
                 const cells = [
-                    r.last_change_at, null, r.mode === "sale" ? "Sat?l?k" : "Kiral?k", r.zip,
+                    r.last_change_at, null, r.mode === "sale" ? "Satılık" : "Kiralık", r.zip,
                     r.address, r.price, r.last_type === "price_changed" ? r.old_price : "",
                     r.status, r.last_type === "status_changed" ? r.old_status : "",
                     r.days_on_market, r.building_size, r.year_built, r.garages, r.stories, r.bath, r.lot_size, r.property_type, null
@@ -465,10 +463,10 @@
                     } else if (i === 17) {
                         if (r.url) {
                             const a = document.createElement("a");
-                            a.href = r.url; a.target = "_blank"; a.rel = "noopener noreferrer"; a.textContent = "?lan";
+                            a.href = r.url; a.target = "_blank"; a.rel = "noopener noreferrer"; a.textContent = "İlan";
                             a.addEventListener("click", (e) => e.stopPropagation());
                             td.appendChild(a);
-                        } else { td.textContent = "?"; td.className = "muted"; }
+                        } else { td.textContent = "—"; td.className = "muted"; }
                     } else {
                         td.textContent = value || "";
                         if (!value && i !== 4) td.className = "muted";
@@ -492,7 +490,7 @@
                 grid.className = "detail-grid";
                 [["HAR'da kalma", r.days_on_market], ["Fiyat", r.price], ["Durum", r.status], ["Property Type", r.property_type],
                  ["Building Size", r.building_size], ["Year Built", r.year_built], ["Garages", r.garages], ["Stories", r.stories],
-                 ["Bath", r.bath], ["Lot Size", r.lot_size], ["Kart ?zellikleri", r.features], ["Link", r.url]
+                 ["Bath", r.bath], ["Lot Size", r.lot_size], ["Kart özellikleri", r.features], ["Link", r.url]
                 ].forEach(([k, v]) => {
                     if (!v) return;
                     const d = document.createElement("div");
@@ -502,11 +500,11 @@
                 box.appendChild(grid);
 
                 const h = document.createElement("div");
-                h.innerHTML = "<strong>De?i?iklik ge?mi?i</strong>";
+                h.innerHTML = "<strong>Değişiklik geçmişi</strong>";
                 box.appendChild(h);
                 const ht = document.createElement("table");
                 ht.className = "history-table";
-                ht.innerHTML = "<thead><tr><th>Zaman</th><th>De?i?iklik</th><th>Eski fiyat</th><th>Yeni fiyat</th><th>Eski durum</th><th>Yeni durum</th></tr></thead>";
+                ht.innerHTML = "<thead><tr><th>Zaman</th><th>Değişiklik</th><th>Eski fiyat</th><th>Yeni fiyat</th><th>Eski durum</th><th>Yeni durum</th></tr></thead>";
                 const htb = document.createElement("tbody");
                 r.changes.forEach((c) => {
                     const hr = document.createElement("tr");
@@ -522,11 +520,11 @@
                 const detailKeys = Object.keys(allDetails);
                 if (detailKeys.length) {
                     const dh = document.createElement("div");
-                    dh.innerHTML = "<strong>T?m ?zellikler</strong>";
+                    dh.innerHTML = "<strong>Tüm özellikler</strong>";
                     box.appendChild(dh);
                     const dt = document.createElement("table");
                     dt.className = "history-table";
-                    dt.innerHTML = "<thead><tr><th>?zellik</th><th>De?er</th></tr></thead>";
+                    dt.innerHTML = "<thead><tr><th>Özellik</th><th>Değer</th></tr></thead>";
                     const dtb = document.createElement("tbody");
                     detailKeys.forEach((k) => {
                         const dr = document.createElement("tr");
@@ -541,11 +539,11 @@
                 if (r.json_ld && r.json_ld.description) {
                     const desc = document.createElement("details");
                     const sum = document.createElement("summary");
-                    sum.textContent = "?lan a??klamas?";
+                    sum.textContent = "İlan açıklaması";
                     sum.style.cursor = "pointer";
-                    const p = document.createElement("p");
-                    p.className = "small-note"; p.style.marginTop = "8px"; p.textContent = r.json_ld.description;
-                    desc.appendChild(sum); desc.appendChild(p); box.appendChild(desc);
+                    const para = document.createElement("p");
+                    para.className = "small-note"; para.style.marginTop = "8px"; para.textContent = r.json_ld.description;
+                    desc.appendChild(sum); desc.appendChild(para); box.appendChild(desc);
                 }
 
                 detailTd.appendChild(box);
@@ -559,20 +557,20 @@
         }
 
         async function loadArchive() {
-            archiveStatus.textContent = "Ar?iv y?kleniyor...";
+            archiveStatus.textContent = "Arşiv yükleniyor...";
             try {
                 const indexResp = await fetch(ARCHIVE_BASE + "/index.json", { cache: "no-store" });
-                if (!indexResp.ok) throw new Error("Ar?iv indeksi bulunamad? (HTTP " + indexResp.status + ")");
+                if (!indexResp.ok) throw new Error("Arşiv indeksi bulunamadı (HTTP " + indexResp.status + ")");
                 const index = await indexResp.json();
                 const files = Array.isArray(index.files) ? index.files : [];
                 const zips = Array.from(new Set(files.map((f) => String(f.zip)))).sort();
                 const currentZip = archiveZip.value;
-                archiveZip.innerHTML = '<option value="all">T?m?</option>' + zips.map((z) => '<option value="' + escapeHtml(z) + '">' + escapeHtml(z) + '</option>').join("");
+                archiveZip.innerHTML = '<option value="all">Tümü</option>' + zips.map((z) => '<option value="' + escapeHtml(z) + '">' + escapeHtml(z) + '</option>').join("");
                 if (zips.includes(currentZip)) archiveZip.value = currentZip;
 
                 const results = await Promise.all(files.map(async (file) => {
                     const resp = await fetch(ARCHIVE_BASE + "/" + file.file, { cache: "no-store" });
-                    if (!resp.ok) throw new Error(file.file + " okunamad?");
+                    if (!resp.ok) throw new Error(file.file + " okunamadı");
                     const data = await resp.json();
                     const mode = String(data.mode || file.mode || "");
                     const zip = String(data.zip || file.zip || "");
@@ -580,10 +578,10 @@
                 }));
                 archiveRecords = results.flat();
                 renderArchive();
-                archiveStatus.textContent = "Son g?ncelleme: " + (index.updated_at || "?") + " ? " + archiveRecords.length + " kay?t.";
+                archiveStatus.textContent = "Son güncelleme: " + (index.updated_at || "—") + " · " + archiveRecords.length + " kayıt.";
             } catch (error) {
-                archiveStatus.textContent = "Ar?iv y?klenemedi: " + error.message;
-                archiveRows.innerHTML = '<tr><td colspan="18" class="muted">Ar?iv hen?z yay?nlanmam?? veya y?klenemedi.</td></tr>';
+                archiveStatus.textContent = "Arşiv yüklenemedi: " + error.message;
+                archiveRows.innerHTML = '<tr><td colspan="18" class="muted">Arşiv henüz yayınlanmamış veya yüklenemedi.</td></tr>';
             }
         }
 
