@@ -1,7 +1,7 @@
 {
   "mode": "rent",
   "zip": "78626",
-  "updated_at": "2026-12-28T18:15:51-06:00",
+  "updated_at": "2026-12-29T16:19:40-06:00",
   "source": "git state gecmisi",
   "listings": {
     "11338637": {
@@ -639,14 +639,35 @@
       "first_change_at": "2026-12-01T02:00:49-06:00",
       "address": "1137 Garland Rd, Georgetown, TX 78626",
       "url": "https://www.har.com/homedetail/1137-garland-rd-georgetown-tx-78626-us/15916065",
-      "image": "https://pics.harstatic.com/ABORTX/247251475/hr/1.jpeg",
+      "image": "https://pics.harstatic.com/ABORTX/247251475/lr/1.jpeg",
       "mls": "ABORTX-5943006",
       "harid": "15916065",
       "category": "Multi-Family",
       "features": "3 bedrooms | 1,450 Sqft. | 2 full & 1 half baths | 8,612 lot Sqft. | 2 stories | 2022 year built",
       "days_on_market": "",
-      "details": {},
-      "json_ld": {},
+      "details": {
+        "Listing Status": "Currently not for sale",
+        "Address": "1137 Garland Rd",
+        "City": "GEORGETOWN",
+        "State": "TX",
+        "Zip Code": "78626",
+        "County": "Williamson County",
+        "Lot Size": "0 Sqft. / Appraisal District"
+      },
+      "json_ld": {
+        "description": "No description available.",
+        "datePosted": "",
+        "price": 0,
+        "floorSize": 0,
+        "geo": {
+          "@type": "GeoCoordinates",
+          "latitude": 29.683329,
+          "longitude": -95.118158
+        },
+        "properties": {
+          "Listing Status": "Off Market"
+        }
+      },
       "changes": [
         {
           "at": "2026-12-01T02:00:49-06:00",
@@ -663,12 +684,21 @@
           "new_price": "$1,600",
           "old_status": "Active",
           "new_status": "Under Contract"
+        },
+        {
+          "at": "2026-12-29T16:19:40-06:00",
+          "type": "removed",
+          "old_price": "$1,600",
+          "new_price": "$1,600",
+          "old_status": "Under Contract",
+          "new_status": "Under Contract"
         }
       ],
-      "last_change_at": "2026-12-11T16:33:37-06:00",
+      "last_change_at": "2026-12-29T16:19:40-06:00",
       "price": "$1,600",
       "status": "Under Contract",
-      "status_raw": "Under Contract - P"
+      "status_raw": "Under Contract - P",
+      "detail_checked_at": "2026-12-29T16:19:40-06:00"
     },
     "11441196": {
       "listing_id": "11441196",
@@ -1781,14 +1811,42 @@
       "first_change_at": "2026-12-04T03:21:51-06:00",
       "address": "5108 Saddle Club Dr, Georgetown, TX 78626",
       "url": "https://www.har.com/homedetail/5108-saddle-club-dr-georgetown-tx-78626/16203017",
-      "image": "https://pics.harstatic.com/ABORTX/248899622/hr/1.jpeg",
+      "image": "https://pics.harstatic.com/ABORTX/248899622/lr/1.jpeg",
       "mls": "ABORTX-1480758",
       "harid": "16203017",
       "category": "Single Family",
       "features": "4 bedrooms | 1,557 Sqft. | 2 full baths | 1 story | 2022 year built",
       "days_on_market": "",
-      "details": {},
-      "json_ld": {},
+      "details": {
+        "Listing Status": "Currently not for sale",
+        "Market Value": "$296,611",
+        "Address": "5108 Saddle Club Dr",
+        "City": "GEORGETOWN",
+        "State": "TX",
+        "Zip Code": "78626",
+        "County": "Williamson County",
+        "Subdivision": "SONTERRA II",
+        "Legal Description": "C584 - SADDLECREEK CONDO (PH 10), UNIT 56, 0.99% COMMON AREA INTEREST",
+        "Bedroom": "3 Bedroom(s)",
+        "Bath": "2 Full Bath(s)",
+        "Building Size": "1,568 Sqft /Appraisal District",
+        "Year Built": "2022 / Appraisal District",
+        "Lot Size": "0 Sqft. / Appraisal District"
+      },
+      "json_ld": {
+        "description": "No description available.",
+        "datePosted": "",
+        "price": 0,
+        "floorSize": 0,
+        "geo": {
+          "@type": "GeoCoordinates",
+          "latitude": 29.683329,
+          "longitude": -95.118158
+        },
+        "properties": {
+          "Listing Status": "Off Market"
+        }
+      },
       "changes": [
         {
           "at": "2026-12-04T03:21:51-06:00",
@@ -1805,12 +1863,21 @@
           "new_price": "$2,306",
           "old_status": "Under Contract",
           "new_status": "Under Contract"
+        },
+        {
+          "at": "2026-12-29T16:19:40-06:00",
+          "type": "removed",
+          "old_price": "$2,306",
+          "new_price": "$2,306",
+          "old_status": "Under Contract",
+          "new_status": "Under Contract"
         }
       ],
-      "last_change_at": "2026-12-07T11:42:54-06:00",
+      "last_change_at": "2026-12-29T16:19:40-06:00",
       "price": "$2,306",
       "status": "Under Contract",
-      "status_raw": "Under Contract - OP"
+      "status_raw": "Under Contract - OP",
+      "detail_checked_at": "2026-12-29T16:19:40-06:00"
     },
     "11352422": {
       "listing_id": "11352422",
@@ -5182,6 +5249,290 @@
       "price": "$1,850",
       "status": "Active",
       "status_raw": "Active"
+    },
+    "11457164": {
+      "listing_id": "11457164",
+      "first_change_at": "2026-12-29T16:19:40-06:00",
+      "address": "521 Otto Ave, Georgetown, TX 78626",
+      "url": "https://www.har.com/homedetail/521-otto-ave-georgetown-tx-78626/15047559",
+      "image": "https://pics.harstatic.com/ABORTX/253135731/lr/1.jpeg",
+      "mls": "ABORTX-9563331",
+      "harid": "15047559",
+      "category": "Single Family",
+      "features": "4 bedrooms | 2,220 Sqft. | 3 full & 1 half baths | 4,718 lot Sqft. | 2020 year built",
+      "days_on_market": "",
+      "details": {
+        "Listing Status": "Currently not for sale",
+        "Market Value": "$381,571",
+        "Address": "521 Otto Ave",
+        "City": "GEORGETOWN",
+        "State": "TX",
+        "Zip Code": "78626",
+        "County": "Williamson County",
+        "Subdivision": "KASPER",
+        "Legal Description": "S12099 - KASPER SEC 8, BLOCK L, LOT 2",
+        "Bedroom": "4 Bedroom(s)",
+        "Bath": "2 Full & 1 Half Bath(s)",
+        "Building Size": "2,220 Sqft /Appraisal District",
+        "Lot Size": "4,716 Sqft /Appraisal District",
+        "Year Built": "2020 / Appraisal District"
+      },
+      "json_ld": {
+        "description": "No description available.",
+        "datePosted": "",
+        "price": 0,
+        "floorSize": 0,
+        "geo": {
+          "@type": "GeoCoordinates",
+          "latitude": 29.683329,
+          "longitude": -95.118158
+        },
+        "properties": {
+          "Listing Status": "Off Market"
+        }
+      },
+      "changes": [
+        {
+          "at": "2026-12-29T16:19:40-06:00",
+          "type": "removed",
+          "old_price": "$2,175",
+          "new_price": "$2,175",
+          "old_status": "Active",
+          "new_status": "Active"
+        }
+      ],
+      "last_change_at": "2026-12-29T16:19:40-06:00",
+      "price": "$2,175",
+      "status": "Active",
+      "status_raw": "Active",
+      "detail_checked_at": "2026-12-29T16:19:40-06:00"
+    },
+    "11378780": {
+      "listing_id": "11378780",
+      "first_change_at": "2026-12-29T16:19:40-06:00",
+      "address": "114 Longmire Cv, Georgetown, TX 78626",
+      "url": "https://www.har.com/homedetail/114-longmire-cv-georgetown-tx-78626/15049017",
+      "image": "https://pics.harstatic.com/ABORTX/251491078/lr/1.jpeg",
+      "mls": "ABORTX-1589986",
+      "harid": "15049017",
+      "category": "Single Family",
+      "features": "4 bedrooms | 2,957 Sqft. | 2 full & 1 half baths | 8,059 lot Sqft. | 2 stories | 2020 year built",
+      "days_on_market": "",
+      "details": {
+        "Listing Status": "Currently not for sale",
+        "Market Value": "$532,235",
+        "Address": "114 Longmire Cv",
+        "City": "GEORGETOWN",
+        "State": "TX",
+        "Zip Code": "78626",
+        "County": "Williamson County",
+        "Subdivision": "VISTA POINTE",
+        "Legal Description": "S12145 - VISTA POINTE PH 2, BLOCK L, LOT 30",
+        "Bedroom": "4 Bedroom(s)",
+        "Bath": "3 Full & 1 Half Bath(s)",
+        "Building Size": "2,957 Sqft /Appraisal District",
+        "Lot Size": "8,059 Sqft /Appraisal District",
+        "Year Built": "2020 / Appraisal District"
+      },
+      "json_ld": {
+        "description": "No description available.",
+        "datePosted": "",
+        "price": 0,
+        "floorSize": 0,
+        "geo": {
+          "@type": "GeoCoordinates",
+          "latitude": 29.683329,
+          "longitude": -95.118158
+        },
+        "properties": {
+          "Listing Status": "Off Market"
+        }
+      },
+      "changes": [
+        {
+          "at": "2026-12-29T16:19:40-06:00",
+          "type": "removed",
+          "old_price": "$2,895",
+          "new_price": "$2,895",
+          "old_status": "Active",
+          "new_status": "Active"
+        }
+      ],
+      "last_change_at": "2026-12-29T16:19:40-06:00",
+      "price": "$2,895",
+      "status": "Active",
+      "status_raw": "Active",
+      "detail_checked_at": "2026-12-29T16:19:40-06:00"
+    },
+    "11335357": {
+      "listing_id": "11335357",
+      "first_change_at": "2026-12-29T16:19:40-06:00",
+      "address": "101 Crescent St, Georgetown, TX 78626",
+      "url": "https://www.har.com/homedetail/101-crescent-st-georgetown-tx-78626/15496202",
+      "image": "https://pics.harstatic.com/ABORTX/249968267/lr/1.jpeg",
+      "mls": "ABORTX-7724864",
+      "harid": "15496202",
+      "category": "Single Family",
+      "features": "4 bedrooms | 2,302 Sqft. | 2 full & 1 half baths | 7,275 lot Sqft. | 2 stories | 2022 year built",
+      "days_on_market": "",
+      "details": {
+        "Listing Status": "Currently not for sale",
+        "Market Value": "$406,653",
+        "Address": "101 Crescent St",
+        "City": "GEORGETOWN",
+        "State": "TX",
+        "Zip Code": "78626",
+        "County": "Williamson County",
+        "Subdivision": "ARROWPOINT",
+        "Legal Description": "S12467 - ARROWPOINT SUB, BLOCK C, LOT 11",
+        "Bedroom": "4 Bedroom(s)",
+        "Bath": "2 Full & 1 Half Bath(s)",
+        "Building Size": "2,302 Sqft /Appraisal District",
+        "Lot Size": "7,276 Sqft /Appraisal District",
+        "Year Built": "2022 / Appraisal District"
+      },
+      "json_ld": {
+        "description": "No description available.",
+        "datePosted": "",
+        "price": 0,
+        "floorSize": 0,
+        "geo": {
+          "@type": "GeoCoordinates",
+          "latitude": 29.683329,
+          "longitude": -95.118158
+        },
+        "properties": {
+          "Listing Status": "Off Market"
+        }
+      },
+      "changes": [
+        {
+          "at": "2026-12-29T16:19:40-06:00",
+          "type": "removed",
+          "old_price": "$2,300",
+          "new_price": "$2,300",
+          "old_status": "Under Contract",
+          "new_status": "Under Contract"
+        }
+      ],
+      "last_change_at": "2026-12-29T16:19:40-06:00",
+      "price": "$2,300",
+      "status": "Under Contract",
+      "status_raw": "Under Contract - P",
+      "detail_checked_at": "2026-12-29T16:19:40-06:00"
+    },
+    "11453821": {
+      "listing_id": "11453821",
+      "first_change_at": "2026-12-29T16:19:40-06:00",
+      "address": "512 Pinnacle Dr, Georgetown, TX 78626",
+      "url": "https://www.har.com/homedetail/512-pinnacle-dr-georgetown-tx-78626/13317634",
+      "image": "https://pics.harstatic.com/ABORTX/253775924/lr/1.jpeg",
+      "mls": "ABORTX-5893383",
+      "harid": "13317634",
+      "category": "Single Family",
+      "features": "3 bedrooms | 2,144 Sqft. | 2 full & 1 half baths | 6,882 lot Sqft. | 2 stories | 2016 year built",
+      "days_on_market": "27 Day(s) on HAR.com",
+      "details": {
+        "MLS#": "ABORTX-5893383",
+        "List Price": "$2,125",
+        "Listing Status": "Under Contract – P",
+        "Address": "512 Pinnacle Dr",
+        "City": "Georgetown",
+        "State": "TX",
+        "Zip Code": "78626",
+        "County": "Williamson County",
+        "Subdivision": "Pinnacle Ph 4",
+        "Legal Description": "S10806 - PINNACLE PH 4, BLOCK J, LOT 26",
+        "Property Type": "Residential Lease - Single Family",
+        "Bedroom": "3 Bedroom(s)",
+        "Bath": "2 Full  & 1 Half Bath(s)",
+        "Garages": "2 / Appraisal District",
+        "Stories": "2",
+        "Building Size": "2,144 Sqft /Public Records",
+        "Year Built": "2016 /Appraisal District",
+        "Lot Size": "6,882 Sqft /Appraisal District",
+        "Number Of  Living Area": "2",
+        "Number Of Dining Area": "1",
+        "Fireplace": "1/Electric,Living Room",
+        "Furnished": "Cats OK,Dogs OK",
+        "Floors": "Carpet, Laminate, Tile",
+        "Cooling": "Central Air",
+        "Heating": "Central, Electric, Fireplace(s)",
+        "Window": "Blinds,Vinyl Windows",
+        "Appliances": "Dishwasher, Disposal, Microwave, Free-Standing Electric Range, Water Heater-Electric",
+        "Security System": "None",
+        "Interior": "Ceiling-High, Counter-Granite, Electric Dryer Hookup, Eat-in Kitchen, Kitchen Island, Recessed Lighting",
+        "Roof": "Shingle",
+        "Foundation": "Slab",
+        "Private Pool": "No",
+        "Exterior Type": "Brick, HardiPlank Type, Stone",
+        "Lot Description": "Trees-Small (Under 20 Ft)",
+        "Parking": "Garage",
+        "Parking Space": "Garage 2 / Parking 4",
+        "Meter Description": "Electric Separate,Gas Separate,Water Separate",
+        "Utility": "Electricity Connected,Water Connected",
+        "Front Door Face": "NW",
+        "Area Pool": "Yes",
+        "Security Deposit": "$2350",
+        "Rental Terms": "Negotiable",
+        "Community Features": "Park,Pool,Sidewalks,Street Lights"
+      },
+      "json_ld": {
+        "description": "Pet friendly! All approved applicants are required to go through our pet screening service whether or not they have pets. A Resident Benefit Package is also required—see attachment for details.",
+        "datePosted": "",
+        "price": 2125,
+        "floorSize": 2144,
+        "geo": {
+          "@type": "GeoCoordinates",
+          "latitude": 30.60343401,
+          "longitude": -97.64840856
+        },
+        "properties": {
+          "MLS Number": "ABORTX-5893383",
+          "Listing Status": "Off Market",
+          "Subdivision": "Pinnacle Ph 4",
+          "County": "Williamson County",
+          "Lot Size": "0.158 Acres",
+          "Property Type": "Residential Lease - Single Family",
+          "Number Of  Living Area": "2",
+          "Number Of Dining Area": "1",
+          "Fireplace": "1/Electric,Living Room",
+          "Furnished": "Cats OK,Dogs OK",
+          "Floors": "Carpet, Laminate, Tile",
+          "Cooling": "Central Air",
+          "Heating": "Central, Electric, Fireplace(s)",
+          "Window": "Blinds,Vinyl Windows",
+          "Appliances": "Dishwasher, Disposal, Microwave, Free-Standing Electric Range, Water Heater-Electric",
+          "Security System": "None",
+          "Interior": "Ceiling-High, Counter-Granite, Electric Dryer Hookup, Eat-in Kitchen, Kitchen Island, Recessed Lighting",
+          "Roof": "Shingle",
+          "Foundation": "Slab",
+          "Private Pool": "No",
+          "Exterior Type": "Brick, HardiPlank Type, Stone",
+          "Lot Description": "Trees-Small (Under 20 Ft)",
+          "Parking": "Garage",
+          "Parking Space": "Garage 2 / Parking 4",
+          "Meter Description": "Electric Separate,Gas Separate,Water Separate",
+          "Utility": "Electricity Connected,Water Connected",
+          "Front Door Face": "NW",
+          "Area Pool": "Yes"
+        }
+      },
+      "changes": [
+        {
+          "at": "2026-12-29T16:19:40-06:00",
+          "type": "status_changed",
+          "old_price": "$2,125",
+          "new_price": "$2,125",
+          "old_status": "Active",
+          "new_status": "Under Contract"
+        }
+      ],
+      "last_change_at": "2026-12-29T16:19:40-06:00",
+      "price": "$2,125",
+      "status": "Under Contract",
+      "status_raw": "Under Contract - P",
+      "detail_checked_at": "2026-12-29T16:19:40-06:00"
     }
   }
 }
