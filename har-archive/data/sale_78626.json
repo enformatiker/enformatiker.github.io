@@ -1,7 +1,7 @@
 {
   "mode": "sale",
   "zip": "78626",
-  "updated_at": "2026-12-27T09:03:10-06:00",
+  "updated_at": "2026-12-28T18:16:43-06:00",
   "source": "git state gecmisi",
   "listings": {
     "11335050": {
@@ -2840,7 +2840,7 @@
       "first_change_at": "2026-12-16T02:13:38-06:00",
       "address": "1029 Santiam St, Georgetown, TX 78626",
       "url": "https://www.har.com/homedetail/1029-santiam-st-georgetown-tx-78626/16193479?lid=11278176",
-      "image": "https://mediahar.harstatic.com/812138657/hr/812138805.jpeg",
+      "image": "https://mediahar.harstatic.com/812138657/lr/812138805.jpeg",
       "mls": "SA2018946",
       "harid": "16193479",
       "category": "Single Family",
@@ -2958,9 +2958,17 @@
           "new_price": "",
           "old_status": "Active",
           "new_status": "Active"
+        },
+        {
+          "at": "2026-12-28T18:16:43-06:00",
+          "type": "removed",
+          "old_price": "$295,000",
+          "new_price": "$295,000",
+          "old_status": "Active",
+          "new_status": "Active"
         }
       ],
-      "last_change_at": "2026-12-16T02:13:38-06:00",
+      "last_change_at": "2026-12-28T18:16:43-06:00",
       "price": "$295,000",
       "status": "Active",
       "status_raw": "Active",
@@ -3794,14 +3802,119 @@
       "first_change_at": "2026-12-23T06:48:24-06:00",
       "address": "77 Ronald Rd, Georgetown, TX 78626",
       "url": "https://www.har.com/homedetail/77-ronald-rd-georgetown-tx-78626/7418202",
-      "image": "https://pics.harstatic.com/ABORTX/254272568/hr/1.jpeg",
+      "image": "https://pics.harstatic.com/ABORTX/254272568/lr/1.jpeg",
       "mls": "ABORTX-3031873",
       "harid": "7418202",
       "category": "Single Family",
       "features": "3 bedrooms | 1,425 Sqft. ($333/Sqft.) | 2 full baths | 40,075 lot Sqft. | 1 story | 1979 year built",
-      "days_on_market": "",
-      "details": {},
-      "json_ld": {},
+      "days_on_market": "11 Day(s) on HAR.com",
+      "details": {
+        "MLS#": "ABORTX-3031873",
+        "List Price": "$474,900 ($333/Sqft.)",
+        "Listing Status": "For Sale",
+        "Address": "77 Ronald Rd",
+        "City": "Georgetown",
+        "State": "TX",
+        "Zip Code": "78626",
+        "County": "Williamson County",
+        "Subdivision": "R M Ranch 05",
+        "Legal Description": "S3007 - 5 R M RANCH, BLOCK 5, LOT H, ACRES 0.92",
+        "Property Type": "Residential Single Family",
+        "Bedroom": "3 Bedroom(s) | Main Floor; Walk-In Closet(s) | Main Floor; Ceiling Fan(s),Walk-In Closet(s)",
+        "Bath": "2 Full Bath(s) | Main Floor; Full Bath,Soaking Tub | Main Floor; Bidet,Walk-in Shower",
+        "Garages": "8 / Detached",
+        "Stories": "1",
+        "Building Size": "1,425 Sqft /Public Records",
+        "Year Built": "1979 /Public Records",
+        "Lot Size": "40,075 Sqft /Appraisal District",
+        "Number Of  Living Area": "1",
+        "Number Of Dining Area": "1",
+        "Floors": "Tile, Vinyl",
+        "Cooling": "Ceiling Fan(s), Central Air",
+        "Heating": "Central",
+        "Window": "Blinds",
+        "Appliances": "Cooktop, Dishwasher, Disposal, Electric Cooktop, Electric Oven, Vented Exhaust Fan, Water Heater-Electric",
+        "Security System": "Carbon Monoxide Detector(s),Security Lights,Security System Owned,Smoke Detector(s)",
+        "Interior": "Bidet, Built-in Features, Ceiling Fan(s), Ceiling-Beamed, Ceiling-High, Ceiling-Vaulted, Counter-Quartz, Electric Dryer Hookup, High Speed Internet, Open Floorplan, Primary Bedroom on Main, Recessed Lighting, Washer Hookup",
+        "Roof": "Composition",
+        "Foundation": "Slab",
+        "Private Pool": "No",
+        "Exterior Type": "Brick Veneer, HardiPlank Type",
+        "Lot Description": "Corner Lot",
+        "Parking": "See Remarks, Carport, Concrete, Covered, Detached, Door-Single, Garage Faces Front, Lighted, Parking Lot, Parking Pad, Paved, Private, Storage, Workshop in Garage",
+        "Parking Space": "Garage 8 / Parking 12",
+        "Utility": "Electricity Connected,Water Connected",
+        "Front Door Face": "East",
+        "Views": "Hill Country",
+        "Exterior": "See Remarks, Private Yard",
+        "Primary Bedroom": "Main Floor; Walk-In Closet(s)"
+      },
+      "json_ld": {
+        "description": "Exceptional .92-acre corner lot offering a beautifully remodeled home, expansive outbuildings and incredible potential for residential or mixed-use opportunities. This move-in-ready, approximately 1,425 sq. ft. home features 3 bedrooms, 2 bathrooms, an updated kitchen and bathrooms, new flooring, windows, roof, water heater, attic insulation and fresh interior and exterior paint.\nThe impressive 685 sq. ft. detached two-car garage and workshop features an attached 900 sq. ft. oversized covered carport, providing 1,585 sq. ft. of combined space. A separate 1,000 sq. ft. open-front outbuilding, with its own driveway access, offers ample room for up to four oversized trucks, equipment or recreational vehicles.\nEnjoy a spacious, private backyard surrounded by a new 8 ft privacy fence and beautiful trees creating both privacy and yet still have visibility on the corner lot for potential commercial use. Tucked away on nearly an acre, yet conveniently located near historic downtown Georgetown, SH 130, I-35, University Avenue, Costco, Home Depot, shopping and dining.\nA rare opportunity to combine comfortable living, workspace and exceptional storage in one highly desirable location.",
+        "datePosted": "",
+        "price": 474900,
+        "floorSize": 1425,
+        "geo": {
+          "@type": "GeoCoordinates",
+          "latitude": 30.63184712,
+          "longitude": -97.60806519
+        },
+        "properties": {
+          "MLS Number": "ABORTX-3031873",
+          "Listing Status": "For Sale",
+          "Subdivision": "R M Ranch 05",
+          "County": "Williamson County",
+          "Lot Size": "0.92 Acres",
+          "Property Type": "Residential Single Family",
+          "Primary Bedroom": "Main Floor; Walk-In Closet(s)",
+          "Bedroom": "Main Floor; Ceiling Fan(s),Walk-In Closet(s)",
+          "Bath": "Main Floor; Bidet,Walk-in Shower",
+          "Number Of  Living Area": "1",
+          "Number Of Dining Area": "1",
+          "Floors": "Tile, Vinyl",
+          "Cooling": "Ceiling Fan(s), Central Air",
+          "Heating": "Central",
+          "Window": "Blinds",
+          "Appliances": "Cooktop, Dishwasher, Disposal, Electric Cooktop, Electric Oven, Vented Exhaust Fan, Water Heater-Electric",
+          "Security System": "Carbon Monoxide Detector(s),Security Lights,Security System Owned,Smoke Detector(s)",
+          "Interior": "Bidet, Built-in Features, Ceiling Fan(s), Ceiling-Beamed, Ceiling-High, Ceiling-Vaulted, Counter-Quartz, Electric Dryer Hookup, High Speed Internet, Open Floorplan, Primary Bedroom on Main, Recessed Lighting, Washer Hookup",
+          "Roof": "Composition",
+          "Foundation": "Slab",
+          "Private Pool": "No",
+          "Exterior Type": "Brick Veneer, HardiPlank Type",
+          "Lot Description": "Corner Lot",
+          "Parking": "See Remarks, Carport, Concrete, Covered, Detached, Door-Single, Garage Faces Front, Lighted, Parking Lot, Parking Pad, Paved, Private, Storage, Workshop in Garage",
+          "Parking Space": "Garage 8 / Parking 12",
+          "Utility": "Electricity Connected,Water Connected",
+          "Front Door Face": "East",
+          "Views": "Hill Country",
+          "Exterior": "See Remarks, Private Yard",
+          "Soundscore": {
+            "@type": "QuantitativeValue",
+            "value": "99",
+            "unitText": "Soundscore",
+            "description": "Overall sound score for 77 Ronald Rd, Georgetown, TX 78626"
+          },
+          "Airport Noise": {
+            "@type": "QuantitativeValue",
+            "value": 0,
+            "unitText": "Soundscore",
+            "description": "Calm"
+          },
+          "Local Noise": {
+            "@type": "QuantitativeValue",
+            "value": 0,
+            "unitText": "Soundscore",
+            "description": "Calm"
+          },
+          "Traffic Noise": {
+            "@type": "QuantitativeValue",
+            "value": 0,
+            "unitText": "Soundscore",
+            "description": "Calm"
+          }
+        }
+      },
       "changes": [
         {
           "at": "2026-12-23T06:48:24-06:00",
@@ -3810,12 +3923,21 @@
           "new_price": "$474,900",
           "old_status": "Active",
           "new_status": "Under Contract"
+        },
+        {
+          "at": "2026-12-28T18:16:43-06:00",
+          "type": "status_changed",
+          "old_price": "$474,900",
+          "new_price": "$474,900",
+          "old_status": "Under Contract",
+          "new_status": "Active"
         }
       ],
-      "last_change_at": "2026-12-23T06:48:24-06:00",
+      "last_change_at": "2026-12-28T18:16:43-06:00",
       "price": "$474,900",
-      "status": "Under Contract",
-      "status_raw": "Under Contract - OP"
+      "status": "Active",
+      "status_raw": "Active",
+      "detail_checked_at": "2026-12-28T18:16:43-06:00"
     },
     "11473584": {
       "listing_id": "11473584",
