@@ -1,7 +1,7 @@
 {
   "mode": "sale",
   "zip": "78626",
-  "updated_at": "2026-12-28T18:16:43-06:00",
+  "updated_at": "2026-12-29T02:59:50-06:00",
   "source": "git state gecmisi",
   "listings": {
     "11335050": {
@@ -1111,14 +1111,72 @@
       "first_change_at": "2026-12-05T08:48:54-06:00",
       "address": "413 Hector Loop, Georgetown, TX 78626",
       "url": "https://www.har.com/homedetail/413-hector-loop-georgetown-tx-78626/17681569",
-      "image": "https://pics.harstatic.com/hr/a2b17a776c5408967171ee5f9c289d5al-f1339839653r.jpg",
+      "image": "https://pics.harstatic.com/lr/a2b17a776c5408967171ee5f9c289d5al-f1339839653r.jpg",
       "mls": "SMABOR-626332",
       "harid": "17681569",
       "category": "Single Family",
       "features": "4 bedrooms | 2,032 Sqft. ($179/Sqft.) | 2 full baths | 0.1 Acres | 1 story | 2026 year built",
-      "days_on_market": "",
-      "details": {},
-      "json_ld": {},
+      "days_on_market": "94 Day(s) on HAR.com",
+      "details": {
+        "MLS#": "SMABOR-626332",
+        "List Price": "$364,320 ($179/Sqft.)",
+        "Listing Status": "For Sale",
+        "Address": "413 Hector Loop",
+        "City": "Georgetown",
+        "State": "TX",
+        "Zip Code": "78626",
+        "County": "Williamson County",
+        "Subdivision": "Rancho San Gabriel",
+        "Legal Description": "Lot 43, Block 1",
+        "Property Type": "Single Family",
+        "Bedroom": "4 Bedroom(s)",
+        "Bath": "2 Full Bath(s)",
+        "Stories": "1",
+        "Building Size": "2,032 Sqft /Appraisal District",
+        "Year Built": "2026 /Appraisal District",
+        "Lot Size": "0.13 Lot Acres /Appraisal District",
+        "Rooms": "4 Bedroom(s), 2 Bathroom(s)",
+        "Roof": "Shingle, Composition",
+        "Exterior Type": "Masonry,  Steel",
+        "Parking": "Garage",
+        "Fencing": "Privacy",
+        "Dock": "Yes",
+        "Floors": "Laminate, Carpet",
+        "Cooling": "Central Air",
+        "Heating": "Central",
+        "Appliances": "Dishwasher, ElectricRange, Disposal, Microwave, VentedExhaustFan",
+        "Interior": "CeilingFans, RecessedLighting, SmartHome, SmartThermostat, WalkInClosets"
+      },
+      "json_ld": {
+        "description": "The Kingston floorplan at Rancho San Gabriel in Georgetown, Texas is a 4-bedroom, 2-bathroom single-story home covering approximately 2,032 sq. ft. The 2-car garage ensures plenty of space for vehicles and storage. In this floorplan, you''ll find a home that makes the most of its space. The kitchen features beautiful flat panel birch cabinetry with granite countertops as it flows into the dining area and great room. The bedrooms are carpeted, and the primary bedroom has an attached bathroom with a spacious walk-in closet. The secondary bathroom is practically placed for easy access to from the secondary bedrooms. Find plenty of space in the laundry room, that is through the kitchen and next to the pantry. Enjoy nature from the backyard covered patio that is attached to the great room. Here you can start or end your day relaxing with nature. Like with all our homes, you''ll never be too far from home with our smart home technology thoughtfully designed into every detail. Find security and control through the Qolsys panel, your phone, or voice and when you want to add additional smart home tech, easily integrate with Z-wave or Bluetooth technology. Come visit the Kingston floorplan today to find your new home!",
+        "datePosted": "",
+        "price": 364320,
+        "floorSize": 2032,
+        "geo": {
+          "@type": "GeoCoordinates",
+          "latitude": 30.642,
+          "longitude": -97.56432
+        },
+        "properties": {
+          "MLS Number": "SMABOR-626332",
+          "Listing Status": "For Sale",
+          "Subdivision": "Rancho San Gabriel",
+          "County": "Williamson County",
+          "Lot Size": "0.13 Acres",
+          "Property Type": "Single Family",
+          "Rooms": "Bedroom 1, Bathroom 1, Bedroom 3, Bedroom 2, Bathroom 2, Bedroom 4",
+          "Floors": "Laminate, Carpet",
+          "Cooling": "Central Air",
+          "Heating": "Central",
+          "Appliances": "Dishwasher, ElectricRange, Disposal, Microwave, VentedExhaustFan",
+          "Interior": "CeilingFans, RecessedLighting, SmartHome, SmartThermostat, WalkInClosets",
+          "Roof": "Shingle, Composition",
+          "Exterior Type": "Masonry,  Steel",
+          "Parking": "Garage",
+          "Fencing": "Privacy",
+          "Dock": "Yes"
+        }
+      },
       "changes": [
         {
           "at": "2026-12-05T08:48:54-06:00",
@@ -1143,12 +1201,21 @@
           "new_price": "$364,320",
           "old_status": "Active",
           "new_status": "Active"
+        },
+        {
+          "at": "2026-12-29T02:59:50-06:00",
+          "type": "removed",
+          "old_price": "$364,320",
+          "new_price": "$364,320",
+          "old_status": "Active",
+          "new_status": "Active"
         }
       ],
-      "last_change_at": "2026-12-23T06:48:24-06:00",
+      "last_change_at": "2026-12-29T02:59:50-06:00",
       "price": "$364,320",
       "status": "Active",
-      "status_raw": "Active"
+      "status_raw": "Active",
+      "detail_checked_at": "2026-12-29T02:59:50-06:00"
     },
     "11357721": {
       "listing_id": "11357721",
