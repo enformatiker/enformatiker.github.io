@@ -1,7 +1,7 @@
 {
   "mode": "sale",
   "zip": "78626",
-  "updated_at": "2026-12-30T02:53:29-06:00",
+  "updated_at": "2026-12-30T15:32:28-06:00",
   "source": "git state gecmisi",
   "listings": {
     "11335050": {
@@ -4983,6 +4983,230 @@
       "status": "Under Contract",
       "status_raw": "Under Contract - P",
       "detail_checked_at": "2026-12-29T16:20:45-06:00"
+    },
+    "11363436": {
+      "listing_id": "11363436",
+      "first_change_at": "2026-12-30T15:32:28-06:00",
+      "address": "2104 Rabbit Creek Dr, Georgetown, TX 78626",
+      "url": "https://www.har.com/homedetail/2104-rabbit-creek-dr-georgetown-tx-78626/13648816",
+      "image": "https://pics.harstatic.com/ABORTX/250602283/lr/1.jpeg",
+      "mls": "ABORTX-4880412",
+      "harid": "13648816",
+      "category": "Single Family",
+      "features": "4 bedrooms | 3,787 Sqft. ($198/Sqft.) | 3 full & 1 half baths | 8,041 lot Sqft. | 2 stories | Private Pool | 2019 year built",
+      "days_on_market": "",
+      "details": {
+        "Listing Status": "Currently not for sale",
+        "Market Value": "$683,601",
+        "Address": "2104 Rabbit Creek Dr",
+        "City": "GEORGETOWN",
+        "State": "TX",
+        "Zip Code": "78626",
+        "County": "Williamson County",
+        "Subdivision": "TERAVISTA",
+        "Legal Description": "S11306 - TERAVISTA SEC 401 PH 2, BLOCK C, LOT 16, ACRES 0.18",
+        "Bedroom": "4 Bedroom(s)",
+        "Building Size": "3,787 Sqft /Appraisal District",
+        "Lot Size": "7,841 Sqft /Appraisal District",
+        "Year Built": "2019 / Appraisal District"
+      },
+      "json_ld": {
+        "description": "No description available.",
+        "datePosted": "",
+        "price": 0,
+        "floorSize": 0,
+        "geo": {
+          "@type": "GeoCoordinates",
+          "latitude": 29.683329,
+          "longitude": -95.118158
+        },
+        "properties": {
+          "Listing Status": "Off Market"
+        }
+      },
+      "changes": [
+        {
+          "at": "2026-12-30T15:32:28-06:00",
+          "type": "removed",
+          "old_price": "$750,000",
+          "new_price": "$750,000",
+          "old_status": "Active",
+          "new_status": "Active"
+        }
+      ],
+      "last_change_at": "2026-12-30T15:32:28-06:00",
+      "price": "$750,000",
+      "status": "Active",
+      "status_raw": "Active",
+      "detail_checked_at": "2026-12-30T15:32:28-06:00"
+    },
+    "11346771": {
+      "listing_id": "11346771",
+      "first_change_at": "2026-12-30T15:32:28-06:00",
+      "address": "1209 Toltec Trail, Georgetown, TX 78626",
+      "url": "https://www.har.com/homedetail/1209-toltec-trl-georgetown-tx-78626/13286368",
+      "image": "https://pics.harstatic.com/lr/129fd6bd909fe42654d4ee6798d37d44l-f1619573059r.jpg",
+      "mls": "SMABOR-628211",
+      "harid": "13286368",
+      "category": "Single Family",
+      "features": "3 bedrooms | 2,952 Sqft. ($124/Sqft.) | 2 full & 1 half baths | 0.2 Acres | 2 stories | 2014 year built",
+      "days_on_market": "",
+      "details": {
+        "Listing Status": "Currently not for sale",
+        "Market Value": "$436,110",
+        "Address": "1209 Toltec Trl",
+        "City": "GEORGETOWN",
+        "State": "TX",
+        "Zip Code": "78626",
+        "County": "Williamson County",
+        "Subdivision": "LA CONTERRA",
+        "Legal Description": "S10685 - LA CONTERRA SEC 6, BLOCK H, LOT 21",
+        "Bath": "2 Full & 1 Half Bath(s)",
+        "Stories": "2/Appraisal District",
+        "Building Size": "2,952 Sqft /Appraisal District",
+        "Lot Size": "8,153 Sqft /Appraisal District",
+        "Year Built": "2014 / Appraisal District"
+      },
+      "json_ld": {
+        "description": "No description available.",
+        "datePosted": "",
+        "price": 0,
+        "floorSize": 0,
+        "geo": {
+          "@type": "GeoCoordinates",
+          "latitude": 29.683329,
+          "longitude": -95.118158
+        },
+        "properties": {
+          "Listing Status": "Off Market"
+        }
+      },
+      "changes": [
+        {
+          "at": "2026-12-30T15:32:28-06:00",
+          "type": "removed",
+          "old_price": "$364,900",
+          "new_price": "$364,900",
+          "old_status": "Under Contract",
+          "new_status": "Under Contract"
+        }
+      ],
+      "last_change_at": "2026-12-30T15:32:28-06:00",
+      "price": "$364,900",
+      "status": "Under Contract",
+      "status_raw": "Under Contract - OP",
+      "detail_checked_at": "2026-12-30T15:32:28-06:00"
+    },
+    "11505085": {
+      "listing_id": "11505085",
+      "first_change_at": "2026-12-30T15:32:28-06:00",
+      "address": "640 Hunters Club Ln, Georgetown, TX 78626",
+      "url": "https://www.har.com/homedetail/640-hunters-club-ln-georgetown-tx-78626-us/17767013",
+      "image": "https://pics.harstatic.com/ABORTX/255529560/lr/1.jpeg",
+      "mls": "ABORTX-4454019",
+      "harid": "17767013",
+      "category": "Single Family",
+      "features": "4 bedrooms | 1,689 Sqft. ($231/Sqft.) | 2 full baths | 5,837 lot Sqft. | 1 story | 2027 year built",
+      "days_on_market": "1 Day(s) on HAR.com",
+      "details": {
+        "MLS#": "ABORTX-4454019",
+        "List Price": "$389,788 ($231/Sqft.)",
+        "Listing Status": "Under Contract – P",
+        "Address": "640 Hunters Club Ln",
+        "City": "Georgetown",
+        "State": "TX",
+        "Zip Code": "78626",
+        "County": "Williamson County",
+        "Subdivision": "Patterson Ranch",
+        "Legal Description": "640 Hunters Club Ln Georgetown, Texas 78626",
+        "Property Type": "Residential Single Family",
+        "Bedroom": "4 Bedroom(s)",
+        "Bath": "2 Full Bath(s)",
+        "Garages": "2 / Attached",
+        "Stories": "1",
+        "Building Size": "1,689 Sqft /Builder",
+        "Year Built": "2027 /Builder",
+        "Lot Size": "5,837 Sqft /Appraisal District",
+        "Maintenance Fee": "$54 / Monthly | $54.00/Monthly",
+        "Number Of  Living Area": "1",
+        "Number Of Dining Area": "1",
+        "Floors": "Carpet, Tile, Vinyl",
+        "Cooling": "Ceiling Fan(s), Central Air, ENERGY STAR Qualified Equipment",
+        "Heating": "Central, Electric, ENERGY STAR Qualified Equipment",
+        "Window": "Blinds,Double Pane Windows,ENERGY STAR Qualified Windows,Screens,Shutters",
+        "Appliances": "Cooktop, Dishwasher, Disposal, Dryer, ENERGY STAR Qualified Appliances, Exhaust Fan, Cooktop Gas, Gas Range, Ice Maker, Microwave, Oven, Refrigerator, Self Cleaning Oven, Stainless Steel Appliance(s), Washer, Washer/Dryer, Water Heater-Gas",
+        "Security System": "Prewired,Smoke Detector(s)",
+        "Interior": "Breakfast Bar, Ceiling Fan(s), Ceiling-High, Counter-Quartz, Double Vanity, Electric Dryer Hookup, Eat-in Kitchen, Entrance Foyer, Kitchen Island, No Interior Steps, Open Floorplan, Pantry, Primary Bedroom on Main, Recessed Lighting, Smart Home, Walk-In Closet(s), Washer Hookup, Wired for Data",
+        "Roof": "Composition,Shingle",
+        "Foundation": "Slab",
+        "Private Pool": "No",
+        "Exterior Type": "Brick Veneer, Masonry",
+        "Lot Description": "Interior Lot, Level, Sprinkler - Automatic, Sprinkler - Back Yard, Sprinkler - In Front, Sprinkler - Side Yard, Trees-Moderate",
+        "Parking": "Attached, Garage, Garage Door Opener, Garage Faces Front",
+        "Parking Space": "Garage 2 / Parking 2",
+        "Utility": "Cable Available,Electricity Available,Internet-Cable,Natural Gas Available,Phone Available,Water Available",
+        "Front Door Face": "North",
+        "Views": "Trees/Woods",
+        "Exterior": "Gutters Full",
+        "Lot Dimention": "124 x 47",
+        "Community Features": "Cluster Mailbox,Common Grounds,Park,Picnic Area,Walk/Bike/Hike/Jog Trail(s)"
+      },
+      "json_ld": {
+        "description": "NEW CONSTRUCTION BY PULTE HOMES! Available May 2027! The Hewitt is an open one-story plan with the kitchen overlooking the dining and gathering room. This home features upgrades such as quartz countertops, stainless steel appliances, and hardwood flooring throughout the entire home.",
+        "datePosted": "",
+        "price": 389788,
+        "floorSize": 1689,
+        "geo": {
+          "@type": "GeoCoordinates",
+          "latitude": 30.60706684,
+          "longitude": -97.62864778
+        },
+        "properties": {
+          "MLS Number": "ABORTX-4454019",
+          "Listing Status": "Off Market",
+          "Subdivision": "Patterson Ranch",
+          "County": "Williamson County",
+          "Lot Size": "0.134 Acres",
+          "Property Type": "Residential Single Family",
+          "Maintenance Fee": "$54.00 / Monthly",
+          "Lot Dimention": "124 x 47",
+          "Number Of  Living Area": "1",
+          "Number Of Dining Area": "1",
+          "Floors": "Carpet, Tile, Vinyl",
+          "Cooling": "Ceiling Fan(s), Central Air, ENERGY STAR Qualified Equipment",
+          "Heating": "Central, Electric, ENERGY STAR Qualified Equipment",
+          "Window": "Blinds,Double Pane Windows,ENERGY STAR Qualified Windows,Screens,Shutters",
+          "Appliances": "Cooktop, Dishwasher, Disposal, Dryer, ENERGY STAR Qualified Appliances, Exhaust Fan, Cooktop Gas, Gas Range, Ice Maker, Microwave, Oven, Refrigerator, Self Cleaning Oven, Stainless Steel Appliance(s), Washer, Washer/Dryer, Water Heater-Gas",
+          "Security System": "Prewired,Smoke Detector(s)",
+          "Interior": "Breakfast Bar, Ceiling Fan(s), Ceiling-High, Counter-Quartz, Double Vanity, Electric Dryer Hookup, Eat-in Kitchen, Entrance Foyer, Kitchen Island, No Interior Steps, Open Floorplan, Pantry, Primary Bedroom on Main, Recessed Lighting, Smart Home, Walk-In Closet(s), Washer Hookup, Wired for Data",
+          "Roof": "Composition,Shingle",
+          "Foundation": "Slab",
+          "Private Pool": "No",
+          "Exterior Type": "Brick Veneer, Masonry ",
+          "Lot Description": "Interior Lot, Level, Sprinkler - Automatic, Sprinkler - Back Yard, Sprinkler - In Front, Sprinkler - Side Yard, Trees-Moderate",
+          "Parking": "Attached, Garage, Garage Door Opener, Garage Faces Front",
+          "Parking Space": "Garage 2 / Parking 2",
+          "Utility": "Cable Available,Electricity Available,Internet-Cable,Natural Gas Available,Phone Available,Water Available",
+          "Front Door Face": "North",
+          "Views": "Trees/Woods",
+          "Exterior": "Gutters Full"
+        }
+      },
+      "changes": [
+        {
+          "at": "2026-12-30T15:32:28-06:00",
+          "type": "status_changed",
+          "old_price": "$389,788",
+          "new_price": "$389,788",
+          "old_status": "Active",
+          "new_status": "Under Contract"
+        }
+      ],
+      "last_change_at": "2026-12-30T15:32:28-06:00",
+      "price": "$389,788",
+      "status": "Under Contract",
+      "status_raw": "Under Contract - P",
+      "detail_checked_at": "2026-12-30T15:32:28-06:00"
     }
   }
 }

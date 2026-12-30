@@ -1,7 +1,7 @@
 {
   "mode": "rent",
   "zip": "78626",
-  "updated_at": "2026-12-30T02:52:44-06:00",
+  "updated_at": "2026-12-30T15:31:27-06:00",
   "source": "git state gecmisi",
   "listings": {
     "11338637": {
@@ -1148,9 +1148,17 @@
           "new_price": "$1,950",
           "old_status": "Active",
           "new_status": "Under Contract"
+        },
+        {
+          "at": "2026-12-30T15:31:27-06:00",
+          "type": "removed",
+          "old_price": "$1,950",
+          "new_price": "$1,950",
+          "old_status": "Under Contract",
+          "new_status": "Under Contract"
         }
       ],
-      "last_change_at": "2026-12-30T02:52:44-06:00",
+      "last_change_at": "2026-12-30T15:31:27-06:00",
       "price": "$1,950",
       "status": "Under Contract",
       "status_raw": "Under Contract - OP",
@@ -5621,6 +5629,193 @@
       "status": "Under Contract",
       "status_raw": "Under Contract - P",
       "detail_checked_at": "2026-12-29T16:19:40-06:00"
+    },
+    "11446499": {
+      "listing_id": "11446499",
+      "first_change_at": "2026-12-30T15:31:27-06:00",
+      "address": "116 Saguaro Trl, Georgetown, TX 78626",
+      "url": "https://www.har.com/homedetail/116-saguaro-trl-georgetown-tx-78626/13848928",
+      "image": "https://pics.harstatic.com/ABORTX/253478559/lr/1.jpeg",
+      "mls": "ABORTX-4515945",
+      "harid": "13848928",
+      "category": "Single Family",
+      "features": "4 bedrooms | 1,882 Sqft. | 2 full & 1 half baths | 2 stories | 2019 year built",
+      "days_on_market": "",
+      "details": {
+        "Listing Status": "Currently not for sale",
+        "Market Value": "$288,904",
+        "Address": "116 Saguaro Trl",
+        "City": "GEORGETOWN",
+        "State": "TX",
+        "Zip Code": "78626",
+        "County": "Williamson County",
+        "Subdivision": "RIVERS EDGE",
+        "Legal Description": "S11519 - RIVERS EDGE, BLOCK B, LOT 6",
+        "Bedroom": "4 Bedroom(s)",
+        "Bath": "2 Full & 1 Half Bath(s)",
+        "Building Size": "1,881 Sqft /Appraisal District",
+        "Lot Size": "4,438 Sqft /Appraisal District",
+        "Year Built": "2019 / Appraisal District"
+      },
+      "json_ld": {
+        "description": "No description available.",
+        "datePosted": "",
+        "price": 0,
+        "floorSize": 0,
+        "geo": {
+          "@type": "GeoCoordinates",
+          "latitude": 29.683329,
+          "longitude": -95.118158
+        },
+        "properties": {
+          "Listing Status": "Off Market"
+        }
+      },
+      "changes": [
+        {
+          "at": "2026-12-30T15:31:27-06:00",
+          "type": "removed",
+          "old_price": "$2,524",
+          "new_price": "$2,524",
+          "old_status": "Active",
+          "new_status": "Active"
+        }
+      ],
+      "last_change_at": "2026-12-30T15:31:27-06:00",
+      "price": "$2,524",
+      "status": "Active",
+      "status_raw": "Active",
+      "detail_checked_at": "2026-12-30T15:31:27-06:00"
+    },
+    "11379911": {
+      "listing_id": "11379911",
+      "first_change_at": "2026-12-30T15:31:27-06:00",
+      "address": "2212 Creekside Ln C, Georgetown, TX 78626",
+      "url": "https://www.har.com/homedetail/2212-creekside-ln-c-georgetown-tx-78626/14181707",
+      "image": "https://pics.harstatic.com/ABORTX/251526312/lr/1.jpeg",
+      "mls": "ABORTX-9457822",
+      "harid": "14181707",
+      "category": "Multi-Family",
+      "features": "3 bedrooms | 1,127 Sqft. | 2 full & 1 half baths | 10,890 lot Sqft. | 2 stories | 2017 year built",
+      "days_on_market": "57 Day(s) on HAR.com",
+      "details": {
+        "MLS#": "ABORTX-9457822",
+        "List Price": "$1,185",
+        "Listing Status": "For Rent",
+        "Address": "2212 Creekside Ln C",
+        "Unit No.": "C",
+        "City": "Georgetown",
+        "State": "TX",
+        "Zip Code": "78626",
+        "County": "Williamson County",
+        "Subdivision": "Smith Branch Park",
+        "Legal Description": "Smith Branch Park, Block F, Lot 8",
+        "Property Type": "Residential Lease - Quadruplex",
+        "Bedroom": "3 Bedroom(s)",
+        "Bath": "2 Full  & 1 Half Bath(s)",
+        "Stories": "2",
+        "Building Size": "1,127 Sqft /Owner",
+        "Year Built": "2017 /Appraisal District",
+        "Lot Size": "10,890 Sqft /Appraisal District",
+        "Number Of  Living Area": "1",
+        "Number Of Dining Area": "1",
+        "Furnished": "Cats OK,Dogs OK",
+        "Floors": "Carpet, Tile",
+        "Cooling": "Ceiling Fan(s), Central Air",
+        "Heating": "Central",
+        "Window": "Blinds",
+        "Appliances": "Dishwasher, Disposal, Gas Range, Microwave",
+        "Security System": "Security Lights",
+        "Interior": "Ceiling Fan(s), Counter-Granite",
+        "Roof": "Shingle",
+        "Foundation": "Slab",
+        "Private Pool": "No",
+        "Exterior Type": "Masonry",
+        "Parking": "Asphalt",
+        "Parking Space": "Garage 0 / Parking 2",
+        "Meter Description": "Electric Separate,Gas Separate",
+        "Utility": "Electricity Available,Natural Gas Available,Water Available",
+        "Front Door Face": "East",
+        "Security Deposit": "$1185",
+        "Rental Terms": "12 Months"
+      },
+      "json_ld": {
+        "description": "Very spacious 3 bedroom with lots of light.  Fast access to Georgetown shopping, restaurants and amenities.\nAll approved applications will be subject to verified online income screening. A fee of $15 will be charged for this service in addition to the initial application fee. Pet rent ranges from $30-$70 per month. Petscreening.com charges a screening fee per pet. Professionally Managed, applications online only.",
+        "datePosted": "",
+        "price": 1185,
+        "floorSize": 1127,
+        "geo": {
+          "@type": "GeoCoordinates",
+          "latitude": 30.62280822,
+          "longitude": -97.66307846
+        },
+        "properties": {
+          "MLS Number": "ABORTX-9457822",
+          "Listing Status": "For Sale",
+          "Subdivision": "Smith Branch Park",
+          "County": "Williamson County",
+          "Lot Size": "0.25 Acres",
+          "Property Type": "Residential Lease - Quadruplex",
+          "Number Of  Living Area": "1",
+          "Number Of Dining Area": "1",
+          "Furnished": "Cats OK,Dogs OK",
+          "Floors": "Carpet, Tile",
+          "Cooling": "Ceiling Fan(s), Central Air",
+          "Heating": "Central",
+          "Window": "Blinds",
+          "Appliances": "Dishwasher, Disposal, Gas Range, Microwave",
+          "Security System": "Security Lights",
+          "Interior": "Ceiling Fan(s), Counter-Granite",
+          "Roof": "Shingle",
+          "Foundation": "Slab",
+          "Private Pool": "No",
+          "Exterior Type": "Masonry ",
+          "Parking": "Asphalt",
+          "Parking Space": "Garage 0 / Parking 2",
+          "Meter Description": "Electric Separate,Gas Separate",
+          "Utility": "Electricity Available,Natural Gas Available,Water Available",
+          "Front Door Face": "East",
+          "Soundscore": {
+            "@type": "QuantitativeValue",
+            "value": "85",
+            "unitText": "Soundscore",
+            "description": "Overall sound score for 2212 Creekside Ln C, Georgetown, TX 78626"
+          },
+          "Airport Noise": {
+            "@type": "QuantitativeValue",
+            "value": 0,
+            "unitText": "Soundscore",
+            "description": "Calm"
+          },
+          "Local Noise": {
+            "@type": "QuantitativeValue",
+            "value": 0,
+            "unitText": "Soundscore",
+            "description": "Calm"
+          },
+          "Traffic Noise": {
+            "@type": "QuantitativeValue",
+            "value": 14,
+            "unitText": "Soundscore",
+            "description": "Calm"
+          }
+        }
+      },
+      "changes": [
+        {
+          "at": "2026-12-30T15:31:27-06:00",
+          "type": "price_changed",
+          "old_price": "$1,245",
+          "new_price": "$1,185",
+          "old_status": "Active",
+          "new_status": "Active"
+        }
+      ],
+      "last_change_at": "2026-12-30T15:31:27-06:00",
+      "price": "$1,185",
+      "status": "Active",
+      "status_raw": "Active",
+      "detail_checked_at": "2026-12-30T15:31:27-06:00"
     }
   }
 }
