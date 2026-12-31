@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30T22:18:30+00:00",
+  "updated_at": "2026-12-31T10:17:33+00:00",
   "note": "Yalnızca değişiklik yaşayan ilanlar: listeden çıkan/kiralanan, fiyatı değişen, durumu değişen. Yeni ilanlar ve günlük tüm liste hariç.",
   "files": [
     {
@@ -15,16 +15,16 @@
       "label": "Kiralık",
       "zip": "78626",
       "file": "data/rent_78626.json",
-      "records": 121,
-      "updated_at": "2026-12-30T15:31:27-06:00"
+      "records": 123,
+      "updated_at": "2026-12-31T02:51:28-06:00"
     },
     {
       "mode": "sale",
       "label": "Satılık",
       "zip": "77304",
       "file": "data/sale_77304.json",
-      "records": 104,
-      "updated_at": "2026-12-30T16:17:52-06:00"
+      "records": 105,
+      "updated_at": "2026-12-31T04:16:55-06:00"
     },
     {
       "mode": "sale",
@@ -32,7 +32,7 @@
       "zip": "78626",
       "file": "data/sale_78626.json",
       "records": 91,
-      "updated_at": "2026-12-30T15:32:28-06:00"
+      "updated_at": "2026-12-31T02:52:22-06:00"
     }
   ]
 }
