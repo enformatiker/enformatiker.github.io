@@ -1,7 +1,7 @@
 {
   "mode": "rent",
   "zip": "77304",
-  "updated_at": "2026-12-29T15:53:38-06:00",
+  "updated_at": "2026-12-31T15:28:20-06:00",
   "source": "git state gecmisi",
   "listings": {
     "11292960": {
@@ -1587,9 +1587,17 @@
           "new_price": "$2,295",
           "old_status": "Active",
           "new_status": "Under Contract"
+        },
+        {
+          "at": "2026-12-31T15:28:20-06:00",
+          "type": "removed",
+          "old_price": "$2,295",
+          "new_price": "$2,295",
+          "old_status": "Under Contract",
+          "new_status": "Under Contract"
         }
       ],
-      "last_change_at": "2026-12-27T09:01:54-06:00",
+      "last_change_at": "2026-12-31T15:28:20-06:00",
       "price": "$2,295",
       "status": "Under Contract",
       "status_raw": "Under Contract - P",

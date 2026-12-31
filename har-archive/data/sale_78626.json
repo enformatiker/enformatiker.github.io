@@ -1,7 +1,7 @@
 {
   "mode": "sale",
   "zip": "78626",
-  "updated_at": "2026-12-31T02:52:22-06:00",
+  "updated_at": "2026-12-31T15:29:12-06:00",
   "source": "git state gecmisi",
   "listings": {
     "11335050": {
@@ -5215,6 +5215,169 @@
       "status": "Under Contract",
       "status_raw": "Under Contract - P",
       "detail_checked_at": "2026-12-30T15:32:28-06:00"
+    },
+    "11341810": {
+      "listing_id": "11341810",
+      "first_change_at": "2026-12-31T15:29:12-06:00",
+      "address": "121 English Oak St, Georgetown, TX 78626",
+      "url": "https://www.har.com/homedetail/121-english-oak-st-georgetown-tx-78626/16352137?lid=11341810",
+      "image": "https://pics.harstatic.com/ABORTX/250214749/lr/1.jpeg",
+      "mls": "ABORTX-9926782",
+      "harid": "16352137",
+      "category": "Single Family",
+      "features": "4 bedrooms | 1,689 Sqft. ($204/Sqft.) | 2 full baths | 5,641 lot Sqft. | 1 story | 2022 year built",
+      "days_on_market": "",
+      "details": {
+        "Listing Status": "Currently not for sale",
+        "Market Value": "$369,417",
+        "Address": "121 English Oak St",
+        "City": "GEORGETOWN",
+        "State": "TX",
+        "Zip Code": "78626",
+        "County": "Williamson County",
+        "Legal Description": "S12936 - CARLSON PLACE PH H (REPLAT), BLOCK U, LOT 10, ACRES 0.1295",
+        "Bedroom": "4 Bedroom(s)",
+        "Bath": "2 Full Bath(s)",
+        "Building Size": "1,751 Sqft /Appraisal District",
+        "Lot Size": "5,641 Sqft /Appraisal District",
+        "Year Built": "2022 / Appraisal District"
+      },
+      "json_ld": {
+        "description": "No description available.",
+        "datePosted": "",
+        "price": 0,
+        "floorSize": 0,
+        "geo": {
+          "@type": "GeoCoordinates",
+          "latitude": 29.683329,
+          "longitude": -95.118158
+        },
+        "properties": {
+          "Listing Status": "Off Market"
+        }
+      },
+      "changes": [
+        {
+          "at": "2026-12-31T15:29:12-06:00",
+          "type": "removed",
+          "old_price": "$345,000",
+          "new_price": "$345,000",
+          "old_status": "Active",
+          "new_status": "Active"
+        }
+      ],
+      "last_change_at": "2026-12-31T15:29:12-06:00",
+      "price": "$345,000",
+      "status": "Active",
+      "status_raw": "Active",
+      "detail_checked_at": "2026-12-31T15:29:12-06:00"
+    },
+    "11318611": {
+      "listing_id": "11318611",
+      "first_change_at": "2026-12-31T15:29:12-06:00",
+      "address": "509 Coffee Berry Dr, Georgetown, TX 78626",
+      "url": "https://www.har.com/homedetail/509-coffee-berry-dr-georgetown-tx-78626/14282544",
+      "image": "https://pics.harstatic.com/ABORTX/249257647/lr/1.jpeg",
+      "mls": "ABORTX-1683387",
+      "harid": "14282544",
+      "category": "Single Family",
+      "features": "3 bedrooms | 1,427 Sqft. ($193/Sqft.) | 2 full baths | 6,155 lot Sqft. | 1 story | 2018 year built",
+      "days_on_market": "82 Day(s) on HAR.com",
+      "details": {
+        "MLS#": "ABORTX-1683387",
+        "List Price": "$275,000 ($193/Sqft.)",
+        "Listing Status": "For Sale",
+        "Address": "509 Coffee Berry Dr",
+        "City": "Georgetown",
+        "State": "TX",
+        "Zip Code": "78626",
+        "County": "Williamson County",
+        "Subdivision": "Carlson Place Ph A",
+        "Legal Description": "S11612 - CARLSON PLACE PH A, BLOCK C, LOT 7",
+        "Property Type": "Residential Single Family",
+        "Bedroom": "3 Bedroom(s)",
+        "Bath": "2 Full Bath(s)",
+        "Garages": "2 / Attached",
+        "Stories": "1",
+        "Building Size": "1,427 Sqft /Public Records",
+        "Year Built": "2018 /Public Records",
+        "Lot Size": "6,155 Sqft /Appraisal District",
+        "Maintenance Fee": "$30 / Monthly | $30.00/Monthly",
+        "Number Of  Living Area": "1",
+        "Number Of Dining Area": "1",
+        "Floors": "See Remarks, No Carpet, Tile",
+        "Cooling": "Central Air",
+        "Heating": "Central, Natural Gas",
+        "Window": "Window Treatments",
+        "Appliances": "Dishwasher, Disposal, Exhaust Fan, Cooktop Gas, Microwave, Water Heater-Gas",
+        "Security System": "Smoke Detector(s)",
+        "Interior": "Ceiling-High, Entrance Foyer, Pantry, Primary Bedroom on Main, Recessed Lighting",
+        "Roof": "Shingle",
+        "Foundation": "Slab",
+        "Private Pool": "No",
+        "Exterior Type": "Masonry",
+        "Lot Description": "Back Yard, Sprinkler - Automatic",
+        "Parking": "Attached, Garage",
+        "Parking Space": "Garage 2 / Parking 2",
+        "Utility": "Electricity Available,Natural Gas Available,Underground Utilities",
+        "Front Door Face": "West",
+        "Exterior": "Pest Tubes in Walls",
+        "Community Features": "Playground,Pool"
+      },
+      "json_ld": {
+        "description": "This single story 3-bedroom ready for move-in house features an open floor plan, large 17x17 tiles, newly installed luxury vinyl plank flooring in all bedrooms and no carpet, automatic sprinkler system, walk-in shower and a walk-in closet. New backyard sodding will be installed prior to closing.",
+        "datePosted": "",
+        "price": 275000,
+        "floorSize": 1427,
+        "geo": {
+          "@type": "GeoCoordinates",
+          "latitude": 30.62951281,
+          "longitude": -97.64057189
+        },
+        "properties": {
+          "MLS Number": "ABORTX-1683387",
+          "Listing Status": "For Sale",
+          "Subdivision": "Carlson Place Ph A",
+          "County": "Williamson County",
+          "Lot Size": "0.1413 Acres",
+          "Property Type": "Residential Single Family",
+          "Maintenance Fee": "$30.00 / Monthly",
+          "Number Of  Living Area": "1",
+          "Number Of Dining Area": "1",
+          "Floors": "See Remarks, No Carpet, Tile",
+          "Cooling": "Central Air",
+          "Heating": "Central, Natural Gas",
+          "Window": "Window Treatments",
+          "Appliances": "Dishwasher, Disposal, Exhaust Fan, Cooktop Gas, Microwave, Water Heater-Gas",
+          "Security System": "Smoke Detector(s)",
+          "Interior": "Ceiling-High, Entrance Foyer, Pantry, Primary Bedroom on Main, Recessed Lighting",
+          "Roof": "Shingle",
+          "Foundation": "Slab",
+          "Private Pool": "No",
+          "Exterior Type": "Masonry ",
+          "Lot Description": "Back Yard, Sprinkler - Automatic",
+          "Parking": "Attached, Garage",
+          "Parking Space": "Garage 2 / Parking 2",
+          "Utility": "Electricity Available,Natural Gas Available,Underground Utilities",
+          "Front Door Face": "West",
+          "Exterior": "Pest Tubes in Walls"
+        }
+      },
+      "changes": [
+        {
+          "at": "2026-12-31T15:29:12-06:00",
+          "type": "price_changed",
+          "old_price": "$280,000",
+          "new_price": "$275,000",
+          "old_status": "Active",
+          "new_status": "Active"
+        }
+      ],
+      "last_change_at": "2026-12-31T15:29:12-06:00",
+      "price": "$275,000",
+      "status": "Active",
+      "status_raw": "Active",
+      "detail_checked_at": "2026-12-31T15:29:12-06:00"
     }
   }
 }
