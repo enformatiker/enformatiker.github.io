@@ -1,7 +1,7 @@
 {
   "mode": "sale",
   "zip": "78626",
-  "updated_at": "2026-12-31T15:29:12-06:00",
+  "updated_at": "2027-01-01T03:06:40-06:00",
   "source": "git state gecmisi",
   "listings": {
     "11335050": {
@@ -5378,6 +5378,233 @@
       "status": "Active",
       "status_raw": "Active",
       "detail_checked_at": "2026-12-31T15:29:12-06:00"
+    },
+    "11400373": {
+      "listing_id": "11400373",
+      "first_change_at": "2027-01-01T03:06:40-06:00",
+      "address": "217 Sand Lily Ln, Georgetown, TX 78626",
+      "url": "https://www.har.com/homedetail/217-sand-lily-ln-georgetown-tx-78626/15050339",
+      "image": "https://pics.harstatic.com/ABORTX/252203974/lr/1.jpeg",
+      "mls": "ABORTX-1808286",
+      "harid": "15050339",
+      "category": "Single Family",
+      "features": "4 bedrooms | 2,859 Sqft. ($163/Sqft.) | 2 full & 1 half baths | 6,695 lot Sqft. | 2 stories | 2022 year built",
+      "days_on_market": "",
+      "details": {
+        "Listing Status": "Currently not for sale",
+        "Market Value": "$495,008",
+        "Address": "217 Sand Lily Ln",
+        "City": "GEORGETOWN",
+        "State": "TX",
+        "Zip Code": "78626",
+        "County": "Williamson County",
+        "Subdivision": "HIDDEN OAK",
+        "Legal Description": "S12179 - HIDDEN OAK, BLOCK B, LOT 6",
+        "Bedroom": "4 Bedroom(s)",
+        "Bath": "3 Full Bath(s)",
+        "Building Size": "2,859 Sqft /Appraisal District",
+        "Lot Size": "6,696 Sqft /Appraisal District",
+        "Year Built": "2022 / Appraisal District"
+      },
+      "json_ld": {
+        "description": "No description available.",
+        "datePosted": "",
+        "price": 0,
+        "floorSize": 0,
+        "geo": {
+          "@type": "GeoCoordinates",
+          "latitude": 29.683329,
+          "longitude": -95.118158
+        },
+        "properties": {
+          "Listing Status": "Off Market"
+        }
+      },
+      "changes": [
+        {
+          "at": "2027-01-01T03:06:40-06:00",
+          "type": "removed",
+          "old_price": "$467,000",
+          "new_price": "$467,000",
+          "old_status": "Active",
+          "new_status": "Active"
+        }
+      ],
+      "last_change_at": "2027-01-01T03:06:40-06:00",
+      "price": "$467,000",
+      "status": "Active",
+      "status_raw": "Active",
+      "detail_checked_at": "2027-01-01T03:06:40-06:00"
+    },
+    "11353890": {
+      "listing_id": "11353890",
+      "first_change_at": "2027-01-01T03:06:40-06:00",
+      "address": "300 Brooklyn Dr, Georgetown, TX 78626",
+      "url": "https://www.har.com/homedetail/300-brooklyn-dr-georgetown-tx-78626-us/15905255",
+      "image": "https://pics.harstatic.com/ABORTX/248861094/lr/1.jpeg",
+      "mls": "ABORTX-2566965",
+      "harid": "15905255",
+      "category": "Single Family",
+      "features": "4 bedrooms | 2,264 Sqft. ($166/Sqft.) | 2 full & 1 half baths | 7,362 lot Sqft. | 2 stories | 2022 year built",
+      "days_on_market": "",
+      "details": {
+        "Listing Status": "Currently not for sale",
+        "Market Value": "$420,792",
+        "Address": "300 Brooklyn Dr",
+        "City": "GEORGETOWN",
+        "State": "TX",
+        "Zip Code": "78626",
+        "County": "Williamson County",
+        "Subdivision": "BRIDGEHAVEN",
+        "Legal Description": "S12786 - BRIDGEHAVEN PH 2, BLOCK C, LOT 30, ACRES 0.169",
+        "Bedroom": "4 Bedroom(s)",
+        "Bath": "2 Full & 1 Half Bath(s)",
+        "Building Size": "2,264 Sqft /Appraisal District",
+        "Lot Size": "7,362 Sqft /Appraisal District",
+        "Year Built": "2022 / Appraisal District"
+      },
+      "json_ld": {
+        "description": "No description available.",
+        "datePosted": "",
+        "price": 0,
+        "floorSize": 0,
+        "geo": {
+          "@type": "GeoCoordinates",
+          "latitude": 29.683329,
+          "longitude": -95.118158
+        },
+        "properties": {
+          "Listing Status": "Off Market"
+        }
+      },
+      "changes": [
+        {
+          "at": "2027-01-01T03:06:40-06:00",
+          "type": "removed",
+          "old_price": "$375,000",
+          "new_price": "$375,000",
+          "old_status": "Active",
+          "new_status": "Active"
+        }
+      ],
+      "last_change_at": "2027-01-01T03:06:40-06:00",
+      "price": "$375,000",
+      "status": "Active",
+      "status_raw": "Active",
+      "detail_checked_at": "2027-01-01T03:06:40-06:00"
+    },
+    "11298736": {
+      "listing_id": "11298736",
+      "first_change_at": "2027-01-01T03:06:40-06:00",
+      "address": "1602 Southwestern Blvd, Georgetown, TX 78626",
+      "url": "https://www.har.com/homedetail/1602-southwestern-blvd-georgetown-tx-78626/7402010",
+      "image": "https://pics.harstatic.com/ABORTX/248589435/lr/1.jpeg",
+      "mls": "ABORTX-7333194",
+      "harid": "7402010",
+      "category": "Single Family",
+      "features": "4 bedrooms | 1,342 Sqft. ($253/Sqft.) | 2 full baths | 9,540 lot Sqft. | 1 story | 1995 year built",
+      "days_on_market": "",
+      "details": {
+        "Listing Status": "Currently not for sale",
+        "Market Value": "$336,135",
+        "Address": "1602 Southwestern Blvd",
+        "City": "GEORGETOWN",
+        "State": "TX",
+        "Zip Code": "78626",
+        "County": "Williamson County",
+        "Subdivision": "UNIVERSITY PARK",
+        "Legal Description": "UNIVERSITY PARK SEC 1 PARTIAL VACATION & RESUB, BLOCK C, LOT 22, ACRES .219",
+        "Bath": "2 Full Bath(s)",
+        "Stories": "1/Appraisal District",
+        "Building Size": "1,342 Sqft /Appraisal District",
+        "Lot Size": "9,540 Sqft /Appraisal District",
+        "Year Built": "1995 / Appraisal District"
+      },
+      "json_ld": {
+        "description": "No description available.",
+        "datePosted": "",
+        "price": 0,
+        "floorSize": 0,
+        "geo": {
+          "@type": "GeoCoordinates",
+          "latitude": 29.683329,
+          "longitude": -95.118158
+        },
+        "properties": {
+          "Listing Status": "Off Market"
+        }
+      },
+      "changes": [
+        {
+          "at": "2027-01-01T03:06:40-06:00",
+          "type": "removed",
+          "old_price": "$339,999",
+          "new_price": "$339,999",
+          "old_status": "Active",
+          "new_status": "Active"
+        }
+      ],
+      "last_change_at": "2027-01-01T03:06:40-06:00",
+      "price": "$339,999",
+      "status": "Active",
+      "status_raw": "Active",
+      "detail_checked_at": "2027-01-01T03:06:40-06:00"
+    },
+    "11295387": {
+      "listing_id": "11295387",
+      "first_change_at": "2027-01-01T03:06:40-06:00",
+      "address": "457 High Tech Dr 7F, Georgetown, TX 78626",
+      "url": "https://www.har.com/homedetail/457-high-tech-dr-7f-georgetown-tx-78626/14650839",
+      "image": "https://pics.harstatic.com/ABORTX/248484863/lr/1.jpeg",
+      "mls": "ABORTX-7302508",
+      "harid": "14650839",
+      "category": "Townhouse / Condo",
+      "features": "3 bedrooms | 1,459 Sqft. ($195/Sqft.) | 2 full baths | 2 stories | 2019 year built",
+      "days_on_market": "",
+      "details": {
+        "Listing Status": "Currently not for sale",
+        "Market Value": "$291,956",
+        "Address": "457 High Tech Dr 7F",
+        "City": "GEORGETOWN",
+        "State": "TX",
+        "Zip Code": "78626",
+        "County": "Williamson County",
+        "Legal Description": "S11414 - OLD MILL CROSSING TOWNHOMES, BLDG 7, UNIT 7F, 1.01% COMMON INT",
+        "Bedroom": "3 Bedroom(s)",
+        "Bath": "2 Full & 1 Half Bath(s)",
+        "Building Size": "1,441 Sqft /Appraisal District",
+        "Year Built": "2019 / Appraisal District",
+        "Lot Size": "0 Sqft. / Appraisal District"
+      },
+      "json_ld": {
+        "description": "No description available.",
+        "datePosted": "",
+        "price": 0,
+        "floorSize": 0,
+        "geo": {
+          "@type": "GeoCoordinates",
+          "latitude": 29.683329,
+          "longitude": -95.118158
+        },
+        "properties": {
+          "Listing Status": "Off Market"
+        }
+      },
+      "changes": [
+        {
+          "at": "2027-01-01T03:06:40-06:00",
+          "type": "removed",
+          "old_price": "$284,990",
+          "new_price": "$284,990",
+          "old_status": "Active",
+          "new_status": "Active"
+        }
+      ],
+      "last_change_at": "2027-01-01T03:06:40-06:00",
+      "price": "$284,990",
+      "status": "Active",
+      "status_raw": "Active",
+      "detail_checked_at": "2027-01-01T03:06:40-06:00"
     }
   }
 }

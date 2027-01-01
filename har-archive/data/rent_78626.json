@@ -1,7 +1,7 @@
 {
   "mode": "rent",
   "zip": "78626",
-  "updated_at": "2026-12-31T15:28:41-06:00",
+  "updated_at": "2027-01-01T03:06:05-06:00",
   "source": "git state gecmisi",
   "listings": {
     "11338637": {
@@ -2072,7 +2072,7 @@
       "first_change_at": "2026-12-05T08:48:27-06:00",
       "address": "448 English Oak St, Georgetown, TX 78626",
       "url": "https://www.har.com/homedetail/448-english-oak-st-georgetown-tx-78626/15317720",
-      "image": "https://pics.harstatic.com/ABORTX/223699769/hr/1.jpeg",
+      "image": "https://pics.harstatic.com/ABORTX/223699769/lr/1.jpeg",
       "mls": "ABORTX-8511492",
       "harid": "15317720",
       "category": "Single Family",
@@ -2199,9 +2199,17 @@
           "new_price": "",
           "old_status": "Active",
           "new_status": "Active"
+        },
+        {
+          "at": "2027-01-01T03:06:05-06:00",
+          "type": "removed",
+          "old_price": "$2,325",
+          "new_price": "$2,325",
+          "old_status": "Active",
+          "new_status": "Active"
         }
       ],
-      "last_change_at": "2026-12-16T02:13:03-06:00",
+      "last_change_at": "2027-01-01T03:06:05-06:00",
       "price": "$2,325",
       "status": "Active",
       "status_raw": "Active",
@@ -2393,7 +2401,7 @@
       "first_change_at": "2026-12-06T08:47:15-06:00",
       "address": "2110 Goji Ln, Georgetown, TX 78626",
       "url": "https://www.har.com/homedetail/2110-goji-ln-georgetown-tx-78626/16194210",
-      "image": "https://pics.harstatic.com/ABORTX/241922154/hr/1.jpeg",
+      "image": "https://pics.harstatic.com/ABORTX/241922154/lr/1.jpeg",
       "mls": "ABORTX-3830111",
       "harid": "16194210",
       "category": "Single Family",
@@ -2496,9 +2504,17 @@
           "new_price": "",
           "old_status": "Active",
           "new_status": "Active"
+        },
+        {
+          "at": "2027-01-01T03:06:05-06:00",
+          "type": "removed",
+          "old_price": "$2,595",
+          "new_price": "$2,595",
+          "old_status": "Active",
+          "new_status": "Active"
         }
       ],
-      "last_change_at": "2026-12-18T05:42:05-06:00",
+      "last_change_at": "2027-01-01T03:06:05-06:00",
       "price": "$2,595",
       "status": "Active",
       "status_raw": "Active",
@@ -6217,6 +6233,192 @@
       "status": "Active",
       "status_raw": "Active",
       "detail_checked_at": "2026-12-31T15:28:41-06:00"
+    },
+    "11441855": {
+      "listing_id": "11441855",
+      "first_change_at": "2027-01-01T03:06:05-06:00",
+      "address": "1707 Davidson Ranch Dr, Georgetown, TX 78626",
+      "url": "https://www.har.com/homedetail/1707-davidson-ranch-dr-georgetown-tx-78626-us/15357588",
+      "image": "https://content.harstatic.com/media/icons/artwork/no_photo_placeholder__large.svg",
+      "mls": "ABORTX-1598800",
+      "harid": "15357588",
+      "category": "Multi-Family",
+      "features": "3 bedrooms | 1,448 Sqft. | 2 full & 1 half baths | 9,849 lot Sqft. | 2 stories | 2020 year built",
+      "days_on_market": "",
+      "details": {
+        "Listing Status": "Currently not for sale",
+        "Address": "1707 Davidson Ranch Dr",
+        "City": "GEORGETOWN",
+        "State": "TX",
+        "Zip Code": "78626",
+        "County": "Williamson County",
+        "Lot Size": "0 Sqft. / Appraisal District"
+      },
+      "json_ld": {
+        "description": "No description available.",
+        "datePosted": "",
+        "price": 0,
+        "floorSize": 0,
+        "geo": {
+          "@type": "GeoCoordinates",
+          "latitude": 29.683329,
+          "longitude": -95.118158
+        },
+        "properties": {
+          "Listing Status": "Off Market"
+        }
+      },
+      "changes": [
+        {
+          "at": "2027-01-01T03:06:05-06:00",
+          "type": "removed",
+          "old_price": "$1,695",
+          "new_price": "$1,695",
+          "old_status": "Active",
+          "new_status": "Active"
+        }
+      ],
+      "last_change_at": "2027-01-01T03:06:05-06:00",
+      "price": "$1,695",
+      "status": "Active",
+      "status_raw": "Active",
+      "detail_checked_at": "2027-01-01T03:06:05-06:00"
+    },
+    "11234339": {
+      "listing_id": "11234339",
+      "first_change_at": "2027-01-01T03:06:05-06:00",
+      "address": "113 Meadow Wood Cv, Georgetown, TX 78626",
+      "url": "https://www.har.com/homedetail/113-meadow-wood-cv-georgetown-tx-78626/14401137?lid=11234339",
+      "image": "https://pics.harstatic.com/ABORTX/246221460/lr/1.jpeg",
+      "mls": "ABORTX-4312790",
+      "harid": "14401137",
+      "category": "Single Family",
+      "features": "4 bedrooms | 2,875 Sqft. | 2 full & 1 half baths | 7,492 lot Sqft. | 2 stories | 2019 year built",
+      "days_on_market": "",
+      "details": {
+        "Listing Status": "Currently not for sale",
+        "Market Value": "$530,687",
+        "Address": "113 Meadow Wood Cv",
+        "City": "GEORGETOWN",
+        "State": "TX",
+        "Zip Code": "78626",
+        "County": "Williamson County",
+        "Subdivision": "VISTA POINTE",
+        "Legal Description": "S11609 - VISTA POINTE PH 1, BLOCK B, LOT 7, ACRES 0.172",
+        "Bedroom": "4 Bedroom(s)",
+        "Bath": "2 Full & 1 Half Bath(s)",
+        "Building Size": "2,875 Sqft /Appraisal District",
+        "Lot Size": "7,492 Sqft /Appraisal District",
+        "Year Built": "2019 / Appraisal District"
+      },
+      "json_ld": {
+        "description": "No description available.",
+        "datePosted": "",
+        "price": 0,
+        "floorSize": 0,
+        "geo": {
+          "@type": "GeoCoordinates",
+          "latitude": 29.683329,
+          "longitude": -95.118158
+        },
+        "properties": {
+          "Listing Status": "Off Market"
+        }
+      },
+      "changes": [
+        {
+          "at": "2027-01-01T03:06:05-06:00",
+          "type": "removed",
+          "old_price": "$2,985",
+          "new_price": "$2,985",
+          "old_status": "Active",
+          "new_status": "Active"
+        }
+      ],
+      "last_change_at": "2027-01-01T03:06:05-06:00",
+      "price": "$2,985",
+      "status": "Active",
+      "status_raw": "Active",
+      "detail_checked_at": "2027-01-01T03:06:05-06:00"
+    },
+    "11184153": {
+      "listing_id": "11184153",
+      "first_change_at": "2027-01-01T03:06:05-06:00",
+      "address": "912 E 20th St, Georgetown, TX 78626",
+      "url": "https://www.har.com/homedetail/912-e-20th-st-georgetown-tx-78626/7455423",
+      "image": "https://mediahar.harstatic.com/802367487/lr/802371928.jpeg",
+      "mls": "80139997",
+      "harid": "7455423",
+      "category": "Homes / Acreage",
+      "features": "4 bedrooms | 1,332 Sqft. | 2 full baths | 16,814 lot Sqft. | 1 story | 1965 year built",
+      "days_on_market": "",
+      "details": {
+        "Listing Status": "Currently not for sale",
+        "Market Value": "$487,608",
+        "Address": "912 E 20th St",
+        "City": "GEORGETOWN",
+        "State": "TX",
+        "Zip Code": "78626",
+        "County": "Williamson County",
+        "Subdivision": "OUT",
+        "Legal Description": "OUTLOT DIVISION B, BLOCK 6(PT), ACRES .386",
+        "Bath": "1 Full Bath(s)",
+        "Stories": "1/Appraisal District",
+        "Building Size": "1,332 Sqft /Appraisal District",
+        "Lot Size": "16,814 Sqft /Appraisal District",
+        "Year Built": "1965 / Appraisal District",
+        "Family Room": "10 x 10 apro , .",
+        "Bedroom": "8 x 8 apro , . | 10 x 8 apro , .",
+        "Primary Bedroom": "12 x 10 apro , .",
+        "Cooling": "No Cooling/Vent",
+        "Heating": "No Heating",
+        "Foundation": "Slab",
+        "Roof": "Composition",
+        "Water Sewer": "Water District",
+        "Lot Description": "Corner",
+        "Private Pool": "No",
+        "Exterior Type": "Brick,Stone,Wood"
+      },
+      "json_ld": {
+        "description": "No description available.",
+        "datePosted": "",
+        "price": 0,
+        "floorSize": 0,
+        "geo": {
+          "@type": "GeoCoordinates",
+          "latitude": 30.626523,
+          "longitude": -97.666865
+        },
+        "properties": {
+          "Listing Status": "Off Market",
+          "Family Room": "10 x 10 aprox.,  1st",
+          "Bedroom": "10 x 8 aprox.,  3rd",
+          "BedRoom": "12 x 10 aprox.,  2nd",
+          "Cooling": "No Cooling/Vent",
+          "Heating": "No Heating",
+          "Foundation": "Slab",
+          "Roof": "Composition",
+          "Water Sewer": "Water District",
+          "Lot Desc": "Corner",
+          "Private Pool": "No",
+          "Exterior Type": "Brick,Stone,Wood"
+        }
+      },
+      "changes": [
+        {
+          "at": "2027-01-01T03:06:05-06:00",
+          "type": "removed",
+          "old_price": "$1,750",
+          "new_price": "$1,750",
+          "old_status": "Active",
+          "new_status": "Active"
+        }
+      ],
+      "last_change_at": "2027-01-01T03:06:05-06:00",
+      "price": "$1,750",
+      "status": "Active",
+      "status_raw": "Active",
+      "detail_checked_at": "2027-01-01T03:06:05-06:00"
     }
   }
 }
