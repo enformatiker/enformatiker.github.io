@@ -1,7 +1,7 @@
 {
   "mode": "sale",
   "zip": "78626",
-  "updated_at": "2027-01-01T03:06:40-06:00",
+  "updated_at": "2027-01-01T16:24:12-06:00",
   "source": "git state gecmisi",
   "listings": {
     "11335050": {
@@ -5605,6 +5605,88 @@
       "status": "Active",
       "status_raw": "Active",
       "detail_checked_at": "2027-01-01T03:06:40-06:00"
+    },
+    "11314909": {
+      "listing_id": "11314909",
+      "first_change_at": "2027-01-01T16:24:12-06:00",
+      "address": "567 White Steppe Way #26, Georgetown, TX 78626",
+      "url": "https://www.har.com/homedetail/567-white-steppe-way-26-georgetown-tx-78626/15320360",
+      "image": "https://pics.harstatic.com/ABORTX/248937685/lr/1.jpeg",
+      "mls": "ABORTX-3737314",
+      "harid": "15320360",
+      "category": "Townhouse / Condo",
+      "features": "3 bedrooms | 1,406 Sqft. ($178/Sqft.) | 2 full & 1 half baths | 2 stories | 2020 year built",
+      "days_on_market": "",
+      "details": {
+        "Listing Status": "Currently not for sale",
+        "Market Value": "$265,499",
+        "Address": "567 White Steppe Way 26",
+        "City": "GEORGETOWN",
+        "State": "TX",
+        "Zip Code": "78626",
+        "County": "Williamson County",
+        "Subdivision": "SADDLECREEK CONDOS",
+        "Legal Description": "C542 - SADDLECREEK CONDO, UNIT 26, 0.39% COMMON AREA INTEREST",
+        "Bedroom": "3 Bedroom(s)",
+        "Bath": "2 Full & 1 Half Bath(s)",
+        "Stories": "2/Appraisal District",
+        "Building Size": "1,406 Sqft /Appraisal District",
+        "Year Built": "2020 / Appraisal District",
+        "Lot Size": "0 Sqft. / Appraisal District"
+      },
+      "json_ld": {
+        "description": "No description available.",
+        "datePosted": "",
+        "price": 0,
+        "floorSize": 0,
+        "geo": {
+          "@type": "GeoCoordinates",
+          "latitude": 30.23543,
+          "longitude": -95.139764
+        },
+        "properties": {
+          "Listing Status": "Off Market",
+          "Soundscore": {
+            "@type": "QuantitativeValue",
+            "value": "87",
+            "unitText": "Soundscore",
+            "description": "Overall sound score for 27248 Lazy S St, SPLENDORA, TX 77372"
+          },
+          "Airport Noise": {
+            "@type": "QuantitativeValue",
+            "value": 0,
+            "unitText": "Soundscore",
+            "description": "Calm"
+          },
+          "Local Noise": {
+            "@type": "QuantitativeValue",
+            "value": 0,
+            "unitText": "Soundscore",
+            "description": "Calm"
+          },
+          "Traffic Noise": {
+            "@type": "QuantitativeValue",
+            "value": 12,
+            "unitText": "Soundscore",
+            "description": "Calm"
+          }
+        }
+      },
+      "changes": [
+        {
+          "at": "2027-01-01T16:24:12-06:00",
+          "type": "removed",
+          "old_price": "$249,990",
+          "new_price": "$249,990",
+          "old_status": "Active",
+          "new_status": "Active"
+        }
+      ],
+      "last_change_at": "2027-01-01T16:24:12-06:00",
+      "price": "$249,990",
+      "status": "Active",
+      "status_raw": "Active",
+      "detail_checked_at": "2027-01-01T16:24:12-06:00"
     }
   }
 }
