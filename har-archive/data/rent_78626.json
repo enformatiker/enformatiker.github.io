@@ -1,7 +1,7 @@
 {
   "mode": "rent",
   "zip": "78626",
-  "updated_at": "2027-01-01T16:23:40-06:00",
+  "updated_at": "2027-01-02T02:42:30-06:00",
   "source": "git state gecmisi",
   "listings": {
     "11338637": {
@@ -6639,6 +6639,80 @@
       "status": "Active",
       "status_raw": "Active",
       "detail_checked_at": "2027-01-01T16:23:40-06:00"
+    },
+    "11475335": {
+      "listing_id": "11475335",
+      "first_change_at": "2027-01-02T02:42:30-06:00",
+      "address": "2213 Creekside Ln D, Georgetown, TX 78626",
+      "url": "https://www.har.com/homedetail/2213-creekside-ln-d-georgetown-tx-78626-us/16892292",
+      "image": "https://pics.harstatic.com/ABORTX/254524309/lr/1.jpeg",
+      "mls": "ABORTX-1880519",
+      "harid": "16892292",
+      "category": "Multi-Family",
+      "features": "2 bedrooms | 1,030 Sqft. | 1 full & 1 half baths | 8,668 lot Sqft. | 2 stories | 1996 year built",
+      "days_on_market": "",
+      "details": {
+        "Listing Status": "Currently not for sale",
+        "Address": "2213 Creekside Ln D",
+        "City": "GEORGETOWN",
+        "State": "TX",
+        "Zip Code": "78626",
+        "County": "Williamson County",
+        "Lot Size": "0 Sqft. / Appraisal District"
+      },
+      "json_ld": {
+        "description": "No description available.",
+        "datePosted": "",
+        "price": 0,
+        "floorSize": 0,
+        "geo": {
+          "@type": "GeoCoordinates",
+          "latitude": 30.23543,
+          "longitude": -95.139764
+        },
+        "properties": {
+          "Listing Status": "Off Market",
+          "Soundscore": {
+            "@type": "QuantitativeValue",
+            "value": "87",
+            "unitText": "Soundscore",
+            "description": "Overall sound score for 27248 Lazy S St, SPLENDORA, TX 77372"
+          },
+          "Airport Noise": {
+            "@type": "QuantitativeValue",
+            "value": 0,
+            "unitText": "Soundscore",
+            "description": "Calm"
+          },
+          "Local Noise": {
+            "@type": "QuantitativeValue",
+            "value": 0,
+            "unitText": "Soundscore",
+            "description": "Calm"
+          },
+          "Traffic Noise": {
+            "@type": "QuantitativeValue",
+            "value": 12,
+            "unitText": "Soundscore",
+            "description": "Calm"
+          }
+        }
+      },
+      "changes": [
+        {
+          "at": "2027-01-02T02:42:30-06:00",
+          "type": "removed",
+          "old_price": "$950",
+          "new_price": "$950",
+          "old_status": "Active",
+          "new_status": "Active"
+        }
+      ],
+      "last_change_at": "2027-01-02T02:42:30-06:00",
+      "price": "$950",
+      "status": "Active",
+      "status_raw": "Active",
+      "detail_checked_at": "2027-01-02T02:42:30-06:00"
     }
   }
 }

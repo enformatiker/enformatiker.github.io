@@ -1,7 +1,7 @@
 {
   "mode": "sale",
   "zip": "78626",
-  "updated_at": "2027-01-01T16:24:12-06:00",
+  "updated_at": "2027-01-02T02:43:15-06:00",
   "source": "git state gecmisi",
   "listings": {
     "11335050": {
@@ -2982,7 +2982,7 @@
       "first_change_at": "2026-12-13T01:09:45-06:00",
       "address": "1029 Santiam St, Georgetown, TX 78626",
       "url": "https://www.har.com/homedetail/1029-santiam-st-georgetown-tx-78626/16193479?lid=11278559",
-      "image": "https://pics.harstatic.com/ABORTX/247833210/hr/1.jpeg",
+      "image": "https://pics.harstatic.com/ABORTX/247833210/lr/1.jpeg",
       "mls": "ABORTX-6310419",
       "harid": "16193479",
       "category": "Single Family",
@@ -3108,9 +3108,17 @@
           "new_price": "",
           "old_status": "Active",
           "new_status": "Active"
+        },
+        {
+          "at": "2027-01-02T02:43:15-06:00",
+          "type": "removed",
+          "old_price": "$295,000",
+          "new_price": "$295,000",
+          "old_status": "Active",
+          "new_status": "Active"
         }
       ],
-      "last_change_at": "2026-12-25T08:00:27-06:00",
+      "last_change_at": "2027-01-02T02:43:15-06:00",
       "price": "$295,000",
       "status": "Active",
       "status_raw": "Active",
